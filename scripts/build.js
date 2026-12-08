@@ -8,7 +8,7 @@ const { P, readJson, writeJson, ensureDir, month, today, args, log } = require('
 const { loadSeeds, upcomingFor } = require('./seeds');
 
 // 최종 배포 URL (5단계에서 실제 Pages 주소로 채움). 카카오톡 OG 미리보기는 절대 URL 필요.
-const SITE_URL = (process.env.SDC_SITE_URL || '').replace(/\/$/, '');
+const SITE_URL = (process.env.SDC_SITE_URL || 'https://eca-finder.vercel.app').replace(/\/$/, '');
 
 // 사이트에 내보낼 필드만 추림 (_로 시작하는 내부 필드 제거)
 const PUBLIC_FIELDS = ['id', '활동명', '분야', '과목태그', '키워드', '대상_학년', '대상_원문',
