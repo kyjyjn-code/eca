@@ -99,6 +99,8 @@
 - Windows 예약 작업 `\SDC\EcaWeekly` — 매주 월 01:13 `scripts/weekly/run-weekly.mjs`.
   구획 8개 조사(`prompts/weekly-sweep.md`) → 판정(`prompts/weekly-curate.md`) → `sweep-to-curated.js` → merge … build(`--archive-key 날짜`)
   → `check-guardrails.js`(관문) → 게시 건수 급감 검사(10건 미만 또는 지난 게시의 70% 미만이면 중단) → **main 에 커밋·push = 공개 페이지·교사앱 EC 갱신**.
+- 사이트 틀: `templates/site.html` (2026-12-08 개편 — 상태 탭 넷·사실 칩·24건씩 더 보기, 「미국입시 관련도」 표시 없앰). `build.js` 는 자리표시자만 채운다.
+  교사앱 `/ec`(`src/app/ec/EcBoard.tsx`)가 **같은 구성**이다 — 한쪽을 바꾸면 다른 쪽도 본다. 공개 칸 `회차`·`한줄`·`예년주기`·`접수월` 은 `build.js` `toPublic` 이 내부 칸에서 뽑는다.
 - 회차 보관: `docs/archive/<날짜>/` + OneDrive `0. SDC 교수부장 업무/7. 조사·기획/외부활동 대조사/회차별 보관/<날짜>/`.
 - `\SDC\EcaWeeklyCheck` — 월 09:07 `check-ran.mjs`. 안 돌았거나 안 끝났으면 알림.
 - 알림(`scripts/weekly/notify.mjs`): 작업 기록 «막힘»(제목 「외부활동 주간 자동 갱신」 하나 — 다음 성공이 닫는다) · FORWARD 리마인드(휴대폰) · Windows 화면 알림.
