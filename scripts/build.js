@@ -93,6 +93,7 @@ function glossName(name, done) {
 
 const 메모말 = /페이지에 없|추정|미확인|2차 출처|확인\s*못|확인하지 않|오늘|현재|접수\s*중|이미 종료|마감 임박|[A-Za-z][A-Za-z ,.'"-]{14,}/;
 const 유형들 = ['대회·공모전', '캠프·프로그램', '상시 활동'];
+const 장소들 = ['국내', '온라인', '국내·온라인', '해외', '국내·온라인 → 해외 본선', '온라인 또는 해외'];
 function toPublic(item) {
   const o = {};
   for (const f of PUBLIC_FIELDS) if (item[f] !== undefined) o[f] = item[f];
@@ -106,12 +107,14 @@ function toPublic(item) {
   if (Array.isArray(item._접수월) && item._접수월.length) o.접수월 = item._접수월;
   // 2026-12-08 외부 검토 — 원문 칸은 영어·조사 메모가 섞여 학생 화면에는 이 요약을 낸다(원문은 교사앱 「전체 보기」).
   // 요약에 조사 메모·날짜 지나면 틀리는 말·영어 문장이 섞였으면 그 칸만 내지 않는다(주간 게시 전체를 세우지는 않는다).
-  for (const [from, to] of [['_대상요약', '대상요약'], ['_신청요약', '신청요약'], ['_예년요약', '예년요약']]) {
+  for (const [from, to] of [['_대상요약', '대상요약'], ['_신청요약', '신청요약'], ['_예년요약', '예년요약'], ['_비용요약', '비용요약']]) {
     if (item[from] && !메모말.test(item[from])) o[to] = item[from];
   }
   if (/^\d{4}-\d{2}-\d{2}$/.test(item._접수시작 || '')) o.접수시작 = item._접수시작;
   if (유형들.includes(item._유형)) o.유형 = item._유형;
   if (typeof item._심사선발 === 'boolean') o.심사선발 = item._심사선발;
+  if (장소들.includes(item._참가장소)) o.참가장소 = item._참가장소; // 2026-12-09 국내·온라인·해외 거르기
+  if (Number.isFinite(item._비용원화) && item._비용원화 >= 0) o.비용원화 = item._비용원화; // 참가비 구간 거르기(가장 낮은 금액의 원화 어림)
   return o;
 }
 
