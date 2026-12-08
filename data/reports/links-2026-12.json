@@ -1,0 +1,238 @@
+{
+  "기준일": "2026-12-08",
+  "월": "2026-12",
+  "검사수": 378,
+  "제외": [
+    {
+      "id": "islp-poster-competition-2027",
+      "활동명": "2026~2027 ISLP 국제 통계 포스터 대회 (International Poster Competition) — 한국 접수",
+      "웹사이트": "https://www.xn--989a71jnrsfnkgufki.kr/report/noticeView.do?seq=273",
+      "사유": "ERR_SSL_DH_KEY_TOO_SMALL"
+    },
+    {
+      "id": "korea-letter-writing-contest-2026",
+      "활동명": "2026 대한민국 편지쓰기 공모전",
+      "웹사이트": null,
+      "사유": "URL 형식 아님"
+    },
+    {
+      "id": "korea-robot-championship-ftc-2027",
+      "활동명": "2026-2027 코리아로봇챔피언십 (FIRST Tech Challenge 한국 대회 — FIRST Championship 출전 경로)",
+      "웹사이트": "https://www.fest.or.kr/2627KRC",
+      "사유": "HTTP 404"
+    },
+    {
+      "id": "vank-digital-metaverse-diplomat",
+      "활동명": "반크(VANK) 디지털 메타버스 외교관 · 한국홍보대사",
+      "웹사이트": "https://www.prkorea.com/meta",
+      "사유": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "mogef-youth-international-programs",
+      "활동명": "성평등가족부 청소년 국제교류 사업 — 국제회의 참가단 · 청소년 해외자원봉사단 · 청소년 국외역사체험활동",
+      "웹사이트": "https://www.kywa.or.kr/business/business6.jsp",
+      "사유": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+      "id": "national-student-statistics-contest-2027",
+      "활동명": "전국학생통계활용대회 (통계포스터 경진대회) — 제28회 2026 기준",
+      "웹사이트": "https://www.통계활용대회.kr/report/main.do",
+      "사유": "ERR_SSL_DH_KEY_TOO_SMALL"
+    },
+    {
+      "id": "jejunational-univ-english-essay-2026",
+      "활동명": "제주대학교 전도(全道) 고등학생 영어에세이 대회 (제24회)",
+      "웹사이트": null,
+      "사유": "URL 형식 아님"
+    },
+    {
+      "id": "kywa-youth-global-competency-2026",
+      "활동명": "청소년 글로벌 역량강화 (국가 간 청소년교류) 파견대표단 — 2027년 미공개",
+      "웹사이트": "https://www.kywa.or.kr/business/business6.jsp",
+      "사유": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+      "id": "youth-self-challenge-award-korea",
+      "활동명": "청소년자기도전포상제 (Korea Achievement Award)",
+      "웹사이트": "https://www.kywa.or.kr/business/business19.jsp",
+      "사유": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+      "id": "youth-special-assembly-2027",
+      "활동명": "청소년특별회의 청소년위원 — 2027년(제23회) 모집 미공개",
+      "웹사이트": "https://www.kywa.or.kr/business/business7.jsp",
+      "사유": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+      "id": "cisv-korea",
+      "활동명": "CISV Korea 국제 상호문화 교육 프로그램 (Village·Youth Meeting·Step Up·Seminar Camp)",
+      "웹사이트": "https://cisv.or.kr/",
+      "사유": "DEPTH_ZERO_SELF_SIGNED_CERT"
+    },
+    {
+      "id": "conrad-challenge-2027",
+      "활동명": "Conrad Challenge 2026-2027",
+      "웹사이트": "https://conrad.spacecenter.org/",
+      "사유": "타임아웃"
+    },
+    {
+      "id": "nasa-space-apps-2027",
+      "활동명": "NASA International Space Apps Challenge (2026 종료 · 2027 미발표)",
+      "웹사이트": "https://www.spaceappschallenge.org/",
+      "사유": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
+    }
+  ],
+  "복구후보": [],
+  "확인필요": [
+    {
+      "id": "sumac-2027",
+      "활동명": "Stanford University Mathematics Camp (SUMaC) 2027",
+      "웹사이트": "https://sumac.spcs.stanford.edu/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "amc-2026",
+      "활동명": "AMC (American Mathematics Competitions) 2026-27 — 한국 응시 (AMC 8: 2027년 1월 22일)",
+      "웹사이트": "https://maa.org/amc-international/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "vex-korea-2027",
+      "활동명": "VEX Robotics Competition — 한국 전국대회 (2026-27 시즌)",
+      "웹사이트": "https://www.vexrobotics.com/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "jhu-pre-college-summer-2027",
+      "활동명": "Johns Hopkins Pre-College Programs & Summer Term 2027",
+      "웹사이트": "https://summer.jhu.edu/admissions/pre-college",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "world-of-8-billion-2027",
+      "활동명": "World of 8 Billion Student Video Contest 2027 (옛 World of 7 Billion)",
+      "웹사이트": "https://www.worldof8billion.org/video-contest/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "duke-of-edinburgh-award-korea",
+      "활동명": "국제청소년성취포상제 (The Duke of Edinburgh's International Award, Korea)",
+      "웹사이트": "https://www.youth.go.kr/youth/youth/contents/intrlSccesRwardIntroForm.yt",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "snu-lesec-youth-biolab-2027",
+      "활동명": "서울대학교 농생명과학공동기기원(NICEM) 생명·환경과학교육센터 청소년 체험학습",
+      "웹사이트": "https://lesec.snu.ac.kr",
+      "사유": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+      "id": "online-youth-policy-proposal-contest-2027",
+      "활동명": "온라인 청소년 정책제안 공모전 (2026년 기준)",
+      "웹사이트": "https://www.youth.go.kr/ywith/ptp/list.do?menu_idx=7",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "youth-global-competency-delegation-2027",
+      "활동명": "청소년 글로벌 역량강화 사업 파견대표단 (옛 국가 간 청소년 교류, 2026년 기준)",
+      "웹사이트": "https://www.youth.go.kr/iye/index.do",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "youth-global-invitation-cultural-exchange-2027",
+      "활동명": "청소년 글로벌 역량강화 초청사업 자기주도적 문화교류회 (2026년 한-튀르키예 기준)",
+      "웹사이트": "https://www.youth.go.kr/iye/iye/bbs/ntbd/list.do",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "youth-participation-essay-contest-2027",
+      "활동명": "청소년 참여활동 수기 공모전 (2026년 기준)",
+      "웹사이트": "https://www.youth.go.kr/ywith/ptp/list.do?menu_idx=7",
+      "사유": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "youth-steering-committee",
+      "활동명": "청소년운영위원회 (청소년수련시설)",
+      "웹사이트": "https://www.youth.go.kr/youth/youth/contents/operCmit.yt",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "dovol-youth-volunteer",
+      "활동명": "청소년자원봉사 DOVOL(두볼) · Do Project (e청소년)",
+      "웹사이트": "https://www.youth.go.kr/youth/youth/contents/srvcActIntroForm.yt?curMenuSn=357",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "youth-participation-committee",
+      "활동명": "청소년참여위원회 (시·도, 시·군·구)",
+      "웹사이트": "https://www.youth.go.kr/youth/youth/contents/partcptnCmit.yt",
+      "사유": "fetch failed"
+    },
+    {
+      "id": "cornell-precollege-studies-2027",
+      "활동명": "Cornell University Precollege Studies — Summer 2027",
+      "웹사이트": "https://sce.cornell.edu/precollege",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "fai-young-artists-2027",
+      "활동명": "FAI Young Artists Contest 2027 (국제 항공 미술 대회)",
+      "웹사이트": "https://www.fai.org/young-artists-contest",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "pulitzer-fighting-words-poetry-contest-2027",
+      "활동명": "Fighting Words: Poetry in Response to Current Events — Pulitzer Center (연례 시 공모전, 2026년 제9회 기준)",
+      "웹사이트": "https://pulitzercenter.org/education/k-12-programs-and-resources/contests",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "rotary-interact-clubs",
+      "활동명": "Interact Club (로타리 인터랙트 클럽)",
+      "웹사이트": "https://www.rotary.org/en/get-involved/interact-clubs",
+      "사유": "HTTP 429"
+    },
+    {
+      "id": "jhu-cty-2027",
+      "활동명": "Johns Hopkins Center for Talented Youth (CTY) — 온라인/여름 프로그램",
+      "웹사이트": "https://cty.jhu.edu/who-we-are/information-international-students",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "lions-peace-poster-2027",
+      "활동명": "Lions International Peace Poster Contest 2026-2027 「Harmony in Humanity」",
+      "웹사이트": "https://www.lionsclubs.org/en/start-our-approach/youth/peace-poster",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "pluralplus-youth-video-festival",
+      "활동명": "PLURAL+ Youth Video Festival (UNAOC · IOM)",
+      "웹사이트": "https://pluralplus.unaoc.org/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "rotary-youth-exchange",
+      "활동명": "Rotary Youth Exchange (로타리 청소년 교환)",
+      "웹사이트": "https://www.rotary.org/en/our-programs/youth-exchanges",
+      "사유": "HTTP 429"
+    },
+    {
+      "id": "smithsonian-transcription-center",
+      "활동명": "Smithsonian Transcription Center (스미소니언 디지털 자원봉사)",
+      "웹사이트": "https://transcription.si.edu/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "stanford-pre-collegiate-summer-institutes-2027",
+      "활동명": "Stanford Pre-Collegiate Summer Institutes 2027 (온라인)",
+      "웹사이트": "https://summerinstitutes.spcs.stanford.edu/",
+      "사유": "HTTP 403"
+    },
+    {
+      "id": "stanford-summer-humanities-institute-2027",
+      "활동명": "Stanford Summer Humanities Institute (SHI) 2027",
+      "웹사이트": "https://summerhumanities.spcs.stanford.edu/",
+      "사유": "HTTP 403"
+    }
+  ]
+}

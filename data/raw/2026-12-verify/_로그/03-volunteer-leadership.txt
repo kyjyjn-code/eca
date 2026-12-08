@@ -1,0 +1,23 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+모든 검증 통과: **JSON 파싱 OK**, **items 18 · 미확인 8 · 배제 10 = 합계 36** (입력 31보다 크고 줄지 않음), 분야 위반 0, id 중복 0, 금칙어(HSS/Holyseas/ATSS)·SDC·학원 이름 0, `&amp;`·비규격 필드 0.
+
+## 재확인 완료 보고
+
+**① 입력 31건 → 확인(items) 18 · 여전히 미확인 8 · 배제 10 = 36**
+- 36이 된 이유(쪽지 파일 `_조사메모`에도 기록): #24 경기도 묶음이 3건, #26 미지센터 묶음이 3건, #20 Congressional/PVSA가 2건으로 갈라져 +5. 줄어든 후보는 없고 31건 전부 귀속 확인했습니다.
+- 산출 파일은 지시대로 `data/raw/2026-12-verify/03-volunteer-leadership.json` **하나만** 썼습니다(다른 파일·git 미사용).
+
+**② 눈여겨볼 3건**
+- **제28회 전국청소년자원봉사대회(KB라이프)** — 공식 요강에 「대안학교·학교 밖 청소년 응모 가능」이 명시돼 있어 검정고시 학생에게 바로 맞습니다. 다만 **추천기관은 학교 또는 비영리 청소년·사회복지 기관이어야 하고 영리 교육기관은 추천 불가** — 이 제약을 `_메모`에 분명히 적었습니다.
+- **제17회 청소년사회참여발표대회(민주화운동기념사업회)** — 4~8명 모둠이 공공정책을 제안·실천하는 대회로 미국 입시에서 가치가 큰 유형. 2027(제18회) 미공개지만 매년 가을 원고 마감·11월 본선의 일정이 안정적입니다.
+- **Smithsonian Transcription Center** — 전 세계 무료 상시 온라인 전사 봉사(14세↑ 계정). 다만 **봉사시간 공식 인증·서명은 안 해 준다**는 점을 명시했습니다(봉사시간 증빙이 필요하면 1365/DOVOL/VMS 쪽을 써야 함).
+
+**③ 2027-01-31 이전 마감 — 해당 없음.** items 18건은 모두 2026 회차가 이미 마감됐거나(2027 일정 미공개), VANK·Girl Up·Smithsonian·Tunza처럼 상시/코호트형입니다. 임박했던 **The Diana Award(2027-01-08 추천 마감)는 2026-11-26 운영 종료(관리절차 개시)로 배제** — 그 마감은 더 이상 유효하지 않습니다. Children's Climate Prize는 마감을 공식 확인하지 못해 미확인에 두었습니다.
+
+**④ JSON 파싱·건수 대조** — 둘 다 스크립트로 확인 완료(위 결과).
+
+**남은 미확인 8건의 성격**(사람이 브라우저로 직접 열면 승격 가능):
+- 경기도 3종(자원봉사대회·참여위원회·청출어람): `ggyouth.or.kr` TLS 인증서 오류 — 인증서 경고를 허용하는 일반 브라우저로는 열립니다(모두 경기도 거주/재학 한정).
+- World Literacy Foundation·Children's Climate Prize: Cloudflare 하드 차단(사람 CAPTCHA 필요).
+- 대한민국 아동총회: 공식 페이지 본문이 이미지뿐. **조사 중 같은 기관의 상설기구 「아동위원회」(8~19세 거주 아동 공개모집)가 공식 확인됐다**는 단서를 `왜_미확인`에 남겼습니다 — 이번 재확인 범위를 넘는 신규 발굴이라 항목으로 만들지 않고, 다음 월간 회차에서 별도 검토를 권합니다.
+- 청소년푸른성장대상: 2024~2026 회차가 안 보임(박람회 정부포상으로 통합 정황). 미지센터 독일 특사단: 공식 게시판에 실재는 확인되나 모집 원문은 2차 보도뿐.

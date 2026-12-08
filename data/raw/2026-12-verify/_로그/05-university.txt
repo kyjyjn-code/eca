@@ -1,0 +1,21 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+최종 파일이 조립되고 검증을 통과했습니다. 파일은 `data/raw/2026-12-verify/05-university.json` **하나만** 썼고(다른 파일·git 미사용), JSON 파싱·건수 대조·금칙 명칭 검사를 모두 통과했습니다.
+
+## 재확인 완료 보고 — 05 대학·연구기관 구획
+
+**① 입력 29건 → 확인(items) 20 · 여전히 미확인 8 · 배제 13 = 합계 41건**
+한 후보가 여러 활동으로 갈라져 입력보다 늘었습니다(지침상 허용, `_메모`에 갈라짐 6건 기록). 예: 「한국외대·연세대·이화여대 모의유엔」1건 → 연세(수록)·한국외대(배제)·이화여대(미확인) 3건, Notre Dame·Iowa·DGIST·KAIST 묶음도 각 2건으로 분리.
+
+**② 눈여겨볼 3건**
+- **Iowa Young Writers' Studio 6주 온라인** — 이번 조사에서 **검정고시·홈스쿨 학생에게 공식적으로 열려 있다고 명시된** 거의 유일한 미국 대학 과정. 비자·거주지 제약 없음, 과정당 $475, 글쓰기 지망생용.
+- **IBS 고교생 뇌과학캠프(HiBST)** — 국내 국가연구기관에서 **무료·전국 개인 지원**으로 2주 실연구 체험(12명 선발). 지역·추천 제한 없이 지원 가능한 드문 국내 프로그램(새 발굴).
+- **연세모의유엔(YMUN) 2027** — 국내 대학 주최 모의유엔 중 최대 규모, 중·고 위원회 분리. **현재 Late 접수 중(12/27 마감)**.
+
+**③ 2027-01-31 이전 마감(임박 순)**
+- **연세 YMUN** — Late 접수 **2026-12-27** 마감(현재 접수중, 가장 임박)
+- **Wharton 고교 데이터사이언스 대회** — **2027-01-26** 마감(현재 접수중, 무료 팀 대회)
+- (직후) Iowa 기숙 과정 2/7 마감(접수 1/25 시작), Notre Dame Summer Scholars 2/17 마감·시험성적 1/31까지
+
+**④ 검증** — 재파싱 성공, 합계 41 ≥ 29 OK, items id 중복 없음, 금칙 명칭(HSS 등)·결과 보장 표현 간이 검사 통과.
+
+**게시 전 재확인 권장(투명성)**: CTY·Imperial·Oxford UNIX·일부 서울대(규장각·건축학교·공대캠프·NICEM·영재원)는 공식 도메인이 WebFetch 403/인증서 오류라 **공식 도메인 텍스트(검색 스니펫)·보도자료·예년 공고**로 확인했습니다. 각 항목 `근거_원문`에 `[확인수준: …]`과 한계를 그대로 적어 두었습니다. 규장각·여름건축학교 2건은 본문을 끝내 못 열어 `미확인_후보`로 남겼습니다.

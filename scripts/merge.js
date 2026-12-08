@@ -11,6 +11,7 @@ const { apply: 별점적용 } = require('./score');
 
 function pickCuratedFile() {
   const a = args();
+  if (typeof a.file === 'string') return path.resolve(a.file); // 주간 회차: 합친 파일을 직접 준다(2026-12-08)
   const m = a.month || month();
   const byMonth = path.join(P.curated, `${m}.json`);
   if (fs.existsSync(byMonth)) return byMonth;

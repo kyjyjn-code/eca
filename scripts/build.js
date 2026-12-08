@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
-const { P, readJson, writeJson, ensureDir, month, today, log } = require('./lib');
+const { P, readJson, writeJson, ensureDir, month, today, args, log } = require('./lib');
 const { loadSeeds, upcomingFor } = require('./seeds');
 
 // 최종 배포 URL (5단계에서 실제 Pages 주소로 채움). 카카오톡 OG 미리보기는 절대 URL 필요.
@@ -563,15 +563,16 @@ async function main() {
   writeJson(path.join(P.docs, 'upcoming.json'), upcoming);
   fs.writeFileSync(path.join(P.docs, 'index.html'), html(dataJson, upcomingJson), 'utf8');
 
-  // 아카이브 스냅샷
-  const archiveDir = path.join(P.archive, m);
+  // 아카이브 스냅샷 — 주간 회차는 --archive-key YYYY-MM-DD 로 날짜별 폴더에 남긴다(2026-12-08)
+  const archiveKey = typeof args()['archive-key'] === 'string' ? args()['archive-key'] : m;
+  const archiveDir = path.join(P.archive, archiveKey);
   ensureDir(archiveDir);
   fs.writeFileSync(path.join(archiveDir, 'index.html'), html(dataJson, upcomingJson), 'utf8');
   writeJson(path.join(archiveDir, 'data.json'), publicData);
   writeJson(path.join(archiveDir, 'upcoming.json'), upcoming);
 
   if (!SITE_URL) log('참고: SDC_SITE_URL 미설정 → OG:image 는 상대경로. 5단계에서 실제 Pages 주소로 설정하면 카톡 미리보기가 완전해집니다.');
-  log(`빌드 완료 — 게시 ${published.length}건 · 공고 예정 ${upcoming.length}건 → docs/index.html, docs/data.json, docs/upcoming.json (아카이브: ${m})`);
+  log(`빌드 완료 — 게시 ${published.length}건 · 공고 예정 ${upcoming.length}건 → docs/index.html, docs/data.json, docs/upcoming.json (아카이브: ${archiveKey})`);
 }
 
 main();

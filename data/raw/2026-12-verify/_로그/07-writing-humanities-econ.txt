@@ -1,0 +1,24 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+작업을 마쳤습니다.
+
+## 재확인 결과 보고 (07 — 글쓰기·에세이·인문·사회·경제·비즈니스)
+
+**① 입력 36건 → 확인(items) 20 · 여전히 미확인 12 · 배제 14 = 합 46건**
+- 한 후보가 여러 활동으로 갈라져 합이 36보다 커졌습니다(줄지 않음): St Hugh's→2, Peterhouse→3, Trinity Phil/Law→2, 용인·정읍 지자체 독후감→2, 국민독서/고전/마로니에/편지 묶음→4, 번역·영어에세이·모의투자 묶음→3. 입력 36건은 한 건도 빠지지 않았습니다.
+- 배제 14건 중 2건은 이미 수록분과 같은 활동이라 **"이미 수록"**으로 처리(틴매경TEST=`teen-mk-test-2026`, 국가인권위 인권공모전=`nhrc-human-rights-contest-2026`). TESAT 경진대회·동아리대항전도 정기시험(`tesat`)의 부가 시상이라 "이미 수록"으로 배제.
+
+**② 눈여겨볼 3건**
+- **Robert Walker Prize for Essays in Law (Trinity, Cambridge)** — 공식 **International Division**이 명시돼 해외 지원 가능성이 가장 뚜렷. 학교 밖 학생 배제 문구 없음.
+- **World Historian Student Essay Competition (WHA)** — "any school or **equivalent home-study program**"으로 검정고시 경로를 명시 인정. 참가 조건 깔끔(무료, 전 세계).
+- **제37회 마로니에 전국청소년백일장(한국문인협회)** — 공고문에 "**해당 연령 학교밖청소년**"을 재학생과 나란히 명시 — 국내 대회 중 학교 밖 청소년 포함이 가장 확실.
+
+**③ 2027-01-31 이전 마감**
+- **HIR Academic Writing Contest** — Fall/Winter 세션 제출 2027-01-02.
+- **NFTE World Series of Innovation** — 1차 접수 마감 **2026-12-13**(5일 뒤, 임박).
+- (상시형 — World Historian 3/31, NHSJS·Write the World 상시는 1월 마감 아님.)
+
+**④ JSON 파싱·건수 대조** — 모두 통과: JSON.parse OK, 합 46 ≥ 36, 분야 enum·필수칸·중복 id 이상 없음, 금칙어(HSS 등) 없음, 기존 241건과 id 충돌 없음.
+
+**게시 전 사람 눈 재확인 권장** (근거를 2차 출처 인용에 둔 것): Princeton Milberg(폐지)·Fraser Institute(캐나다 한정) 배제는 도메인이 403이라 복수 2차 출처의 공식 문구 인용에 근거했고, nytimes·jsr.org·theyoungresearcher는 접속이 막혀 미확인으로 남겼습니다.
+
+산출 파일은 `data/raw/2026-12-verify/07-writing-humanities-econ.json` 하나만 생성했고, 다른 파일은 건드리지 않았습니다.

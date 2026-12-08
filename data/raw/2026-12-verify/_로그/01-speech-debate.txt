@@ -1,0 +1,25 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+완료했습니다. 산출 파일: `data/raw/2026-12-verify/01-speech-debate.json` (이 파일만 생성, 다른 파일은 손대지 않음).
+
+## 재확인 보고 — 스피치·토론·모의유엔 구획
+
+**① 분류 결과 (입력 26건)**
+- **확인(items) 4건** · **여전히 미확인 18건** · **배제 4건** — 합 26, 입력과 일치.
+
+**② 눈여겨볼 3건 (이번에 공식 페이지로 확정)**
+- **CSIAMUN XIX (청심국제 모의유엔, 2027-02-10~12 가평)** — 공식 사이트(csiamun.org)로 일정·장소 확정. 비청심 외부 학생이 공식 구글 폼으로 **개인 등록 가능**. 참가비는 이전 회차 기준 32~36만원(숙식 포함).
+- **Global Model UN New York 2027 (WFUNA, 2027-02-11~15 뉴욕)** — wfuna.org 공식 확인. 고등학생 참가 가능(재학·보호자 동반 필수), 289달러. **WFUNA 서울사무국이 한국대표단을 별도 모집**하는 창구가 있음.
+- **대한민국청소년의회 (사단법인)** — 공식 공지(youthassembly.or.kr)로 상시 운영 확인. 만 14~19세, 재학 요건 없어 **학교 밖 청소년도 지원 가능해 보임**(참가비=후원회비 성격은 공식 미확인).
+- (네 번째 items인 IYF 영어말하기대회는 공식 페이지는 확정했으나 **주최가 종교 단체 계열이라 수록 여부는 교수부장 판단 필요** + 중·고등부 '재학' 요건으로 학교 밖 청소년 제외 가능 — 플래그와 함께 수록.)
+
+**③ 2027-01-31 이전 마감 가능성**
+- **CSIAMUN XIX** — 회의가 2/10이라 Late 등록 마감이 2026-12~2027-01로 예상(1/31 전후 가능). csiamun.org 즉시 확인 권장.
+- **Global MUN NY 2027** — 회의 2/11, 일반/연체 등록이 1~2월에 마감될 가능성. MyMUN·wfuna.org 확인 권장.
+- 나머지 items(청소년의회 제19대·IYF 2026)는 이미 마감, 다음 회차 미공개.
+
+**④ 주요 배제·중복**
+- **배제 4건**: ① '외교부·유엔한국협회' UN 청소년 대표단 스피치 대회 → 실제는 **푸른나무재단 로드 투 UN**으로 확인 → **이미 수록(btf-un-youth-delegate-speech-2027)** ② 국회의장배 중·고교생 대회 → 2015년 이후 **사실상 중단** ③ 금성 English Buddy → **자사 교재 연계 상업 대회** ④ 세계예능교류협회 → 참가비 비공개·미국공연 유료 선발 연계로 공신력 미확인.
+
+**⑤ JSON 파싱·건수 대조** — `node`로 파싱 성공, items 4 + 미확인 18 + 배제 4 = 26, 입력 26건과 **일치 확인 ✓**.
+
+주요 미확인 사유: YBM·Speak the Speech는 공식 URL은 찾았으나 SPA라 본문 미추출 + 2027 미공개, UN청소년환경총회는 unyec.org 인증서 오류 지속, KFL/WSDC 계열은 선발 일정이 Facebook에만 공개, 학교 주최 MUN(GECMUN·CCASMUN)은 외부 개인/학원 참가 가부 미확인입니다.

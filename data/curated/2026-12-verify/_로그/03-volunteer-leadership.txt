@@ -1,0 +1,23 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+모든 검증이 통과했습니다. 아래는 지침이 요구한 종료 보고입니다.
+
+## 봉사·리더십·사회참여·국제교류 구획 — 재확인 판정 완료
+
+**산출 파일:** `data/curated/2026-12-verify/03-volunteer-leadership.json` (이 파일 하나만 작성, 웹·git·타 파일 미접근)
+
+**① 항목 수 일치** — 판정 18건 = raw `items` 18건. id 집합·순서 글자 단위 동일, 누락·초과·중복 0. (`미확인_후보`·`배제`는 지침대로 건드리지 않음)
+
+**② `_학교밖` 분포** — 명시가능 6 / 요건없음 10 / 확인필요 2 / 불가 0
+- 명시가능: 전국청소년자원봉사대회·RCY·스카우트(지역대)·걸스카우트(개별회원)·Girl Up('homeschooled' 명시)·월드비전(개인 접수 명시)
+- 확인필요: 한국4-H(지역4-H 활동 유무 문의 필요) · Global Student Prize(재학 요건이라 검정고시 독학생 불명확)
+
+**③ 마감일 2027-01-31 이전** — 0건. 전부 `null`(지난 회차 마감·상시·2027 미공개라 지침대로 마감일 미기재).
+
+**④ 판정이 까다로웠던 것 3건**
+1. **미지센터 쓰촨성** — '서울 거주 **또는** 서울 소재 고교 재학' 요건. 재학이 필수가 아니라 거주로 대체 가능하여 서울 거주 학교 밖 청소년은 가능 → `요건없음`으로 두되, 서울 외 지원 불가를 `_한줄`·`_재검증`에 강조.
+2. **스카우트·4-H의 국제성** — 세계잼버리·미국/대만 파견이 있으나 주최가 국내 연맹·본부이고 한국대표단·국내 선발 구조라 규칙(「국제 대회의 국내 선발전이어도 false」)에 따라 `국제성 false`. 반면 CISV·Tunza·Girl Up·Smithsonian·Global Student Prize는 국제기구/해외 기관 주최·다국적 대상이라 `true`로 갈랐습니다.
+3. **VANK 선발성** — 개방 신청 후 미션 수행·우수자 '임명' 구조라 「기준 달성형 포상」으로 보아 `false`. (CISV만 선발 근거가 기록에 없어 `false` + `"선발성 재검증필요"` 플래그)
+
+**⑤ 파싱·대조 확인** — Node로 ⓐ JSON 파싱 OK, ⓑ 길이·id 집합·순서 raw와 동일, ⓒ 허용값 위반 0(`_학교밖`·`_학원단체`·`비용_구분`·`미국입시_관련도`·`_접수월_근거`·`대상_학년`·불리언 칸 전수 검사). 모두 통과.
+
+참고로 비용은 무료 9 / 유료 2(미지 일본·쓰촨) / `null` 7이며, `null`은 "0원"이 아니라 **기록에 금액이 없어 못 쟀다**는 뜻(RCY·4-H·스카우트·걸스카우트 등록비 등)으로, 각 `_재검증`에 "지사/본부 문의 필요"를 남겼습니다.

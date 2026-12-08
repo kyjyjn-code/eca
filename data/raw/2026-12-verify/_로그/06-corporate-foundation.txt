@@ -1,0 +1,29 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+06-corporate-foundation 구획 재확인을 마쳤습니다. 산출 파일 `data/raw/2026-12-verify/06-corporate-foundation.json` 하나만 썼습니다(다른 파일은 건드리지 않음). 지금 도는 작업 없음.
+
+## ① 건수
+
+- **입력 미확인_후보: 47건**
+- → **확인(items): 31건** · **여전히 미확인: 15건** · **배제: 14건** (합 60건)
+- 합이 입력보다 큰 이유: 한 후보가 여러 활동으로 갈라졌습니다(삼성·스마일게이트·전국민 AI·금호·동아콩쿠르·엔씨/CJ/정몽구·환경재단·WWF/대한항공/그린피스·TESAT 동아리/캠프). **줄지 않았습니다.** 입력 47건 전부가 셋 중 하나로 귀속됨을 손으로 대조해 확인했습니다.
+- 중복 2건은 배제로: **Lions Peace Poster**(이미 `lions-peace-poster-2027`), **Never Such Innocence**(이미 `never-such-innocence-2027`).
+
+## ② 눈여겨볼 3건
+
+1. **네이버웹툰 고등 최강자전 · 전국학생만화공모전**(한국만화영상진흥원) — 공고에 「학교 밖 청소년(동일 연령) 포함」이 명문화돼 검정고시·대안교육 학생에게 특히 적합. 공식 페이지 직접 확인.
+2. **National Geographic Slingshot Challenge 2027** — 전 세계 13~18세 개인·팀, 공식 확인, **접수중**. 1분 환경 영상·영어 활동이라 미국 입시 맥락에서 가치가 큼.
+3. **코리아 주니어 워터프라이즈(SJWP 한국 선발전)** — 고등학생 과학 연구 대회로, 수상팀이 스웨덴 스톡홀름 국제대회에 한국 대표로 나감. 국제성·실적 가치가 높음.
+
+## ③ 2027-01-31 이전 마감
+
+- **토요타 드림 카 아트 콘테스트 한국 예선** — 접수 2026-12-07 ~ **2027-01-13**(현재 접수중). 단 만 15세 이하 대상이라 초·중 학생용.
+- (바로 뒤) Nat Geo Slingshot **2/5 마감**, World of 8 Billion(미확인) **3/3 마감** — 임박 후속.
+
+## ④ 검증
+
+JSON 공식 파싱 OK · items 필수 21칸 누락 없음 · 분야 enum 위반 없음 · 수집월(2026-12)·_확인일(2026-12-08) 일관 · 새 id 31개 내부 중복 없음·기존 241건과 충돌 없음 · 금칙어(HSS/Holyseas/ATSS) 없음 · 결과 보장 표현 없음.
+
+**교수부장이 알아 둘 점:**
+- **Scholastic Art & Writing Awards는 한국 거주 학생 지원 불가**(미국·캐나다 거주/재학 한정, 공식 규정)로 배제했습니다.
+- **학교·기관 단위 전용**이라 개인·검정고시 학생 접근이 막히는 것: 아산 유스프러너(배제), Zayed(학교 경영진 지지 필요), CJ도너스캠프(동아리), 전국민 AI 로보틱스 챌린지(기관 지도자 신청).
+- **동아 음악/주니어/국악 콩쿠르**는 donga.com이 WebFetch에서 차단돼 미확인으로 남겼습니다 — 특히 **동아주니어음악콩쿠르는 초·중·고 대상**이라 공식 확인되면 수록 가치가 큽니다.

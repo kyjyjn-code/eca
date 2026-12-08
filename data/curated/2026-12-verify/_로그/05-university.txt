@@ -1,0 +1,25 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+판정 완료했습니다. 산출 파일 하나(`data/curated/2026-12-verify/05-university.json`)만 썼고, 웹·git·raw는 건드리지 않았습니다.
+
+## 재확인분 판정 보고 (기준일 2026-12-08)
+
+**① 항목 수** — raw 20건 = 산출 20건, id 집합·순서 모두 일치(누락·추가·중복 없음).
+
+**② `_학교밖` 분포** — 명시가능 2 · 요건없음 3 · 확인필요 15 · 불가 0
+- 명시가능: Iowa 온라인 과정(검정고시·홈스쿨 공식 명시), Wharton 데이터사이언스 대회(홈스쿨 커뮤니티·코업 팀 명시)
+- 요건없음: 주니어 KAIST, 서울대 NICEM 체험, LG AI 캠프
+
+**③ 마감일 2027-01-31 이전** — 2건
+- Wharton 고교 데이터사이언스 대회 **2027-01-26** (현재 접수 중, 전세계 무료 팀 대회)
+- 연세 YMUN **2026-12-27** (오늘 기준 Late Registration 접수 중)
+
+**④ 판정이 어려웠던 것 3건**
+- **연세 YMUN 마감일** — Regular 마감(12-06)은 이미 지났고 Late(12-07~12-27)가 현재 접수 중이라, 「Regular 우선」 대신 지금 접수 가능한 Late 마감(12-27)을 기재했습니다.
+- **UC버클리 `_학교밖`** — 대상이 "가을에 고교를 계속 다닐 예정"이라 재학 전제가 있어 검정고시 적용 여부를 확인필요로 뒀습니다. 또 통학 트랙은 베이에어리어 거주자 전용이라 한국 거주는 Virtual 트랙만 현실적이라 마감일도 Virtual(05-31) 기준으로 잡았습니다.
+- **목원대 비용** — 공식페이지에 참가비가 없고 researcher가 재확인 플래그를 달아, 추측 대신 `비용_구분: null`로 두고 `_재검증`에 남겼습니다(지원사업 근거가 뚜렷한 영재원 공동과정은 무료로 판단해 대비됩니다).
+
+추가로, **아이오와·노트르담은 선발성 true**(작품 샘플·추천서·카운슬러 심사), **브라운·시카고·버클리는 false**(개방형/GPA 최소기준)로 가른 점, **iLED는 Summer Scholars와 동일 지원서**라 중복 안내 주의를 `_재검증`에 명시했습니다.
+
+**⑤ 자기확인** — `node`로 ① 파싱 OK, ② raw/curated 길이·id 집합·순서 일치, ③ 허용값(`비용_구분`·`미국입시_관련도`·`_접수월_근거`·`_학교밖`·`_학원단체`)·키워드 사전·과목태그·불리언·마감일 형식·접수월 범위 전부 위반 0건 확인했습니다.
+
+지금 도는 작업 없음 — 요청하신 재확인분 판정은 여기까지입니다.

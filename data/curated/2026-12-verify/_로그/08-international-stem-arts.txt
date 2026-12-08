@@ -1,0 +1,20 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+모든 자체 검사를 통과했습니다. 산출 파일 하나만 작성했고, raw·키워드 사전 외 다른 파일은 열어 보지 않았으며 웹·git은 쓰지 않았습니다.
+
+## 재확인분 판정 결과 — `08-international-stem-arts.json`
+
+**① 판정 수 / raw 일치** — 19건 전부 판정. raw `items`(19건)와 길이·id 집합·순서 모두 일치. (`미확인_후보` 2건·`배제` 4건은 건드리지 않음)
+
+**② `_학교밖` 분포** — 명시가능 2 · 요건없음 11 · 확인필요 4 · 불가 2
+- **명시가능:** IRO('or equivalent' 명시), 토요타 드림카(검정고시·학교 밖 명시)
+- **불가:** SIN Exam(교사 등록·감독 응시 필수, 자가응시 불가), KJWP(한국 고교 재학 명시)
+- **확인필요:** COMC(9/15부터 전일제 재학 요건), KYPT(순수 자습생 재학 요건), CyberPatriot(학교·단체 스폰서 필수), FAI(국내 예선 경로 미확인)
+
+**③ 마감일 2027-01-31 이전** — 2건: 토요타 드림카(2027-01-13), VEX 한국(IQ 2027-01-15). *참고로 IRO Early bird(2026-12-15)·Slingshot(2027-02-05)·VEX V5(2027-01-23)도 임박하나, 기록상 마감일 필드는 각각 Standard/최종 마감으로 적고 임박분은 `_재검증`에 남겼습니다.*
+
+**④ 판정이 어려웠던 것 (3건)**
+- **국제성 true/false 가름** — 한국 레그가 있는 글로벌 대회들. KYPT·KJWP·VEX·FLL·토요타는 기록이 "국내 선발전/국내 리그"를 서술 → `false`(기준: 국내 선발전도 false). 반면 FAI는 기록이 FAI(국제기구) 주최 국제 대회 자체를 서술 → `true`로 갈랐습니다. 이 가름에 맞춰 `국제대회` 키워드도 국내 레그에서는 뺐습니다.
+- **비용_구분 null** — KYPT(공공 후원이나 참가비 미기재)·CyberPatriot(국제팀은 협약)·FLL(팀비 존재하나 금액 미확인)은 금액을 지어내지 않고 `null` + `_재검증` 처리("0원"과 "못 쟀다"를 구분).
+- **`_지도자필요` null** — VEX·FLL은 성인 코치가 사실상 필요하나 raw 기록에 명시가 없어 규칙대로 `null`(기록에 없으면 null)로 두고 메모에 남겼습니다.
+
+**⑤ 파싱·대조 확인** — 스크립트로 완료: JSON 파싱 OK, 길이·id 집합·순서 일치, 허용값 위반 0건(`_학교밖`·`_학원단체`·`비용_구분`·`미국입시_관련도`·`_접수월_근거`·과목태그·키워드 사전·불린/날짜 형식 전부 통과).

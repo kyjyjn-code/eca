@@ -1,0 +1,21 @@
+Ignoring 9 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["C:/Users/Pro User/OneDrive/2. 교수부장/1. SDC/4. 외부활동 리서치/EC Researcher"].hasTrustDialogAccepted: true in C:\Users\Pro User\.claude.json.
+완료했습니다. 검증 전부 통과했습니다.
+
+## 재확인분 판정 결과 (02 국내 올림피아드·경시대회)
+
+**① 판정 수** — raw `items` 15건 = 산출 15건. id 집합·순서까지 완전히 일치.
+
+**② `_학교밖` 분포** — 요건없음 7 · 확인필요 4 · 명시가능 2 · 불가 2
+- **명시가능**(학교 밖도 지원 가능 명시): KITPA 청소년 IT학술대회, KIYO4i 세계청소년올림피아드
+- **불가**(검정고시·홈스쿨 지원 불가 명시): 한국 뇌캠프(고1 재학·재학증명 필수), IOI 한국대표 선발과정(비재학생 불가)
+
+**③ 마감 2027-01-31 이전** — 1건: `kitpa-youth-it-academic-conference-2027w`(일반접수 마감 2027-01-03, 현재 접수 진행 중). 나머지 14건은 2027 회차 미공개 또는 이미 마감된 회차라 `마감일 = null`.
+
+**④ 판정이 까다로웠던 3건**
+- **KITPA 청소년 IT학술대회** — 9~12만 원을 선지급하고 민간 학술지·DBpia에 게재하는 구조라 `미국입시_관련도`를 **낮음**으로 두고, 비용·게재 가치를 학부모에게 고지하도록 `_재검증`에 명시(가드레일: 참고용 분류).
+- **프리미어로봇리그(PRL)** — 재학 요건 자체는 없어 `_학교밖`은 요건없음이지만, 'FTC 참가팀 전용 + 선착순 20팀 조기마감'이라는 **별개의 진입장벽**이 커서 신규팀 참가 가능 여부를 `_재검증`으로 분리해 남김.
+- **비용_구분이 미상인 4건**(WRO·한국창의코딩대회·CODEGATE·CCE·삼성휴먼테크) — sweep 큐레이션 관례(`kjmo-2027` 등)에 맞춰 억측하지 않고 `null` + `_재검증`에 "비용 재검증필요"로 처리. CODEGATE·삼성은 통상 무료로 알려졌으나 공식 미명시라 추정을 값으로 굳히지 않음.
+
+**⑤ 파싱·대조** — `node`로 JSON 파싱 OK, raw와 길이·id 집합·순서 일치 확인, 허용값(`비용_구분`·`미국입시_관련도`·`_학교밖`·`_학원단체`·`_접수월_근거`) 위반 0건, `키워드`는 `data/keywords.json` 사전 안에서만, `과목태그`는 표준 목록 안에서만 쓴 것까지 스크립트로 확인했습니다.
+
+산출 파일 `data/curated/2026-12-verify/02-olympiad-domestic.json` 하나만 썼고, raw·다른 파일은 건드리지 않았으며 웹 접근·git 명령은 쓰지 않았습니다.

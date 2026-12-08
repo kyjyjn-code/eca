@@ -1,0 +1,6041 @@
+{
+  "기준일": "2026-12-08",
+  "월": "2026-12",
+  "curated파일": "_합침.json",
+  "신규": [
+    {
+      "id": "jspeech-2027",
+      "활동명": "중앙일보 영어말하기대회 (JoongAng English Speech Competition) — 2027 회차 미공개, 2026년 회차 기준",
+      "주최": "주최 중앙일보·Korea JoongAng Daily·주한영국대사관 / 주관 ESU KOREA / 후원 주한영국문화원·국민대학교 / 협찬 한국수력원자력(주)",
+      "마감일": null
+    },
+    {
+      "id": "optimist-korea-oratorical-2027",
+      "활동명": "Optimist Korea Oratorical Contest (옵티미스트 코리아 연설 대회) — 2027 시즌 미공개, 2026년 대회 기준",
+      "주최": "Optimist Korea (옵티미스트 재단 한국 본부, 2022년 설립, 단체 고유번호 620-82-88882 표기) — 미국 Optimist International 의 Oratorical Contest 를 한국에서 운영",
+      "마감일": null
+    },
+    {
+      "id": "optimist-korea-essay-2027",
+      "활동명": "Optimist Korea Essay Contest (옵티미스트 코리아 에세이 대회) — 2027 시즌 미공개, 2026년 대회 기준",
+      "주최": "Optimist Korea (옵티미스트 재단 한국 본부)",
+      "마감일": null
+    },
+    {
+      "id": "soleil-mun-2027",
+      "활동명": "SOLEIL Model United Nations (SOLEIL MUN) — 제4회 미공개, 제3회(2026-03-29) 기준",
+      "주최": "옵티미스트 코리아 (옵티미스트 재단 한국 본부)",
+      "마감일": null
+    },
+    {
+      "id": "chuncheon-youth-english-speech-2027",
+      "활동명": "춘천시 청소년 영어 스피치 대회 — 2027(제5회) 미공개, 2026 제4회 기준",
+      "주최": "춘천시·강원일보 (문의 춘천시 교육도시과)",
+      "마감일": null
+    },
+    {
+      "id": "peec-language-festival-2027",
+      "활동명": "Language Festival 영어 말하기 대회 (평택시국제교류재단) — 2027(제8회) 미공개, 2026 제7회 기준",
+      "주최": "평택시국제교류재단 평택영어교육센터 (후원 경기도평택교육지원청)",
+      "마감일": null
+    },
+    {
+      "id": "korea-herald-english-speech-2027",
+      "활동명": "코리아헤럴드 영어스피치대회 (The Korea Herald English Speech Contest) — 2027(제56회) 미공개, 2026 제55회 기준",
+      "주최": "공동주최 헤럴드미디어그룹(코리아헤럴드·헤럴드경제)·주한호주대사관",
+      "마감일": null
+    },
+    {
+      "id": "muny-winter-2027",
+      "활동명": "2027 UN 청소년 미래 정상 회의 Winter Session (MUNY9)",
+      "주최": "서울YMCA (기획·운영 MUNY 사무국)",
+      "마감일": "2026-12-18"
+    },
+    {
+      "id": "kmun-2027",
+      "활동명": "고려대 모의유엔 KMUN 2027",
+      "주최": "고려대학교 국제기구학회 KIOSS (KMUN 2027 사무국) — 2008년부터 주관",
+      "마감일": "2026-12-08"
+    },
+    {
+      "id": "hmca-2027",
+      "활동명": "Harvard Model Congress Asia (HMCA) 2027",
+      "주최": "Harvard Model Congress Asia (하버드대 재학생이 운영하는 비영리 프로그램) · 개최 협력 서울시립대학교",
+      "마감일": null
+    },
+    {
+      "id": "ymun-korea-2027",
+      "활동명": "Yale Model United Nations Korea (YMUN Korea) — 2027(XV) 미공개, 2026 제14회(XIV) 기준",
+      "주최": "Yale MUN Korea 사무국 (Yale Secretariat) — 예일대 학생 운영",
+      "마감일": null
+    },
+    {
+      "id": "world-scholars-cup-2027",
+      "활동명": "World Scholar's Cup 2027 (한국 라운드 일정 미공개 — 2026년 Seoul Round·Seoul Global Round 기준)",
+      "주최": "World Scholar's Cup",
+      "마감일": null
+    },
+    {
+      "id": "ocean-territory-debate-2027",
+      "활동명": "2026 청소년 해양영토 토론대회 — 2027년 미공개",
+      "주최": "해양수산부 / 주관 한국해양재단",
+      "마감일": null
+    },
+    {
+      "id": "biosafety-debate-2027",
+      "활동명": "바이오안전성·바이오산업 토론대회 — 2027 미공개, 2026년 대회 기준",
+      "주최": "주최 한국생명공학연구원 / 주관 한국바이오안전성정보센터 / 후원 산업통상부",
+      "마감일": null
+    },
+    {
+      "id": "mtn-economy-speech-2027",
+      "활동명": "MTN 경제스피치대회 — 2027(제13회) 미공개, 2026 제12회 기준",
+      "주최": "주최 MTN 머니투데이방송 / 후원 금융감독원·금융투자협회·키즈스피치 마루지 / 협찬 교보증권",
+      "마감일": null
+    },
+    {
+      "id": "wfuna-wave-statement-2027",
+      "활동명": "UN SDGs Wave Statement 영어 에세이 & 스피치 대회 — 2027 미공개, 2026년 대회 기준",
+      "주최": "주최 (사)해양복원환경단체 블루사이렌 / 주관 WFUNA(유엔협회세계연맹) / 후원 서울YMCA",
+      "마감일": null
+    },
+    {
+      "id": "hafs-mimun-2027",
+      "활동명": "HAFS MIMUN (용인한국외국어대학교부설고등학교 중학생 모의유엔) — 2027(제21회) 미공개, 2026 제20회 기준",
+      "주최": "용인한국외국어대학교부설고등학교(HAFS) 모의유엔 학생 운영진 — 2005년부터 이어진 학생 주도 대회",
+      "마감일": null
+    },
+    {
+      "id": "ksmun-2027",
+      "활동명": "KSMUN (Korea Students Model United Nations, 한국청소년모의유엔) — 2027 미공개, KSMUN 2026 기준",
+      "주최": "한국학생외교연합(KADIS) — 서울 기반의 학생 주도 비영리 학술·외교 단체, 별도 학생 사무국 운영",
+      "마감일": null
+    },
+    {
+      "id": "btf-un-youth-delegate-speech-2027",
+      "활동명": "2027 UN 청소년 대표단 선발 스피치 대회 「로드 투 UN」 (푸른나무재단)",
+      "주최": "BTF 푸른나무재단(청소년폭력예방재단)",
+      "마감일": null
+    },
+    {
+      "id": "ippf-2027",
+      "활동명": "International Public Policy Forum (IPPF) 2026-27 — 고등학생 국제 서면·구두 토론 대회",
+      "주최": "Brewer Foundation · New York University (IPPF)",
+      "마감일": null
+    },
+    {
+      "id": "ted-ed-student-talks",
+      "활동명": "TED-Ed Student Talks 프로그램",
+      "주최": "TED-Ed (TED Conferences)",
+      "마감일": null
+    },
+    {
+      "id": "nsda-international",
+      "활동명": "National Speech & Debate Association (NSDA) 국제 회원교 프로그램 — International District Tournament 경로",
+      "주최": "National Speech & Debate Association (미국)",
+      "마감일": null
+    },
+    {
+      "id": "ytn-hufs-youth-english-debate-2027",
+      "활동명": "YTN·한국외대 청소년 영어토론대회 (YTN-HUFS Youth English Debating Championship) — 2027 미공개, 2026년(제17회 중학생 대회) 기준",
+      "주최": "YTN·한국외국어대학교 공동 주최",
+      "마감일": null
+    },
+    {
+      "id": "yangcheon-ai-english-speech-2027",
+      "활동명": "전국 AI 영어스피치 경진대회 (양천구 Y교육박람회) — 2027(제5회) 미공개, 2026 제4회 기준",
+      "주최": "서울 양천구 (Y교육박람회 2026 연계, EBS 협력)",
+      "마감일": null
+    },
+    {
+      "id": "hmun-2027",
+      "활동명": "Harvard Model United Nations (HMUN) 2027 — 74th Session",
+      "주최": "Harvard Model United Nations (Harvard International Relations Council 산하 학생 조직)",
+      "마감일": null
+    },
+    {
+      "id": "ymun-2027",
+      "활동명": "Yale Model United Nations LIII (YMUN, 제53회) — 미국 뉴헤이븐 본대회",
+      "주최": "Yale Model United Nations (예일대 학생 운영)",
+      "마감일": null
+    },
+    {
+      "id": "kmo-2027",
+      "활동명": "한국수학올림피아드(KMO) — 제41회 1차시험·2차시험 (중등부·고등부)",
+      "주최": "대한수학회 (한국수학올림피아드위원회)",
+      "마감일": null
+    },
+    {
+      "id": "kjmo-2027",
+      "활동명": "한국주니어수학올림피아드(KJMO)",
+      "주최": "대한수학회",
+      "마감일": null
+    },
+    {
+      "id": "koi-2027",
+      "활동명": "한국정보올림피아드(KOI) — 2026년도 제43회 기준",
+      "주최": "한국비버정보교육연합(Bebras Informatics Korea) 공고 · 한국정보올림피아드 사무국(koi.or.kr)",
+      "마감일": null
+    },
+    {
+      "id": "kpho-2027",
+      "활동명": "한국물리올림피아드(KPhO) — 일반물리 통신교육·겨울학교 (IPhO·APhO 대표 선발 과정)",
+      "주최": "(사)한국물리학회 물리올림피아드위원회 주관 · 과학기술정보통신부·한국과학창의재단 지원",
+      "마감일": null
+    },
+    {
+      "id": "kps-physics-league-2027",
+      "활동명": "물리대회(The Physics League; TPL) — 한국물리학회",
+      "주최": "한국물리학회",
+      "마감일": null
+    },
+    {
+      "id": "kcho-2027",
+      "활동명": "한국화학올림피아드(KChO) — 여름학교·겨울학교 입교평가 (고등부)",
+      "주최": "대한화학회 화학올림피아드위원회 (한국과학창의재단 지원)",
+      "마감일": null
+    },
+    {
+      "id": "kmchc-2027",
+      "활동명": "한국중학생화학대회(KMChC) — 연 2회(2월·8월), 일반·심화 단계",
+      "주최": "대한화학회 화학올림피아드위원회",
+      "마감일": null
+    },
+    {
+      "id": "keso-2027",
+      "활동명": "한국지구과학올림피아드(KESO) 교육프로그램 — 2026년 제24회 기준",
+      "주최": "한국지구과학올림피아드(KESO) 위원회",
+      "마감일": null
+    },
+    {
+      "id": "kjso-2028",
+      "활동명": "한국중등과학올림피아드(KJSO) 정규 과정·pre(예비) 과정 — IJSO 한국 대표 선발",
+      "주최": "KJSO 사무국(경인교육대학교) · 과학기술정보통신부·한국과학창의재단 지원",
+      "마감일": null
+    },
+    {
+      "id": "kypt-2027",
+      "활동명": "한국청소년물리토너먼트 (KYPT) — IYPT 한국 대표 선발",
+      "주최": "한국물리학회 주최 · KYPT 조직위 주관 (과기정통부·한국과학창의재단·복권위원회·인천대 후원)",
+      "마감일": null
+    },
+    {
+      "id": "kao-2027",
+      "활동명": "한국천문올림피아드(KAO) 교육생(예비/정규) 모집 — 2026 제26회 기준",
+      "주최": "(사)한국천문학회 산하 한국천문올림피아드위원회",
+      "마감일": null
+    },
+    {
+      "id": "kofses-science-creativity-contest-2027",
+      "활동명": "과학창의대회 (자연관찰캠프·과학실험한마당·고등학교과학탐구올림픽·과학동아리창의력페스티벌) — 한국과학교육단체총연합회",
+      "주최": "한국과학교육단체총연합회(한국과교총) · 시·도 과학교육단체총연합회(예선) — 교육부장관상",
+      "마감일": null
+    },
+    {
+      "id": "korea-code-fair-sw-contest-2027",
+      "활동명": "한국코드페어 SW공모전 (제8회 2026 기준) — ISEF 한국대표 선발 연계",
+      "주최": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA) 주최/주관, 시행 (주)알투컴·(주)아이엘",
+      "마감일": null
+    },
+    {
+      "id": "korea-code-fair-hackathon-2027",
+      "활동명": "한국코드페어 해커톤 (제8회 2026 기준)",
+      "주최": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA)",
+      "마감일": null
+    },
+    {
+      "id": "nypc-2027",
+      "활동명": "NYPC (NEXON YOUNG PROGRAMMERS CUP, 옛 넥슨 청소년 프로그래밍 챌린지) — ROOKIE TRACK",
+      "주최": "넥슨",
+      "마감일": null
+    },
+    {
+      "id": "kmc-2027",
+      "활동명": "KMC 한국수학인증시험(예선)·한국수학경시대회(본선) — 연 2회(전기·후기)",
+      "주최": "한국수학교육학회 주최 · 한국수학교육평가원 주관 · 동아일보사 후원",
+      "마감일": null
+    },
+    {
+      "id": "korea-student-invention-exhibition-2027",
+      "활동명": "대한민국학생발명전시회 (제39회 2026 기준) — YIP 청소년 발명가 프로그램 연계",
+      "주최": "지식재산처(옛 특허청) 주최 · 한국발명진흥회 주관",
+      "마감일": null
+    },
+    {
+      "id": "korea-student-creativity-championship-2027",
+      "활동명": "대한민국 학생창의력 챔피언대회 (2026 기준)",
+      "주최": "지식재산처(옛 특허청) 주최 · 한국발명진흥회 주관",
+      "마감일": null
+    },
+    {
+      "id": "national-science-exhibition-2027",
+      "활동명": "전국과학전람회 (제72회 2026 기준)",
+      "주최": "과학기술정보통신부 주최 · 국립중앙과학관 주관",
+      "마감일": null
+    },
+    {
+      "id": "national-student-science-invention-contest-2027",
+      "활동명": "전국학생과학발명품경진대회 (제47회 2026 기준)",
+      "주최": "과학기술정보통신부 주최 · 국립중앙과학관·동아일보 주관",
+      "마감일": null
+    },
+    {
+      "id": "kbo-biology-olympiad-2028",
+      "활동명": "한국생물올림피아드(KBO) — 국제생물올림피아드(IBO) 국가대표 선발 과정 (2027년 제38회 IBO 대상 회차 기준)",
+      "주최": "한국생물올림피아드위원회(한국생물교육학회) · 과학기술정보통신부·한국과학창의재단 지원",
+      "마감일": null
+    },
+    {
+      "id": "middle-school-biology-challenge-2027",
+      "활동명": "중학생생물챌린지 (옛 한국중학생생물대회) — 2026년 제6회 기준",
+      "주최": "한국생물올림피아드위원회 · 한국생물교육학회",
+      "마감일": null
+    },
+    {
+      "id": "koai-2027",
+      "활동명": "2027 한국인공지능올림피아드 (KOAI) — IOAI 2027·APOAI 2027 한국 대표 선발",
+      "주최": "한국정보기술진흥원 (KITPA) — IOAI 국제이사회 인증 기관",
+      "마감일": "2027-01-08"
+    },
+    {
+      "id": "kitpa-youth-it-contest-2027",
+      "활동명": "청소년 IT경시대회 (제7회 2026 기준) — 한국정보기술진흥원",
+      "주최": "한국정보기술진흥원(KITPA)",
+      "마감일": null
+    },
+    {
+      "id": "korea-robot-championship-ftc-2027",
+      "활동명": "2026-2027 코리아로봇챔피언십 (FIRST Tech Challenge 한국 대회 — FIRST Championship 출전 경로)",
+      "주최": "창의공학교육협회 (FEST) — FIRST 한국 파트너",
+      "마감일": null
+    },
+    {
+      "id": "iro-korea-2027",
+      "활동명": "국제로봇올림피아드(IRO) 한국대회 — 2026 제28회 IRO KOREA OPEN 기준",
+      "주최": "(사)국제로봇올림피아드위원회(IROC) 주최 · 한국로봇올림피아드위원회(K-IROC)·(사)대한로봇스포츠협회(KRSA) 주관",
+      "마감일": null
+    },
+    {
+      "id": "bebras-korea-2027",
+      "활동명": "비버챌린지(Bebras Challenge) — 한국비버챌린지 2026 기준",
+      "주최": "한국비버정보교육연합(Bebras Informatics Korea, BIKO) 주최/주관 · 후원: 한국정보과학교육연합회, 넥슨, 한국과학창의재단, EBS 등",
+      "마감일": null
+    },
+    {
+      "id": "math-kangaroo-korea-2027",
+      "활동명": "매쓰캥거루(Math Kangaroo) 국제수학경시대회 — 한국 대회 (2026 기준)",
+      "주최": "Math Kangaroo Korea Association (국제 본부 AKSF 회원국 목록에 등재) · 운영 회사: 트리니타스 교육 그룹",
+      "마감일": null
+    },
+    {
+      "id": "skku-math-english-contest-2027",
+      "활동명": "전국 영어·수학 학력경시대회 (성대경시) — 연 2회(전기·후기), 2026년 후기 제52회 기준",
+      "주최": "시상식이 성균관대학교에서 열리며 접수·운영은 하늘교육(전국 영어/수학학력경시대회 고사진행본부) — 주최·주관 문구는 요강 페이지 본문에서 읽지 못함",
+      "마감일": null
+    },
+    {
+      "id": "national-student-statistics-contest-2027",
+      "활동명": "전국학생통계활용대회 (통계포스터 경진대회) — 제28회 2026 기준",
+      "주최": "통계청(현 국가데이터처) 주최 · 한국통계진흥원 주관",
+      "마감일": null
+    },
+    {
+      "id": "islp-poster-competition-2027",
+      "활동명": "2026~2027 ISLP 국제 통계 포스터 대회 (International Poster Competition) — 한국 접수",
+      "주최": "ISLP(International Statistical Literacy Project — 규정 문서는 iase-web.org 게시) · 한국 접수: 전국학생통계활용대회 운영사무국",
+      "마감일": "2027-02-26"
+    },
+    {
+      "id": "hanwha-science-challenge-2027",
+      "활동명": "한화 사이언스 챌린지 2026 (Hanwha Science Challenge)",
+      "주최": "한화그룹(주최/주관) · 후원 과학기술정보통신부·한국과학창의재단·유네스코(공식 페이지 로고 표기 기준)",
+      "마감일": null
+    },
+    {
+      "id": "kipa-invention-writing-cartoon-contest-2027",
+      "활동명": "전국 초·중학생 발명글짓기·만화 공모전 (제50회 2026 기준)",
+      "주최": "한국발명진흥회 주최·주관 · 협찬 포스코홀딩스",
+      "마감일": null
+    },
+    {
+      "id": "ip-ceo-program-kaist-postech-2027",
+      "활동명": "차세대영재기업인 육성사업 (KAIST IP영재기업인교육원 · POSTECH 영재기업인교육원)",
+      "주최": "지식재산처(옛 특허청)·한국발명진흥회 · 운영: KAIST IP영재기업인교육원, POSTECH 영재기업인교육원",
+      "마감일": null
+    },
+    {
+      "id": "robocup-korea-open-2027",
+      "활동명": "제15회 2027 한국로보컵오픈 (RoboCup Korea Open 2027) — RoboCupJunior 포함",
+      "주최": "(사)한국로보컵협회(RCKA)·로봇신문 주최 · (사)한국로보컵협회 조직위원회 주관",
+      "마감일": null
+    },
+    {
+      "id": "kps-physics-festival-2027",
+      "활동명": "물리페스티벌 (초등학생 / 중·고등학생) — 한국물리학회, 2026 기준",
+      "주최": "한국물리학회",
+      "마감일": null
+    },
+    {
+      "id": "korea-code-fair-online-sw-study-room",
+      "활동명": "한국코드페어 온라인SW공부방 (2026 기준)",
+      "주최": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA)",
+      "마감일": "2026-12-14"
+    },
+    {
+      "id": "dovol-youth-volunteer",
+      "활동명": "청소년자원봉사 DOVOL(두볼) · Do Project (e청소년)",
+      "주최": "성평등가족부 / 한국청소년활동진흥원(총괄 운영·관리), 시·도 청소년활동진흥센터(터전 인증·동아리 승인·시상)",
+      "마감일": null
+    },
+    {
+      "id": "vms-social-welfare-volunteer",
+      "활동명": "VMS 사회복지 자원봉사 인증관리",
+      "주최": "VMS 중앙관리본부 (한국사회복지회관 소재, 누리집 메타 정보에 보건복지부 표기 — 운영 기관의 정식 명칭은 첫 화면에 없음)",
+      "마감일": null
+    },
+    {
+      "id": "youth-self-challenge-award-korea",
+      "활동명": "청소년자기도전포상제 (Korea Achievement Award)",
+      "주최": "성평등가족부 / 한국청소년활동진흥원(포상사무국)",
+      "마감일": null
+    },
+    {
+      "id": "youth-special-assembly-2027",
+      "활동명": "청소년특별회의 청소년위원 — 2027년(제23회) 모집 미공개",
+      "주최": "성평등가족부 / 한국청소년활동진흥원",
+      "마감일": null
+    },
+    {
+      "id": "youth-participation-committee",
+      "활동명": "청소년참여위원회 (시·도, 시·군·구)",
+      "주최": "국가 및 지방자치단체 (지원: 성평등가족부·한국청소년활동진흥원, 시·도 청소년활동진흥센터)",
+      "마감일": null
+    },
+    {
+      "id": "youth-steering-committee",
+      "활동명": "청소년운영위원회 (청소년수련시설)",
+      "주최": "각 청소년수련시설(청소년수련관·문화의집 등) / 성평등가족부·한국청소년활동진흥원",
+      "마감일": null
+    },
+    {
+      "id": "online-youth-policy-proposal-contest-2027",
+      "활동명": "온라인 청소년 정책제안 공모전 (2026년 기준)",
+      "주최": "성평등가족부 / 한국청소년활동진흥원 (문의: 한국청소년활동진흥원 02-330-2899)",
+      "마감일": null
+    },
+    {
+      "id": "youth-participation-essay-contest-2027",
+      "활동명": "청소년 참여활동 수기 공모전 (2026년 기준)",
+      "주최": "성평등가족부 / 한국청소년활동진흥원",
+      "마감일": null
+    },
+    {
+      "id": "youth-global-competency-delegation-2027",
+      "활동명": "청소년 글로벌 역량강화 사업 파견대표단 (옛 국가 간 청소년 교류, 2026년 기준)",
+      "주최": "성평등가족부(주최) / 한국청소년활동진흥원(주관, 청소년교류센터 02-330-2897)",
+      "마감일": null
+    },
+    {
+      "id": "youth-global-invitation-cultural-exchange-2027",
+      "활동명": "청소년 글로벌 역량강화 초청사업 자기주도적 문화교류회 (2026년 한-튀르키예 기준)",
+      "주최": "성평등가족부 / 한국청소년활동진흥원",
+      "마감일": null
+    },
+    {
+      "id": "korea-talent-award-2027",
+      "활동명": "2026 대한민국 인재상 (고등학생·청소년 부문) — 2027년 미공개",
+      "주최": "교육부 · 한국장학재단",
+      "마감일": null
+    },
+    {
+      "id": "seoul-youth-volunteer-contest-2027",
+      "활동명": "서울청소년자원봉사대회 (2026년 기준)",
+      "주최": "서울특별시, 성평등가족부 (주관: 서울특별시립청소년활동진흥센터, 한국청소년활동진흥원)",
+      "마감일": null
+    },
+    {
+      "id": "seoul-children-youth-award-2027",
+      "활동명": "서울특별시 시민상 (어린이 및 청소년상) (2026년 기준)",
+      "주최": "서울특별시",
+      "마감일": null
+    },
+    {
+      "id": "mizy-seoul-bangkok-youth-exchange-2027",
+      "활동명": "서울-방콕 청소년 문화교류 (시립청소년문화교류센터 MIZY, 2026년 기준)",
+      "주최": "시립청소년문화교류센터 MIZY (미지센터, 서울특별시 시립 청소년 시설)",
+      "마감일": null
+    },
+    {
+      "id": "mizy-sydney-global-talent-2027",
+      "활동명": "2027 시드니 글로벌 인재양성 프로그램 (시립청소년문화교류센터 MIZY)",
+      "주최": "시립청소년문화교류센터 MIZY (미지센터) 교류협력팀",
+      "마감일": null
+    },
+    {
+      "id": "young-eco-hero-awards-2027",
+      "활동명": "International Young Eco-Hero Awards 2027 (Action for Nature)",
+      "주최": "Action for Nature (미국 비영리)",
+      "마감일": "2027-02-28"
+    },
+    {
+      "id": "international-childrens-peace-prize-2027",
+      "활동명": "International Children's Peace Prize (KidsRights) — 2027 추천 일정 미공개",
+      "주최": "KidsRights Foundation (네덜란드)",
+      "마감일": null
+    },
+    {
+      "id": "earth-prize-2027",
+      "활동명": "The Earth Prize 2027",
+      "주최": "The Earth Prize (The Earth Foundation)",
+      "마감일": "2027-01-10"
+    },
+    {
+      "id": "goodneighbors-hope-letter-contest-2027",
+      "활동명": "굿네이버스 희망편지쓰기대회 (2026년 제18회 기준)",
+      "주최": "굿네이버스 (후원: 교육부·외교부·문화체육관광부·보건복지부·성평등가족부·고용노동부·국민권익위원회 — 대회 안내 페이지 후원 로고)",
+      "마감일": null
+    },
+    {
+      "id": "rotary-youth-exchange",
+      "활동명": "Rotary Youth Exchange (로타리 청소년 교환)",
+      "주최": "Rotary International (각국 로타리클럽·지구가 후원)",
+      "마감일": null
+    },
+    {
+      "id": "rotary-interact-clubs",
+      "활동명": "Interact Club (로타리 인터랙트 클럽)",
+      "주최": "Rotary International (후원 로타리클럽이 지도)",
+      "마감일": null
+    },
+    {
+      "id": "missing-maps",
+      "활동명": "Missing Maps (인도주의 지도 그리기 원격 봉사)",
+      "주최": "Missing Maps (창립: American Red Cross, British Red Cross, Humanitarian OpenStreetMap Team, Médecins Sans Frontières)",
+      "마감일": null
+    },
+    {
+      "id": "distributed-proofreaders",
+      "활동명": "Distributed Proofreaders (Project Gutenberg 전자책 교정 봉사)",
+      "주최": "Distributed Proofreaders Foundation",
+      "마감일": null
+    },
+    {
+      "id": "ted-translators",
+      "활동명": "TED Translators (TED 강연 자막 번역 봉사)",
+      "주최": "TED",
+      "마감일": null
+    },
+    {
+      "id": "amnesty-write-for-rights-2026",
+      "활동명": "국제앰네스티 2026 인권을 위한 편지쓰기 Write for Rights (W4R)",
+      "주최": "국제앰네스티 한국지부",
+      "마감일": null
+    },
+    {
+      "id": "hoby-world-leadership-congress-2027",
+      "활동명": "HOBY World Leadership Congress 2027",
+      "주최": "Hugh O'Brian Youth Leadership (HOBY)",
+      "마감일": null
+    },
+    {
+      "id": "mof-economy-camp-2026",
+      "활동명": "2026 경제캠프 (재정경제부) — 2027년 미공개",
+      "주최": "재정경제부(경제교육정책팀) — 보도자료 본문에는 재정경제부만 명시(운영 기관은 첨부 공고 확인 필요)",
+      "마감일": null
+    },
+    {
+      "id": "bok-youth-economics-lecture",
+      "활동명": "한국은행 청소년 경제강좌 (외부 출강 · 한은 내방)",
+      "주최": "한국은행 경제교육실",
+      "마감일": null
+    },
+    {
+      "id": "archives-record-love-contest-2026",
+      "활동명": "2026년 제19회 기록사랑 공모전 — 2027년 제20회 미공개",
+      "주최": "행정안전부 국가기록원 (교육부 장관상 포함)",
+      "마감일": null
+    },
+    {
+      "id": "cyber-guardians-security-camp-2026",
+      "활동명": "2026 사이버 가디언즈 보안캠프 (중학생) — 2027년 미공개",
+      "주최": "과학기술정보통신부 / 주관 한국정보보호산업협회(KISIA)",
+      "마감일": null
+    },
+    {
+      "id": "kisa-jeonnam-gwangju-youth-climate-shortform-2026",
+      "활동명": "2026년 전남광주 청소년 기후행동(디지털편) AI 활용 숏폼 공모전",
+      "주최": "한국인터넷진흥원(KISA) 공지 게시 · 한국인터넷진흥원장상 포함 (주최 표기는 공지에 별도 없음)",
+      "마감일": "2026-12-04"
+    },
+    {
+      "id": "youth-ocean-olympiad-2026",
+      "활동명": "청소년 해양올림피아드 (중학생) — 2027년 미공개",
+      "주최": "해양수산부 / 주관 한국해양재단",
+      "마감일": null
+    },
+    {
+      "id": "moleg-youth-legislation-officer-2026",
+      "활동명": "2026 청소년법제관 · 제19기 어린이법제관 — 2027년 미공개",
+      "주최": "법제처",
+      "마감일": null
+    },
+    {
+      "id": "korea-youth-startup-competition-2027",
+      "활동명": "2026 대한민국 청소년 창업경진대회 — 2027년 미공개",
+      "주최": "교육부 · 17개 시·도교육청 / 운영 한국청년기업가정신재단(YEEP)",
+      "마감일": null
+    },
+    {
+      "id": "cansat-competition-2026",
+      "활동명": "2026 캔위성 경연대회 (슬기부·고등학생) — 2027년 미공개",
+      "주최": "우주항공청(2026년 보도 기준) / 주관 KAIST 인공위성연구소",
+      "마감일": null
+    },
+    {
+      "id": "cansat-experience-camp-2026",
+      "활동명": "2026 캔위성 체험캠프 (초등 5~6학년 ~ 중학생) — 2027년 미공개",
+      "주최": "우주항공청(2026년 보도 기준) / 주관 KAIST 인공위성연구소",
+      "마감일": null
+    },
+    {
+      "id": "whitehat-contest-2026",
+      "활동명": "화이트햇 2026 콘테스트 (학생 트랙 청소년부) — 2027년 미공개",
+      "주최": "대한민국 국방부 / 주관 사이버작전사령부",
+      "마감일": null
+    },
+    {
+      "id": "news-reading-diary-contest-2027",
+      "활동명": "제8회 뉴스읽기 뉴스일기 공모전",
+      "주최": "한국언론진흥재단 (운영사무국 위탁: ㈜씽굿커뮤니케이션)",
+      "마감일": null
+    },
+    {
+      "id": "kopri-21c-dasan-junior-2027",
+      "활동명": "극지연구소 청소년 북극연구체험단 「21C 다산주니어」",
+      "주최": "극지연구소(KOPRI) · 해양수산부",
+      "마감일": null
+    },
+    {
+      "id": "nie-ecology-club-contest-2026",
+      "활동명": "제10회 생태동아리 탐구대회 (국립생태원) — 2027년 미공개",
+      "주최": "기후에너지환경부 국립생태원",
+      "마감일": null
+    },
+    {
+      "id": "moe-privacy-case-contest-2026",
+      "활동명": "2026 안전한 개인정보 보호 사례 공모전 (교육부) — 2027년 미공개",
+      "주최": "교육부 · 한국교육학술정보원(KERIS)",
+      "마감일": null
+    },
+    {
+      "id": "unikorea-peace-content-contest-2026",
+      "활동명": "2026 평화·통일미래 콘텐츠 공모전 (통일부) — 2027년 미공개",
+      "주최": "통일부",
+      "마감일": null
+    },
+    {
+      "id": "kma-weather-bigdata-contest-2026",
+      "활동명": "2026 날씨 빅데이터 콘테스트 (기상청) — 2027년 미공개",
+      "주최": "기상청 (공모 주제 참여기관: 한국전력공사, 축산물품질평가원)",
+      "마감일": null
+    },
+    {
+      "id": "youth-science-newspaper-contest-2026",
+      "활동명": "제11회 전국청소년과학신문공모전 (국립대구과학관) — 2027년 제12회 미공개",
+      "주최": "국립대구과학관 (대상: 부총리 겸 과학기술정보통신부 장관상)",
+      "마감일": null
+    },
+    {
+      "id": "nhrc-human-rights-contest-2026",
+      "활동명": "2026 인권공모전 (국가인권위원회) — 2027년 미공개",
+      "주최": "국가인권위원회 (운영사무국 ㈜씽굿)",
+      "마감일": null
+    },
+    {
+      "id": "kymf-2026",
+      "활동명": "제26회 KYMF 대한민국청소년미디어대전 — 2027년 제27회 미공개",
+      "주최": "서울특별시 / 주관 시립청소년미디어센터(스스로넷)",
+      "마감일": null
+    },
+    {
+      "id": "kaist-ip-ceo-2027",
+      "활동명": "2027학년도 KAIST IP영재기업인교육원 18기 신입생 선발 (차세대영재기업인)",
+      "주최": "KAIST IP영재기업인교육원(한국과학기술원) — 특허청 지원 사업으로 알려져 있으나 공고문에는 주최 표기 없음(발명교육센터 수료자 전형에서만 특허청 언급)",
+      "마감일": null
+    },
+    {
+      "id": "seoul-bigdata-contest-2026",
+      "활동명": "2026 서울시 빅데이터 활용 경진대회 — 2027년 미공개",
+      "주최": "서울특별시(서울 열린데이터광장) — 창업 부문 수상자는 행정안전부 주최 범정부 창업경진대회 본선 진출",
+      "마감일": null
+    },
+    {
+      "id": "youth-forest-love-contest-2026",
+      "활동명": "제36회 전국 청소년 숲사랑 작품공모전 — 2027년 제37회 미공개",
+      "주최": "산림청 · (사)한국숲사랑청소년단(그린레인저)",
+      "마감일": null
+    },
+    {
+      "id": "kbsi-junior-doctor-2027",
+      "활동명": "한국기초과학지원연구원(KBSI) 주니어닥터",
+      "주최": "한국기초과학지원연구원(KBSI) — 대덕특구 연구기관·공공기관·대학 참여",
+      "마감일": null
+    },
+    {
+      "id": "kasa-space-pathfinder-2026",
+      "활동명": "우주항공 현장탐방 프로그램 「경상권-스페이스 패스파인더」 (우주항공청, 고등학생·시범운영)",
+      "주최": "우주항공청",
+      "마감일": null
+    },
+    {
+      "id": "kywa-youth-global-competency-2026",
+      "활동명": "청소년 글로벌 역량강화 (국가 간 청소년교류) 파견대표단 — 2027년 미공개",
+      "주최": "성평등가족부 / 한국청소년활동진흥원",
+      "마감일": null
+    },
+    {
+      "id": "mogef-youth-international-programs",
+      "활동명": "성평등가족부 청소년 국제교류 사업 — 국제회의 참가단 · 청소년 해외자원봉사단 · 청소년 국외역사체험활동",
+      "주최": "성평등가족부 / 한국청소년활동진흥원(일부는 수행 기관 공모 방식)",
+      "마감일": null
+    },
+    {
+      "id": "youth-ocean-talent-school-2026",
+      "활동명": "청소년 해양인재학교 (중학생·학교 밖 청소년) — 2027년 미공개",
+      "주최": "해양수산부 / 주관 한국해양재단 · 서울대학교 지구환경과학부",
+      "마감일": null
+    },
+    {
+      "id": "science-museum-citizen-debate-2026",
+      "활동명": "국립중앙과학관 『시민 참여형 과학 대토론회』 패널·청중 모집",
+      "주최": "국립중앙과학관(공지 게시 · 산업기술팀)",
+      "마감일": "2026-12-03"
+    },
+    {
+      "id": "yygs-2027",
+      "활동명": "Yale Young Global Scholars (YYGS) 2027",
+      "주최": "Yale University (Yale Young Global Scholars)",
+      "마감일": "2027-01-06"
+    },
+    {
+      "id": "sumac-2027",
+      "활동명": "Stanford University Mathematics Camp (SUMaC) 2027",
+      "주최": "Stanford Pre-Collegiate Studies (Stanford University)",
+      "마감일": "2027-01-07"
+    },
+    {
+      "id": "stanford-pre-collegiate-summer-institutes-2027",
+      "활동명": "Stanford Pre-Collegiate Summer Institutes 2027 (온라인)",
+      "주최": "Stanford Pre-Collegiate Studies (Stanford University)",
+      "마감일": null
+    },
+    {
+      "id": "stanford-summer-humanities-institute-2027",
+      "활동명": "Stanford Summer Humanities Institute (SHI) 2027",
+      "주최": "Stanford Pre-Collegiate Studies (Stanford University)",
+      "마감일": null
+    },
+    {
+      "id": "stanford-summer-session-high-school-2027",
+      "활동명": "Stanford Summer Session 2027 (High School Summer College)",
+      "주최": "Stanford University (Stanford Summer Session)",
+      "마감일": "2027-01-20"
+    },
+    {
+      "id": "wharton-global-youth-on-campus-2027",
+      "활동명": "Wharton Global Youth Program 2027 — 필라델피아 캠퍼스 여름 프로그램 (Leadership in the Business World 등 9개)",
+      "주최": "Wharton Global Youth Program, The Wharton School, University of Pennsylvania",
+      "마감일": "2027-01-27"
+    },
+    {
+      "id": "wharton-global-youth-online-2027",
+      "활동명": "Wharton Global Youth Program 2027 — 온라인 여름 프로그램 (Future of the Business World 등)",
+      "주최": "Wharton Global Youth Program, The Wharton School, University of Pennsylvania",
+      "마감일": "2027-01-27"
+    },
+    {
+      "id": "promys-2027",
+      "활동명": "PROMYS (Program in Mathematics for Young Scientists) 2027",
+      "주최": "PROMYS · Boston University",
+      "마감일": null
+    },
+    {
+      "id": "ross-mathematics-program-2027",
+      "활동명": "Ross Mathematics Program 2027",
+      "주최": "The Ross Mathematics Foundation (2026년 개최지: Otterbein University, Rose-Hulman Institute of Technology)",
+      "마감일": null
+    },
+    {
+      "id": "canada-usa-mathcamp-2027",
+      "활동명": "Canada/USA Mathcamp 2027",
+      "주최": "Mathematics Foundation of America (Canada/USA Mathcamp)",
+      "마감일": null
+    },
+    {
+      "id": "ucsb-research-mentorship-program-2027",
+      "활동명": "UC Santa Barbara Research Mentorship Program (RMP) 2027",
+      "주최": "UC Santa Barbara Summer Sessions (Pre-College Programs)",
+      "마감일": "2027-03-09"
+    },
+    {
+      "id": "ucsb-summer-research-academies-2027",
+      "활동명": "UC Santa Barbara Summer Research Academies (SRA) 2027",
+      "주최": "UC Santa Barbara Summer Sessions (Pre-College Programs)",
+      "마감일": "2027-03-02"
+    },
+    {
+      "id": "notre-dame-leadership-seminars-2027",
+      "활동명": "University of Notre Dame Leadership Seminars 2027",
+      "주최": "University of Notre Dame, Office of Pre-College Programs",
+      "마감일": "2027-01-20"
+    },
+    {
+      "id": "harvard-pre-college-program-2027",
+      "활동명": "Harvard Pre-College Program 2027 (Harvard Summer School)",
+      "주최": "Harvard University Division of Continuing Education (Harvard Summer School)",
+      "마감일": "2027-02-10"
+    },
+    {
+      "id": "harvard-secondary-school-program-2027",
+      "활동명": "Harvard Secondary School Program (SSP) 2027",
+      "주최": "Harvard University Division of Continuing Education (Harvard Summer School)",
+      "마감일": "2027-02-10"
+    },
+    {
+      "id": "columbia-pre-college-summer-2027",
+      "활동명": "Columbia University Pre-College Programs — Summer 2027 (NYC Residential · Commuter · Online)",
+      "주최": "Columbia University School of Professional Studies",
+      "마감일": "2027-03-01"
+    },
+    {
+      "id": "cornell-precollege-studies-2027",
+      "활동명": "Cornell University Precollege Studies — Summer 2027",
+      "주최": "Cornell University School of Continuing Education",
+      "마감일": null
+    },
+    {
+      "id": "penn-sas-high-school-summer-2027",
+      "활동명": "Penn Arts & Sciences High School Summer Programs 2027 (Pre-College Residential · Online · Summer Academies)",
+      "주최": "University of Pennsylvania, School of Arts & Sciences (Penn SAS High School Programs)",
+      "마감일": null
+    },
+    {
+      "id": "jhu-pre-college-summer-2027",
+      "활동명": "Johns Hopkins Pre-College Programs & Summer Term 2027",
+      "주최": "Johns Hopkins University (Summer at Hopkins)",
+      "마감일": "2027-02-23"
+    },
+    {
+      "id": "kcl-pre-university-summer-school-2027",
+      "활동명": "King's College London Pre-University Summer School 2027",
+      "주최": "King's College London (Summer Programmes)",
+      "마감일": null
+    },
+    {
+      "id": "downing-college-international-specialist-programme-2027",
+      "활동명": "Downing College (Cambridge) International Specialist Programme 2027 (15–17 years)",
+      "주최": "Downing College, University of Cambridge",
+      "마감일": null
+    },
+    {
+      "id": "fitzwilliam-college-fitzed-summer-school",
+      "활동명": "Fitzwilliam College (Cambridge) FitzEd Summer School",
+      "주최": "Fitzwilliam College, University of Cambridge",
+      "마감일": null
+    },
+    {
+      "id": "trinity-college-essay-prizes-2027",
+      "활동명": "Trinity College, Cambridge 에세이상 (R.A. Butler 정치 · Robson 역사 · Gould 영문학 · Languages and Cultures) — 2027 미공개, 2026 기준",
+      "주최": "Trinity College, University of Cambridge",
+      "마감일": null
+    },
+    {
+      "id": "summer-science-program-2027",
+      "활동명": "Summer Science Program (SSP) 2027",
+      "주최": "Summer Science Program International (비영리, 미국 대학 캠퍼스에서 개최)",
+      "마감일": null
+    },
+    {
+      "id": "yale-summer-program-in-astrophysics-2027",
+      "활동명": "Yale Summer Program in Astrophysics (YSPA) 2027",
+      "주최": "Yale University (Leitner Family Observatory and Planetarium)",
+      "마감일": null
+    },
+    {
+      "id": "pioneer-research-institute-2027",
+      "활동명": "Pioneer Research Institute (Pioneer Academics) — 2027 Spring-through-Summer · Summer term",
+      "주최": "Pioneer Academics (미국의 유료 온라인 연구 프로그램 운영사 — 대학 주최가 아님. Oberlin College 가 학점을 부여)",
+      "마감일": "2026-12-13"
+    },
+    {
+      "id": "beamline-for-schools-2027",
+      "활동명": "CERN Beamline for Schools (BL4S) 2027",
+      "주최": "CERN (유럽입자물리연구소) · DESY · ELSA(본 대학교)",
+      "마감일": "2027-03-12"
+    },
+    {
+      "id": "snu-science-camp-2027",
+      "활동명": "서울대학교 자연과학대학 SNU 자연과학캠프 (자연과학 체험캠프)",
+      "주최": "서울대학교 자연과학대학 · 자연과학대학 시민과학센터",
+      "마감일": null
+    },
+    {
+      "id": "snu-saturday-science-lecture-2027",
+      "활동명": "서울대학교 자연과학대학 토요과학 공개강좌",
+      "주최": "서울대학교 자연과학대학 시민과학센터",
+      "마감일": null
+    },
+    {
+      "id": "snu-high-school-veterinary-academy-2027",
+      "활동명": "서울대학교 수의과대학 고교수의학아카데미",
+      "주최": "서울대학교 수의과대학",
+      "마감일": null
+    },
+    {
+      "id": "snu-american-studies-academy-2027",
+      "활동명": "서울대학교 미국학연구소 미국학 아카데미",
+      "주최": "서울대학교 미국학연구소",
+      "마감일": null
+    },
+    {
+      "id": "postech-science-engineering-exploration-summer-2027",
+      "활동명": "POSTECH 하계 이공계학과대탐험",
+      "주최": "POSTECH(포항공과대학교) 입학팀",
+      "마감일": null
+    },
+    {
+      "id": "supercomputing-youth-camp-2027",
+      "활동명": "KISTI·UNIST 슈퍼컴퓨팅 청소년캠프",
+      "주최": "한국과학기술정보연구원(KISTI) · 울산과학기술원(UNIST)",
+      "마감일": null
+    },
+    {
+      "id": "kast-youth-science-mentoring-2027",
+      "활동명": "한국과학기술한림원 청소년과학영재사사",
+      "주최": "한국과학기술한림원(KAST)",
+      "마감일": null
+    },
+    {
+      "id": "poscodx-ai-youth-challenge-2026",
+      "활동명": "제7회 전국 청소년 AI 창의 경진대회 (2026 AI Youth Challenge)",
+      "주최": "포스코DX 주최 · 동아사이언스 주관 · 교육부, 한국인공지능·소프트웨어산업협회 후원",
+      "마감일": null
+    },
+    {
+      "id": "lg-ai-youth-camp-2027",
+      "활동명": "LG AI 청소년 캠프 4기 (2026 선발 · 2027 교육)",
+      "주최": "LG디스커버리랩(주최) · 서울대학교(교육개발 및 운영)",
+      "마감일": null
+    },
+    {
+      "id": "naver-connect-robotics-cup-2026",
+      "활동명": "네이버 커넥트 로보틱스 컵 2026 (NCRC 2026, powered by NVIDIA Isaac Sim)",
+      "주최": "네이버 커넥트재단 주최 · NVIDIA 후원 · 파트너 네이버랩스·치지직·한국정보교사연합회",
+      "마감일": null
+    },
+    {
+      "id": "teen-mk-test-2026",
+      "활동명": "틴매경TEST 제55회 (매일경제 청소년 경제·금융 이해력 시험, 2026-12-05 시행)",
+      "주최": "(주)매일경제신문사",
+      "마감일": null
+    },
+    {
+      "id": "junior-tesat-2027",
+      "활동명": "주니어 TESAT 2027 (한경 청소년 경제이해력 검증시험, 제47~49회)",
+      "주최": "한국경제신문 (경제교육연구소 · TESAT위원회)",
+      "마감일": "2027-02-08"
+    },
+    {
+      "id": "tesat",
+      "활동명": "TESAT 2027 정기시험 (한경 경제이해력검증시험 · 고교생 응시 가능)",
+      "주최": "한국경제신문 (경제교육연구소 · TESAT위원회)",
+      "마감일": "2027-02-08"
+    },
+    {
+      "id": "korea-design-exhibition-youth-2026",
+      "활동명": "제61회 대한민국디자인전람회 청소년(초·중·고) 부문 (2026)",
+      "주최": "산업통상부 주최 · 한국디자인진흥원, 한국디자인단체총연합회 공동주관",
+      "마감일": null
+    },
+    {
+      "id": "ewha-kyunghyang-music-concours-2027",
+      "활동명": "제76회 이화경향음악콩쿠르 (2027)",
+      "주최": "경향신문 ㅣ 이화여자고등학교",
+      "마감일": null
+    },
+    {
+      "id": "donga-musical-concours-2026",
+      "활동명": "제10회 동아뮤지컬콩쿠르 (2026 접수 · 2027년 1월 본선)",
+      "주최": "동아일보사 (문화사업본부 문화기획팀)",
+      "마감일": null
+    },
+    {
+      "id": "donga-dance-concours-2026",
+      "활동명": "제56회 동아무용콩쿠르 (2026) — 고등부·중등부(발레)·초등부(발레)",
+      "주최": "동아일보사",
+      "마감일": null
+    },
+    {
+      "id": "kyobo-change-leadership",
+      "활동명": "교보교육재단 청소년 리더십 프로그램 '체.인.지'",
+      "주최": "교보교육재단 · 협력 서울대학교 창의리더십을 통한 재능공유연구랩(TDCL), 일본 도쿄 야스다 중고등학교",
+      "마감일": null
+    },
+    {
+      "id": "kyobo-chaekgalpi-letter-contest-2027",
+      "활동명": "교보교육재단 책갈피 독서편지 공모전 (2027 일정 미공개 — 2026 기준)",
+      "주최": "교보교육재단",
+      "마감일": null
+    },
+    {
+      "id": "biky-bikies-2027",
+      "활동명": "제22회 부산국제어린이청소년영화제 어린이청소년집행위원 '비키즈(BIKies)' (2027)",
+      "주최": "부산국제어린이청소년영화제(BIKY)",
+      "마감일": null
+    },
+    {
+      "id": "blue-planet-awareness-contest-2027",
+      "활동명": "2027 Ocean Awareness Contest — Nature of Truth: Environmentalism in an Age of Disinformation",
+      "주최": "Bow Seat Ocean Awareness Programs (미국 비영리)",
+      "마감일": "2027-06-07"
+    },
+    {
+      "id": "wildlife-photographer-young-2027",
+      "활동명": "Young Wildlife Photographer of the Year (런던 자연사박물관, 2026년 접수 회차)",
+      "주최": "The Natural History Museum, London",
+      "마감일": "2026-12-03"
+    },
+    {
+      "id": "sony-world-photography-awards-youth-2027",
+      "활동명": "Sony World Photography Awards 2027 — Youth Competition",
+      "주최": "World Photography Organisation (후원 Sony)",
+      "마감일": "2027-01-05"
+    },
+    {
+      "id": "arteffect-2027",
+      "활동명": "ARTEFFECT 2027 Annual Competition (Unsung Heroes 학생 미술 공모전)",
+      "주최": "ARTEFFECTlmc (Lowell Milken Center for Unsung Heroes 계열 비영리)",
+      "마감일": "2027-04-19"
+    },
+    {
+      "id": "science-without-borders-challenge-2027",
+      "활동명": "Science Without Borders® Challenge 2027 (국제 학생 해양 미술 공모전)",
+      "주최": "Khaled bin Sultan Living Oceans Foundation (2027 후원: International Foundation for Aids to Navigation)",
+      "마감일": "2027-03-01"
+    },
+    {
+      "id": "one-earth-young-filmmakers-contest-2027",
+      "활동명": "One Earth Young Filmmakers Contest 2027",
+      "주최": "One Earth Film Festival (One Earth Collective)",
+      "마감일": "2027-06-25"
+    },
+    {
+      "id": "icefa-lidice-2027",
+      "활동명": "제55회 리디체 국제 어린이 미술전 (55th International Children's Exhibition of Fine Arts Lidice 2027)",
+      "주최": "Lidice Memorial (Památník Lidice, 체코) — 체코 문화부·외교부·교육청소년체육부, 체코 유네스코위원회 후원",
+      "마감일": "2027-02-12"
+    },
+    {
+      "id": "kao-environment-painting-contest-2026",
+      "활동명": "제17회 Kao 국제 어린이 환경 그림 콘테스트 (Kao International Environment Painting Contest for Children, 2026)",
+      "주최": "Kao Corporation (花王, 일본)",
+      "마감일": null
+    },
+    {
+      "id": "global-canvas-2027",
+      "활동명": "Global Canvas 2027 — \"Ecosystem Engineers!\" (David Shepherd Wildlife Foundation 어린이 미술 공모전)",
+      "주최": "David Shepherd Wildlife Foundation (영국 야생동물 보전 재단)",
+      "마감일": "2027-02-16"
+    },
+    {
+      "id": "blue-ocean-competition-2027",
+      "활동명": "Blue Ocean Student Entrepreneur Competition 2027",
+      "주최": "Blue Ocean Competition (Blue Ocean Entrepreneurship Competition)",
+      "마감일": "2027-02-21"
+    },
+    {
+      "id": "john-locke-essay-2027",
+      "활동명": "John Locke Institute Global Essay Prize (2027 — 일정 미공개, 2026 회차 기준)",
+      "주최": "John Locke Institute (영국)",
+      "마감일": null
+    },
+    {
+      "id": "immerse-essay-competition-2027",
+      "활동명": "Immerse Education Essay Competition (2027 라운드)",
+      "주최": "Immerse Education (영국, 유료 여름 프로그램 운영사)",
+      "마감일": null
+    },
+    {
+      "id": "ayn-rand-essay-contests-2027",
+      "활동명": "Ayn Rand Institute 에세이 콘테스트 (Anthem · The Fountainhead · Atlas Shrugged)",
+      "주최": "Ayn Rand Institute (미국)",
+      "마감일": null
+    },
+    {
+      "id": "diamond-challenge-2027",
+      "활동명": "Diamond Challenge 2026-2027 (고교생 창업 대회)",
+      "주최": "Horn Entrepreneurship, University of Delaware",
+      "마감일": "2027-01-14"
+    },
+    {
+      "id": "ihbb-korea-championships-2027",
+      "활동명": "International History Bee and Bowl — Korea Championships (2026-27 시즌, 서울)",
+      "주최": "International Academic Competitions (IAC) Asia",
+      "마감일": "2027-02-06"
+    },
+    {
+      "id": "international-geography-bee-asia-2027",
+      "활동명": "International Geography Bee — Asia (2026-27 시즌, 온라인 예선 ORQE)",
+      "주최": "International Academic Competitions (IAC) Asia",
+      "마감일": null
+    },
+    {
+      "id": "hieec-2027",
+      "활동명": "Harvard International Economics Essay Contest (HIEEC) 2026–27",
+      "주최": "Harvard Undergraduate Economics Association (HUEA, 하버드 학부생 단체)",
+      "마감일": "2027-01-05"
+    },
+    {
+      "id": "hpec-2027",
+      "활동명": "Harvard Pre-Collegiate Economics Challenge (HPEC) 2027",
+      "주최": "Harvard Undergraduate Economics Association (HUEA, 하버드 학부생 단체)",
+      "마감일": null
+    },
+    {
+      "id": "jei",
+      "활동명": "Journal of Emerging Investigators (JEI) 투고",
+      "주최": "Journal of Emerging Investigators (미국 비영리, 대학원생·연구자 자원봉사 심사)",
+      "마감일": null
+    },
+    {
+      "id": "ijhsr",
+      "활동명": "International Journal of High School Research (IJHSR) 투고",
+      "주최": "Terra Science and Education (미국 비영리)",
+      "마감일": null
+    },
+    {
+      "id": "curieux-review",
+      "활동명": "The Curieux Review (옛 Curieux Academic Journal) 투고",
+      "주최": "The Curieux Review (Curieux Academic Journal 창립자들이 만든 후속 발행물. 옛 저널은 2017년 설립된 학생 주도 501(c)(3) 비영리로 소개돼 있다)",
+      "마감일": null
+    },
+    {
+      "id": "the-schola",
+      "활동명": "The Schola (인문·사회과학 고교생 에세이 저널) 투고",
+      "주최": "Veritaum LLC (The Schola, ISSN 2508-7835)",
+      "마감일": null
+    },
+    {
+      "id": "daesan-youth-literary-award-2027",
+      "활동명": "대산청소년문학상 (2027 일정 미공개 — 예년 기준)",
+      "주최": "대산문화재단",
+      "마감일": null
+    },
+    {
+      "id": "patricia-grodd-poetry-prize-2026",
+      "활동명": "Patricia Grodd Poetry Prize for Young Writers (The Kenyon Review) — 2026 접수",
+      "주최": "The Kenyon Review (미국 Kenyon College)",
+      "마감일": "2026-12-15"
+    },
+    {
+      "id": "bennington-young-writers-awards-2027",
+      "활동명": "Bennington College Young Writers Awards (2027 일정 미공개 — 2026 기준)",
+      "주최": "Bennington College (미국)",
+      "마감일": null
+    },
+    {
+      "id": "foyle-young-poets-2027",
+      "활동명": "Foyle Young Poets of the Year Award (2027 일정 미공개 — 2026 기준)",
+      "주최": "The Poetry Society (영국), Foyle Foundation 후원",
+      "마감일": null
+    },
+    {
+      "id": "adroit-prizes-2027",
+      "활동명": "The Adroit Prizes for Poetry and Prose (2027 일정 미공개 — 2026 기준)",
+      "주최": "The Adroit Journal (미국 문예지)",
+      "마감일": null
+    },
+    {
+      "id": "polyphony-lit",
+      "활동명": "Polyphony Lit (고교생 국제 문예지) 투고와 계절 공모 — Winter Contest 2026-2027",
+      "주최": "Polyphony Lit (미국, 고교생 편집진이 운영하는 온라인 문예 플랫폼)",
+      "마감일": "2027-02-28"
+    },
+    {
+      "id": "kpo-2027",
+      "활동명": "제37회 한국철학올림피아드(KPO) · 제35회 국제철학올림피아드(IPO) 국내 예선",
+      "주최": "한국철학회 철학올림피아드 위원회 / 이화여대 철학연구소",
+      "마감일": "2026-12-28"
+    },
+    {
+      "id": "ieo-korea-selection-2027",
+      "활동명": "국제경제올림피아드(IEO) 한국 대표 선발 — 테샛(TESAT) 성적 기준 (2027 공고 미공개)",
+      "주최": "한국경제신문(IEO 한국 대표 선발 주관기관) · 테샛(TESAT)위원회 / 국제대회는 International Economics Olympiad",
+      "마감일": null
+    },
+    {
+      "id": "klo-2027",
+      "활동명": "2026/27 한국언어학올림피아드(KLO) — IOL 2027 국가대표 선발 예선",
+      "주최": "한국언어학올림피아드 조직위원회 (비영리)",
+      "마감일": null
+    },
+    {
+      "id": "gulnara-book-report-contest-2027",
+      "활동명": "글나라 독서감상문 대회 (2027 일정 미공개 — 2026 제15회 기준)",
+      "주최": "(사)한국독서문화재단 / 후원 (주)큐라이트",
+      "마감일": null
+    },
+    {
+      "id": "gangnam-world-youth-baegiljang-2027",
+      "활동명": "강남구 세계청소년백일장 (2027 일정 미공개 — 2026 제2회 기준)",
+      "주최": "서울 강남구 (문의 강남일원독서실, 심사 강남문인협회 위임)",
+      "마감일": null
+    },
+    {
+      "id": "nulondon-ai-futures-challenge-2027",
+      "활동명": "Northeastern University London AI Futures Challenge 2027",
+      "주최": "Northeastern University London",
+      "마감일": null
+    },
+    {
+      "id": "himcm-midmcm-2027",
+      "활동명": "HiMCM / MidMCM (COMAP 고교·중학 수학 모델링 대회) — 2026 회차 종료, 2027 예정",
+      "주최": "COMAP (Consortium for Mathematics and Its Applications)",
+      "마감일": null
+    },
+    {
+      "id": "purple-comet-2027",
+      "활동명": "Purple Comet! Math Meet 2027",
+      "주최": "Purple Comet! Math Meet (비영리, 2003년부터)",
+      "마감일": null
+    },
+    {
+      "id": "immc-2027",
+      "활동명": "IM²C 2027 (International Mathematical Modeling Challenge)",
+      "주최": "IM²C (COMAP · NeoUnion ESC Organization)",
+      "마감일": null
+    },
+    {
+      "id": "physicsbowl-2027",
+      "활동명": "PhysicsBowl 2027 (AAPT)",
+      "주최": "American Association of Physics Teachers (AAPT) · 아시아 접수 ASEEDER",
+      "마감일": "2027-03-03"
+    },
+    {
+      "id": "junior-academy-2027",
+      "활동명": "The Junior Academy (New York Academy of Sciences) — 2027 모집",
+      "주최": "The New York Academy of Sciences",
+      "마감일": null
+    },
+    {
+      "id": "genius-olympiad-2027",
+      "활동명": "GENIUS Olympiad 2027",
+      "주최": "GENIUS Olympiad (Terra Science and Education — 사무국 미국 뉴욕주 Syracuse)",
+      "마감일": "2027-03-01"
+    },
+    {
+      "id": "regeneron-isef-2027",
+      "활동명": "Regeneron ISEF 2027 — 한국 제휴 대회를 통한 출전 경로",
+      "주최": "Society for Science (본선) · 국내 제휴 대회 주관 기관",
+      "마감일": "2026-12-28"
+    },
+    {
+      "id": "nss-space-settlement-contest-2027",
+      "활동명": "NSS Gerard K. O'Neill Space Settlement Contest 2027",
+      "주최": "National Space Society (NSS)",
+      "마감일": "2027-02-15"
+    },
+    {
+      "id": "nasa-space-apps-2027",
+      "활동명": "NASA International Space Apps Challenge (2026 종료 · 2027 미발표)",
+      "주최": "NASA Science Mission Directorate (운영: Booz Allen Hamilton, Mindgrub, SecondMuse) · 각 도시 Local Lead",
+      "마감일": null
+    },
+    {
+      "id": "zero-robotics-2027",
+      "활동명": "Zero Robotics 2027 High School Tournament (MIT)",
+      "주최": "MIT Media Lab · MIT Zero Robotics (NASA Astrobee 연계)",
+      "마감일": "2026-12-16"
+    },
+    {
+      "id": "conrad-challenge-2027",
+      "활동명": "Conrad Challenge 2026-2027",
+      "주최": "Conrad Foundation · Space Center Houston",
+      "마감일": null
+    },
+    {
+      "id": "swift-student-challenge-2027",
+      "활동명": "Apple Swift Student Challenge 2027",
+      "주최": "Apple",
+      "마감일": "2027-02-28"
+    },
+    {
+      "id": "picoctf-2027",
+      "활동명": "picoCTF / CyLab Security Academy 대회 (카네기멜런대) — 2027 일정 미발표",
+      "주최": "Carnegie Mellon University CyLab Security and Privacy Institute (CyLab Security Academy, 옛 picoCTF)",
+      "마감일": null
+    },
+    {
+      "id": "waicy-2026",
+      "활동명": "WAICY 2026 (World Artificial Intelligence Competition for Youth)",
+      "주최": "WAICY (미국 피츠버그 소재 — 페이지에 운영 법인명 없음)",
+      "마감일": null
+    },
+    {
+      "id": "technovation-2027",
+      "활동명": "Technovation Challenge 2026-2027 시즌 (Technovation Girls · 2027 신설 Co-ed 트랙)",
+      "주최": "Technovation (미국 비영리)",
+      "마감일": "2027-03-11"
+    },
+    {
+      "id": "mit-battlecode-2027",
+      "활동명": "MIT Battlecode 2027",
+      "주최": "MIT Battlecode (MIT 학생 운영, 2001년 창설)",
+      "마감일": null
+    },
+    {
+      "id": "acsl-2027",
+      "활동명": "ACSL (American Computer Science League) 2026-27 시즌",
+      "주최": "American Computer Science League (1978년 창설)",
+      "마감일": "2026-12-31"
+    },
+    {
+      "id": "cemc-contests-2027",
+      "활동명": "CEMC 수학·컴퓨팅 경시대회 2026/2027 (워털루대 — Pascal·Cayley·Fermat·Euclid·CCC 등, 해외 학교 참가)",
+      "주최": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+      "마감일": "2027-02-02"
+    },
+    {
+      "id": "bmt-online-2026",
+      "활동명": "Berkeley Math Tournament (BMT) 2026 Online",
+      "주최": "Berkeley Math Tournament (UC 버클리 학생 운영)",
+      "마감일": null
+    },
+    {
+      "id": "hmmt-february-2027",
+      "활동명": "HMMT (Harvard-MIT Mathematics Tournament) February 2027",
+      "주최": "HMMT (하버드·MIT 학생 운영)",
+      "마감일": null
+    },
+    {
+      "id": "iasc-asteroid-search",
+      "활동명": "IASC 소행성 탐색 캠페인 (International Astronomical Search Collaboration)",
+      "주최": "International Astronomical Search Collaboration (IASC, NASA 협력 시민과학)",
+      "마감일": null
+    },
+    {
+      "id": "igem-high-school-2027",
+      "활동명": "iGEM Competition — High School 부문 (2026 요금 기준 · 2027 미발표)",
+      "주최": "iGEM Foundation",
+      "마감일": null
+    },
+    {
+      "id": "nasa-herc-2027",
+      "활동명": "NASA Human Exploration Rover Challenge (HERC) 2027",
+      "주최": "NASA Marshall Space Flight Center",
+      "마감일": null
+    },
+    {
+      "id": "paradigm-challenge-2027",
+      "활동명": "The Paradigm Challenge (2027-05-01 마감 회차)",
+      "주최": "Project Paradigm (The Paradigm Challenge)",
+      "마감일": "2027-05-01"
+    },
+    {
+      "id": "astronomy-photographer-young-2027",
+      "활동명": "ZWO Astronomy Photographer of the Year 19 — Young Competition (2027)",
+      "주최": "Royal Observatory Greenwich (Royal Museums Greenwich) · 후원 ZWO",
+      "마감일": "2027-03-01"
+    },
+    {
+      "id": "nffty-2027",
+      "활동명": "NFFTY 2027 (National Film Festival for Talented Youth) 출품",
+      "주최": "NFFTY (연락처가 SIFF Film Center, Seattle 로 표기됨)",
+      "마감일": "2026-12-11"
+    },
+    {
+      "id": "never-such-innocence-2027",
+      "활동명": "Never Such Innocence International Competition 2026/27 「Through My Eyes」",
+      "주최": "Never Such Innocence (영국 자선단체)",
+      "마감일": "2027-02-26"
+    },
+    {
+      "id": "lions-peace-poster-2027",
+      "활동명": "Lions International Peace Poster Contest 2026-2027 「Harmony in Humanity」",
+      "주최": "Lions Clubs International",
+      "마감일": null
+    },
+    {
+      "id": "csiamun-2027",
+      "활동명": "CSIAMUN XIX (청심국제아카데미 모의유엔, 제19회) — 2027",
+      "주최": "청심국제아카데미(CheongShim International Academy) 학생 조직위원회 (CSIAMUN Secretariat)",
+      "마감일": null
+    },
+    {
+      "id": "wfuna-global-mun-ny-2027",
+      "활동명": "Global Model UN (GMUN) New York 2027 — WFUNA(유엔협회세계연맹)",
+      "주최": "World Federation of United Nations Associations (WFUNA, 유엔협회세계연맹) — 한국 창구는 WFUNA 서울사무국",
+      "마감일": null
+    },
+    {
+      "id": "korea-youth-assembly",
+      "활동명": "대한민국청소년의회 청소년의원 (사단법인 대한민국청소년의회)",
+      "주최": "(사)대한민국청소년의회",
+      "마감일": null
+    },
+    {
+      "id": "iyf-english-speech-2027",
+      "활동명": "IYF 영어말하기대회 (국제청소년연합) — 2027 미공개, 2026 제26회 기준",
+      "주최": "국제청소년연합(IYF)",
+      "마감일": null
+    },
+    {
+      "id": "wro-korea-2027",
+      "활동명": "WRO KOREA (World Robot Olympiad 한국대회)",
+      "주최": "사단법인 그린휴먼IT협회 (WRO Korea 조직위원회)",
+      "마감일": null
+    },
+    {
+      "id": "fll-korea-2027",
+      "활동명": "FIRST LEGO League KOREA (FLL Korea) 2026-2027 시즌",
+      "주최": "사단법인 상상 (FIRST LEGO League KOREA 공식운영기관)",
+      "마감일": null
+    },
+    {
+      "id": "premier-robot-league-fest-2027",
+      "활동명": "프리미어로봇리그(Premier Robot League, PRL) 챔피언십 (창의공학교육협회)",
+      "주최": "창의공학교육협회(FEST) — 코리아로봇챔피언십(FTC)과는 별개의 독립 프로그램이지만 같은 주최 단체가 운영하며 서로 연계됨",
+      "마감일": null
+    },
+    {
+      "id": "asto-sw-thinking-olympiad-2027",
+      "활동명": "제12회 AI·SW사고력올림피아드(ASTO, 구 SW사고력올림피아드)",
+      "주최": "한국인공지능소프트웨어산업협회(KASA), 전자신문, 서울교육대학교 외 국내외 대학·기관 19개 공동개최. 주관: 이티에듀. 후원: 과학기술정보통신부 등.",
+      "마감일": null
+    },
+    {
+      "id": "korea-creative-coding-contest-2027",
+      "활동명": "2026 한국창의코딩대회",
+      "주최": "(사)한국로보컵협회, 로봇신문",
+      "마감일": null
+    },
+    {
+      "id": "codegate-ctf-junior-2026",
+      "활동명": "코드게이트(CODEGATE) 2026 CTF 주니어부",
+      "주최": "과학기술정보통신부 / (사)코드게이트 보안포럼, 매경미디어그룹",
+      "마감일": null
+    },
+    {
+      "id": "cce-youth-2026",
+      "활동명": "사이버공격방어대회(CCE) 청소년부",
+      "주최": "국가정보원, 국가보안기술연구소(주관: 사이버서밋 운영사무국)",
+      "마감일": null
+    },
+    {
+      "id": "kitpa-youth-it-academic-conference-2027w",
+      "활동명": "2027 동계 청소년 IT학술대회 (한국정보기술진흥원, KITPA)",
+      "주최": "한국정보기술진흥원(KITPA)",
+      "마감일": "2027-01-03"
+    },
+    {
+      "id": "aichallenge4all-youth-tracks-2026",
+      "활동명": "모두의 AI를 위한 전국민 AI 경진대회 — 청소년 참가 트랙(AI 창작대회·로보틱스 챌린지)",
+      "주최": "과학기술정보통신부 (주관: 정보통신산업진흥원(NIPA)·한국과학창의재단(KOSAC)·한국지능정보사회진흥원(NIA)·한국정보통신기술협회(TTA); 로보틱스 챌린지는 한국과학창의재단이 주관)",
+      "마감일": null
+    },
+    {
+      "id": "korea-brain-camp-2027",
+      "활동명": "한국 뇌캠프 (국제 뇌과학올림피아드 한국대표 선발전)",
+      "주최": "서울대학교 학습과학연구소 (주최/주관)",
+      "마감일": null
+    },
+    {
+      "id": "kps-girls-physics-camp-2027",
+      "활동명": "KPS 여고생 물리캠프",
+      "주최": "한국물리학회(KPS) 여성위원회 주관",
+      "마감일": null
+    },
+    {
+      "id": "ioi-korea-team-selection-2027",
+      "활동명": "국제정보올림피아드(IOI) 한국대표 선발과정(교육생 선발~국가대표 선발고사)",
+      "주최": "정보올림피아드위원회 주관(저작권·행정: 한국정보과학교육연합회) — 한국정보올림피아드(KOI, koi-2027. 주관: 한국비버정보교육연합)와는 주관 기관이 다른 별개 과정으로 확인됨.",
+      "마감일": null
+    },
+    {
+      "id": "samsung-humantech-highschool-2027",
+      "활동명": "삼성휴먼테크논문대상 고교부문",
+      "주최": "삼성전자 (SAIT 주관)",
+      "마감일": null
+    },
+    {
+      "id": "kgsea-overseas-math-selection-2027",
+      "활동명": "KGSEA 해외 수학팀대회 한국대표 선발·파견 (HMMT·ARML·WMTC)",
+      "주최": "한국영재교육평가원(KGSEA) — 2009년 설립된 비영리 기관, AMC·HMMT·ARML·WMTC 한국 접수를 담당",
+      "마감일": null
+    },
+    {
+      "id": "kiyo4i-2027",
+      "활동명": "세계청소년올림피아드 KIYO4i (Korea International Youth Olympiad)",
+      "주최": "재단법인 세계여성발명기업인협회(World Women Inventors & Entrepreneurs Association, WWIEA), IFIA(국제발명가협회연맹) 후원",
+      "마감일": null
+    },
+    {
+      "id": "national-youth-volunteer-award-2026",
+      "활동명": "제28회 전국청소년자원봉사대회",
+      "주최": "KB라이프생명사회공헌재단 (공동주최: 한국청소년단체협의회·한국중등교장협의회)",
+      "마감일": null
+    },
+    {
+      "id": "youth-social-participation-presentation-2026",
+      "활동명": "제17회 청소년사회참여발표대회",
+      "주최": "민주화운동기념사업회",
+      "마감일": null
+    },
+    {
+      "id": "korea-youth-grand-forum-2026",
+      "활동명": "2026 대한민국 청소년 대토론회 (제22회 대한민국청소년박람회 연계)",
+      "주최": "성평등가족부(주최) / 한국청소년활동진흥원(주관) — 대한민국청소년박람회 연계",
+      "마감일": null
+    },
+    {
+      "id": "unicef-korea-child-council",
+      "활동명": "유니세프 아동의회",
+      "주최": "유니세프한국위원회",
+      "마감일": null
+    },
+    {
+      "id": "korea-rcy-youth-red-cross",
+      "활동명": "청소년적십자(RCY)",
+      "주최": "대한적십자사",
+      "마감일": null
+    },
+    {
+      "id": "savethechildren-earthemble",
+      "활동명": "지구기후팬클럽 어셈블(Earthemble)",
+      "주최": "세이브더칠드런",
+      "마감일": null
+    },
+    {
+      "id": "vank-digital-metaverse-diplomat",
+      "활동명": "반크(VANK) 디지털 메타버스 외교관 · 한국홍보대사",
+      "주최": "반크(VANK, 사이버외교사절단)·외교부 공동",
+      "마감일": null
+    },
+    {
+      "id": "korea-4h-student",
+      "활동명": "한국4-H 학생4-H 활동 (과제경진대회·리더십캠프·미국 파견·대만 교류)",
+      "주최": "한국4-H본부(한국4-H중앙본부)",
+      "마감일": null
+    },
+    {
+      "id": "korea-scout-jamboree",
+      "활동명": "한국스카우트연맹 스카우트 활동·세계스카우트잼버리",
+      "주최": "한국스카우트연맹 (2027 세계잼버리 호스트: 폴란드 ZHP)",
+      "마감일": null
+    },
+    {
+      "id": "girlscout-korea",
+      "활동명": "한국걸스카우트연맹 대원 활동",
+      "주최": "한국걸스카우트연맹",
+      "마감일": null
+    },
+    {
+      "id": "cisv-korea",
+      "활동명": "CISV Korea 국제 상호문화 교육 프로그램 (Village·Youth Meeting·Step Up·Seminar Camp)",
+      "주최": "CISV Korea (CISV International 한국 국가협회, 1965 설립, 서울)",
+      "마감일": null
+    },
+    {
+      "id": "mizy-japan-kansai",
+      "활동명": "미지센터 동아시아 청소년 교류 일본(간사이) 문화 탐방",
+      "주최": "시립청소년문화교류센터(미지센터) — 서울시 설립",
+      "마감일": null
+    },
+    {
+      "id": "mizy-sichuan-camp",
+      "활동명": "미지센터 중국 쓰촨성 초청 청소년캠프",
+      "주최": "시립청소년문화교류센터(미지센터) 문화사업팀",
+      "마감일": null
+    },
+    {
+      "id": "tunza-eco-generation-regional-ambassador",
+      "활동명": "Tunza Eco-generation Regional Ambassador (에코제너레이션 지역 앰배서더)",
+      "주최": "Eco-generation (운영: SAMSUNG E&A) — UNEP 청소년 플랫폼 Tunza 연계",
+      "마감일": null
+    },
+    {
+      "id": "smithsonian-transcription-center",
+      "활동명": "Smithsonian Transcription Center (스미소니언 디지털 자원봉사)",
+      "주최": "Smithsonian Institution (Smithsonian Transcription Center)",
+      "마감일": null
+    },
+    {
+      "id": "girl-up-clubs",
+      "활동명": "Girl Up Clubs (걸업 클럽)",
+      "주최": "Girl Up — Global Fund for Children(501(c)(3) 공익재단)이 운영·후원하는 이니셔티브. (2010년 UN Foundation 이 설립했으나 이후 Global Fund for Children 로 이관됨 — 현 공식 페이지 기준)",
+      "마감일": null
+    },
+    {
+      "id": "global-student-prize",
+      "활동명": "Global Student Prize (글로벌 스튜던트 프라이즈)",
+      "주최": "Varkey Foundation · Chegg.org 공동 (상금 US$100,000)",
+      "마감일": null
+    },
+    {
+      "id": "worldvision-dreampost-2026",
+      "활동명": "월드비전 꿈엽서그리기대회 (2026 제8회)",
+      "주최": "월드비전",
+      "마감일": null
+    },
+    {
+      "id": "codegate-2026-junior-league",
+      "활동명": "코드게이트 2026 국제해킹방어대회 주니어부 (CODEGATE 2026 Junior League)",
+      "주최": "과학기술정보통신부 등 공동주최, 코드게이트 조직위원회 운영",
+      "마감일": null
+    },
+    {
+      "id": "bob-15th-2026",
+      "활동명": "2026 차세대 보안리더 양성 프로그램 BoB 15기",
+      "주최": "과학기술정보통신부·한국인터넷진흥원(KISA)",
+      "마감일": null
+    },
+    {
+      "id": "whitehatschool-4th-2026",
+      "활동명": "2026 차세대 보안리더 양성 프로그램 화이트햇스쿨(WhiteHat School) 4기",
+      "주최": "과학기술정보통신부·한국인터넷진흥원(KISA)",
+      "마감일": null
+    },
+    {
+      "id": "information-security-gifted-education-center",
+      "활동명": "정보보호영재교육원 교육생(서울여대·건양대·대구대·목포대 4개 권역) — 2027학년도는 공고 전",
+      "주최": "교육부·한국교육학술정보원(KERIS) 지정, 운영대학: 서울여자대학교·건양대학교·대구대학교·목포대학교(4개 권역)",
+      "마감일": null
+    },
+    {
+      "id": "kasi-astrophoto-34th",
+      "활동명": "제34회 천체사진공모전",
+      "주최": "한국천문연구원",
+      "마감일": null
+    },
+    {
+      "id": "aichallenge4all-2026-ai-creative",
+      "활동명": "2026 전국민 AI 경진대회 — 인공지능(AI) 창작 경진대회",
+      "주최": "과학기술정보통신부 (주관: 한국과학창의재단 등)",
+      "마감일": null
+    },
+    {
+      "id": "aichallenge4all-2026-robotics-challenge",
+      "활동명": "2026 전국민 AI 경진대회 — 로보틱스 챌린지",
+      "주최": "과학기술정보통신부 (주관: 정보통신산업진흥원·한국과학창의재단·한국지능정보사회진흥원·한국정보통신기술협회)",
+      "마감일": null
+    },
+    {
+      "id": "gwacheon-sciencecenter-2026-ai-shortform",
+      "활동명": "2026 국립과천과학관 AI 활용 숏폼 공모전",
+      "주최": "국립과천과학관",
+      "마감일": null
+    },
+    {
+      "id": "gwacheon-sciencecenter-ai-bootcamp-2026-11",
+      "활동명": "국립과천과학관 인공지능 부트캠프(2026년 11월 회차)",
+      "주최": "국립과천과학관",
+      "마감일": null
+    },
+    {
+      "id": "biodiversity-illustration-ai-contest-2026-21st",
+      "활동명": "제21회 생물다양성 세밀화·AI이미지 공모전",
+      "주최": "기후에너지환경부 국립생물자원관",
+      "마감일": null
+    },
+    {
+      "id": "comfort-women-youth-artwork-contest-2026",
+      "활동명": "2026 일본군 '위안부' 피해자 관련 청소년 작품 공모전",
+      "주최": "성평등가족부",
+      "마감일": null
+    },
+    {
+      "id": "national-data-utilization-contest-2027",
+      "활동명": "국가데이터 활용대회 (국가데이터처·한국통계진흥원, 2026년 'Unbox the Data!' — 2027년도 예년기준)",
+      "주최": "국가데이터처(통계데이터센터) / 한국통계진흥원",
+      "마감일": null
+    },
+    {
+      "id": "nts-youth-tax-work-contest-2027",
+      "활동명": "전국 청소년 세금작품 공모전 (국세청, 2026년 개청 60주년 기념 — 2027년도 예년기준)",
+      "주최": "국세청(주관) / 교육부(후원)",
+      "마감일": null
+    },
+    {
+      "id": "gyeonggi-youth-china-exchange-2027",
+      "활동명": "경기도 청소년 국제교류(청소년 문화 브리지) — 중국 광둥성·장쑤성 (예년 2026년 기준)",
+      "주최": "경기도 (경기도미래세대재단 운영)",
+      "마감일": null
+    },
+    {
+      "id": "gyeonggi-youth-career-march-2027",
+      "활동명": "청소년의 진로를 향한 행진 (경기도미래세대재단, 예년 2026년 기준)",
+      "주최": "경기도 (경기도미래세대재단 운영)",
+      "마감일": null
+    },
+    {
+      "id": "brown-precollege-2027",
+      "활동명": "Brown University Pre-College Programs — Summer@Brown · Leadership Institute · Brown Pre-College Online (2027)",
+      "주최": "Brown University Pre-College Programs (Brown University, School of Professional Studies)",
+      "마감일": "2027-05-07"
+    },
+    {
+      "id": "uchicago-precollege-summer-2027",
+      "활동명": "University of Chicago Pre-College Summer Session — Immersion · Experience · Enrichment · Practicum · Online (2027)",
+      "주최": "University of Chicago, Pre-College / Summer Session",
+      "마감일": null
+    },
+    {
+      "id": "berkeley-precollege-scholars-2027",
+      "활동명": "UC Berkeley Pre-College Scholars — Virtual Track · Residential Track · Non-Credit Track (2027)",
+      "주최": "University of California, Berkeley — Berkeley Pre-College Scholars (Summer Sessions)",
+      "마감일": "2027-05-31"
+    },
+    {
+      "id": "cmu-precollege-summer-2027",
+      "활동명": "Carnegie Mellon University Pre-College Summer Session (일반 유료 과정, 2027)",
+      "주최": "Carnegie Mellon University, Pre-College Programs",
+      "마감일": "2027-03-01"
+    },
+    {
+      "id": "nd-summer-scholars-2027",
+      "활동명": "University of Notre Dame Summer Scholars 2027",
+      "주최": "University of Notre Dame, Office of Pre-College Programs",
+      "마감일": "2027-02-17"
+    },
+    {
+      "id": "nd-iled-2027",
+      "활동명": "University of Notre Dame Summer Scholars — iLED (International Leadership, Enrichment and Development Program) 2027",
+      "주최": "University of Notre Dame, Office of Pre-College Programs (Summer Scholars 산하)",
+      "마감일": "2027-02-17"
+    },
+    {
+      "id": "iowa-young-writers-studio-residential-2027",
+      "활동명": "Iowa Young Writers' Studio — 2-Week Summer Residential Program 2027",
+      "주최": "University of Iowa, Iowa Young Writers' Studio",
+      "마감일": "2027-02-07"
+    },
+    {
+      "id": "iowa-young-writers-studio-online",
+      "활동명": "Iowa Young Writers' Studio — 6-Week Online Creative Writing Courses",
+      "주최": "University of Iowa, Iowa Young Writers' Studio",
+      "마감일": null
+    },
+    {
+      "id": "jhu-cty-2027",
+      "활동명": "Johns Hopkins Center for Talented Youth (CTY) — 온라인/여름 프로그램",
+      "주최": "Johns Hopkins University — Center for Talented Youth (CTY)",
+      "마감일": null
+    },
+    {
+      "id": "imperial-global-summer-school-2027",
+      "활동명": "Imperial College London Global Summer School 2027",
+      "주최": "Imperial College London (Lifelong Learning / Global Summer Experiences)",
+      "마감일": null
+    },
+    {
+      "id": "wharton-hs-data-science-competition-2027",
+      "활동명": "Wharton High School Data Science Competition 2027",
+      "주최": "Wharton School, University of Pennsylvania — Wharton Global Youth Program / Wharton Sports Analytics and Business Initiative",
+      "마감일": "2027-01-26"
+    },
+    {
+      "id": "yonsei-ymun-2027",
+      "활동명": "연세모의유엔총회 (YMUN) 2027",
+      "주최": "연세대학교 글로벌사회공헌원(IGEE) 리더십센터 산하 학생자치기구 YDMUN(Yonsei Delegation for Model United Nations)",
+      "마감일": "2026-12-27"
+    },
+    {
+      "id": "mokwon-finance-academy-2026",
+      "활동명": "목원대학교 전국 고등학생과 함께하는 금융투자아카데미(모의주식투자대회) 2026",
+      "주최": "목원대학교(주최) · 금융경제학과(주관), 지역혁신중심 대학지원체계(RIS) 앵커사업 지원",
+      "마감일": null
+    },
+    {
+      "id": "junior-kaist-2026",
+      "활동명": "주니어 KAIST (Junior KAIST, 구 KAIST 사이버영재교육) 온라인 탐구 플랫폼",
+      "주최": "KAIST 과학영재교육연구원 (2025-08 'KAIST 사이버영재교육'을 '주니어 KAIST'로 개편)",
+      "마감일": null
+    },
+    {
+      "id": "ibs-hibst-2027",
+      "활동명": "IBS 고교생 뇌과학캠프 (HiBST, Highschool camp for Brain Science Training)",
+      "주최": "기초과학연구원(IBS) 인지및사회성연구단",
+      "마감일": null
+    },
+    {
+      "id": "snu-engineering-frontier-camp-2027",
+      "활동명": "서울대학교 공과대학 청소년 공학 프런티어 캠프",
+      "주최": "서울대학교 공과대학(대외협력실)",
+      "마감일": null
+    },
+    {
+      "id": "snu-seoul-biotech-camp-2027",
+      "활동명": "서울대학교 농업생명과학대학 × 서울신문 생명공학캠프",
+      "주최": "서울신문사 × 서울대학교 농업생명과학대학 공동",
+      "마감일": null
+    },
+    {
+      "id": "snu-lesec-youth-biolab-2027",
+      "활동명": "서울대학교 농생명과학공동기기원(NICEM) 생명·환경과학교육센터 청소년 체험학습",
+      "주최": "서울대학교 농업생명과학대학 부설 농생명과학공동기기원(NICEM) 생명·환경과학교육센터",
+      "마감일": null
+    },
+    {
+      "id": "snu-lg-ai-youth-camp-2027",
+      "활동명": "LG AI 청소년 캠프 (LG디스커버리랩 × 서울대학교)",
+      "주최": "LG디스커버리랩 × 서울대학교(교육종합연구원 총괄 운영; 데이터사이언스대학원(GSDS) 대학생 멘토 참여)",
+      "마감일": null
+    },
+    {
+      "id": "snu-gifted-joint-online-precourse-2027",
+      "활동명": "전국 대학부설 과학영재교육원 공동 온라인 선교육과정 (서울대학교과학영재교육원 등 참여)",
+      "주최": "과학기술정보통신부·한국과학창의재단 (전국 대학부설 과학영재교육원 공동, 서울대학교과학영재교육원 등 참여) — 서울대 단독 프로그램 아님",
+      "마감일": null
+    },
+    {
+      "id": "samsung-humantech-paper-award-33",
+      "활동명": "삼성휴먼테크논문대상 (제33회, 고교 부문)",
+      "주최": "삼성전자 종합기술원(SAIT)",
+      "마감일": null
+    },
+    {
+      "id": "prompt-to-film-2026",
+      "활동명": "Prompt to Film 2026 — AI 단편영화 창작 지원",
+      "주최": "재단법인 스마일게이트 퓨처랩",
+      "마감일": null
+    },
+    {
+      "id": "future-bee-challenge-2026",
+      "활동명": "2026 퓨처비 챌린지",
+      "주최": "재단법인 스마일게이트 퓨처랩(운영기관), 주최기관 명시 없음",
+      "마감일": null
+    },
+    {
+      "id": "lg-hellovision-ai-digital-life-contest-2026",
+      "활동명": "2026년 바른 AI·디지털 생활 미디어 콘텐츠 창작 공모전",
+      "주최": "LG헬로비전 (주관: 시청자미디어재단 서울센터, 한국지능정보사회진흥원(NIA))",
+      "마감일": null
+    },
+    {
+      "id": "lg-discovery-lab-youth-ai-program",
+      "활동명": "LG디스커버리랩 청소년 AI 교육 프로그램(상시)",
+      "주최": "LG연암문화재단(LG디스커버리랩 운영)",
+      "마감일": null
+    },
+    {
+      "id": "ai-challenge-for-all-youth-robotics-challenge-2026",
+      "활동명": "전국민 AI 경진대회 — 청소년 로보틱스 챌린지(2026)",
+      "주최": "과학기술정보통신부 (전국민 AI 경진대회 통합공고 산하 트랙, 한국과학창의재단 등 관계기관 운영)",
+      "마감일": null
+    },
+    {
+      "id": "kbedu-ai-ethics-on-camp-2026",
+      "활동명": "청소년 AI윤리ON 캠프(제2회)",
+      "주최": "교보교육재단(한국지능정보사회진흥원(NIA)·SK텔레콤·NC문화재단 공동 운영)",
+      "마감일": null
+    },
+    {
+      "id": "kbedu-teacher-pride-contest-2026",
+      "활동명": "2026 전국 우리쌤 자랑대회",
+      "주최": "교보교육재단",
+      "마감일": null
+    },
+    {
+      "id": "cj-donorscamp-culture-club-2026",
+      "활동명": "2026 CJ도너스캠프 문화동아리",
+      "주최": "CJ나눔재단(CJ도너스캠프)",
+      "마감일": null
+    },
+    {
+      "id": "intl-youth-startup-olympiad-2026",
+      "활동명": "2026 국제 유스 창업 올림피아드",
+      "주최": "서울특별시(주최) / 서울경제진흥원(SBA, 주관)",
+      "마감일": null
+    },
+    {
+      "id": "skbroadband-blossom-youth-music-festival-2026",
+      "활동명": "SK브로드밴드 블러썸 청소년 음악제 2026",
+      "주최": "SK브로드밴드 (협력: LOVE FNC, 드림어스컴퍼니, 딩고)",
+      "마감일": null
+    },
+    {
+      "id": "hyundai-kids-motor-show-contest-2026",
+      "활동명": "제10회 현대키즈모터쇼 공모전",
+      "주최": "현대자동차",
+      "마감일": null
+    },
+    {
+      "id": "toyota-dream-car-art-contest-korea-2027",
+      "활동명": "제20회 토요타 드림 카 아트 콘테스트 (한국 예선)",
+      "주최": "한국토요타자동차 (글로벌 본선 주관: 토요타자동차 본사)",
+      "마감일": "2027-01-13"
+    },
+    {
+      "id": "kumho-young-talent-concert-audition-2027",
+      "활동명": "금호영재콘서트 오디션",
+      "주최": "금호문화재단(금호아시아나문화재단)",
+      "마감일": null
+    },
+    {
+      "id": "kumho-young-artist-concert-audition-2027",
+      "활동명": "금호영아티스트콘서트 오디션",
+      "주최": "금호문화재단(금호아시아나문화재단)",
+      "마감일": null
+    },
+    {
+      "id": "naver-webtoon-high-school-championship-2026",
+      "활동명": "2026 네이버웹툰 고등 최강자전",
+      "주최": "한국만화영상진흥원(KOMACON) × 네이버웹툰",
+      "마감일": null
+    },
+    {
+      "id": "komacon-student-manhwa-contest-2026",
+      "활동명": "제27회 전국학생만화공모전",
+      "주최": "한국만화영상진흥원",
+      "마감일": null
+    },
+    {
+      "id": "29-seconds-film-festival-youth-division-2026",
+      "활동명": "29초영화제 청소년부",
+      "주최": "신한은행·한국경제신문(주관: 29초영화제사무국)",
+      "마감일": null
+    },
+    {
+      "id": "biky-ready-action-2026",
+      "활동명": "부산국제어린이청소년영화제(BIKY) 경쟁부문 '레디~액션!'",
+      "주최": "부산국제어린이청소년영화제(BIKY) 조직위원회",
+      "마감일": null
+    },
+    {
+      "id": "suwon-korea-youth-film-awards-2026",
+      "활동명": "제24회 대한민국청소년영상대전",
+      "주최": "수원시청소년청년재단/수원청소년문화센터",
+      "마감일": null
+    },
+    {
+      "id": "nammok-miral-youth-film-festival-2026",
+      "활동명": "제18회 대한민국청소년밀알영상제",
+      "주최": "남목청소년센터(울산광역시 동구)",
+      "마감일": null
+    },
+    {
+      "id": "miraen-youth-shortform-film-festival-2026",
+      "활동명": "제5회 청소년창작영상제 숏폼 공모전",
+      "주최": "(주)미래엔 / 주관: (사)교사크리에이터협회",
+      "마감일": null
+    },
+    {
+      "id": "unyec-2026",
+      "활동명": "UN청소년환경총회(14th, UNYEC)",
+      "주최": "(사)에코나우, UNEP(유엔환경계획), WFUNA(유엔협회세계연맹) 공동주최",
+      "마감일": null
+    },
+    {
+      "id": "un-biodiversity-youth-forum-2026",
+      "활동명": "UN생물다양성유스포럼",
+      "주최": "(사)에코나우, UNEP(유엔환경계획), IUCN(세계자연보전연맹) 공동주최(2023년부터)",
+      "마감일": null
+    },
+    {
+      "id": "climate-csat-kr-2026",
+      "활동명": "기후수학능력시험(기후수능) 제3회",
+      "주최": "환경재단 어린이환경센터",
+      "마감일": null
+    },
+    {
+      "id": "korea-junior-water-prize-2026",
+      "활동명": "코리아 주니어 워터프라이즈(한국물포럼) — 스톡홀름 주니어 워터프라이즈(SJWP) 한국대표 선발전",
+      "주최": "한국물포럼(Korea Water Forum) 주관, 스웨덴 SIWI 주최 스톡홀름 주니어 워터프라이즈(SJWP)와 연계된 한국 대표 선발전",
+      "마감일": null
+    },
+    {
+      "id": "ng-slingshot-challenge-2027",
+      "활동명": "National Geographic Society Slingshot Challenge (5th Annual / 2027)",
+      "주최": "National Geographic Society",
+      "마감일": "2027-02-05"
+    },
+    {
+      "id": "jqa-environmental-drawing-contest-2027",
+      "활동명": "JQA International Environmental Children's Drawing Contest (제27회)",
+      "주최": "Japan Quality Assurance Organization(JQA) · IQNet 국제인증기구네트워크 (UNICEF 도쿄사무소 후원)",
+      "마감일": "2027-05-31"
+    },
+    {
+      "id": "zayed-sustainability-global-high-schools-2028",
+      "활동명": "Zayed Sustainability Prize — Global High Schools Category (다음 사이클, 2028 시상 예정)",
+      "주최": "Zayed Sustainability Prize (아랍에미리트 아부다비)",
+      "마감일": null
+    },
+    {
+      "id": "pulitzer-fighting-words-poetry-contest-2027",
+      "활동명": "Fighting Words: Poetry in Response to Current Events — Pulitzer Center (연례 시 공모전, 2026년 제9회 기준)",
+      "주최": "Pulitzer Center (K-12 Education 부서 주관, 2018년부터 매년 시행, 2026년 9회차)",
+      "마감일": null
+    },
+    {
+      "id": "wwf-korea-panda-drawing-contest-2026",
+      "활동명": "WWF 판다 그림그리기 대회 (세계자연기금 한국본부, 2026년 회차)",
+      "주최": "세계자연기금(WWF) 한국본부 — 한국영유아보육·교육진흥원, 생태미술 교육기관 그린아트스콜레 협력",
+      "마감일": null
+    },
+    {
+      "id": "julia-wood-history-essay-2027",
+      "활동명": "Julia Wood History Essay Competition (St Hugh's College, Oxford)",
+      "주최": "St Hugh's College, University of Oxford",
+      "마감일": null
+    },
+    {
+      "id": "mary-renault-prize-2027",
+      "활동명": "Mary Renault Classical Reception Essay Prize (St Hugh's College, Oxford)",
+      "주최": "St Hugh's College, University of Oxford",
+      "마감일": null
+    },
+    {
+      "id": "robert-walker-law-essay-2027",
+      "활동명": "Robert Walker Prize for Essays in Law (Trinity College, Cambridge)",
+      "주최": "Trinity College, University of Cambridge",
+      "마감일": null
+    },
+    {
+      "id": "hir-academic-writing-contest",
+      "활동명": "HIR Academic Writing Contest (Harvard International Review)",
+      "주최": "Harvard International Review (Harvard International Relations Council — 하버드 칼리지 학생 단체가 발행하는 국제관계 계간 학술지, 1979년 창간)",
+      "마감일": "2027-01-02"
+    },
+    {
+      "id": "wha-world-historian-essay-2027",
+      "활동명": "World Historian Student Essay Competition",
+      "주최": "World History Association (WHA)",
+      "마감일": "2027-03-31"
+    },
+    {
+      "id": "nfte-world-series-of-innovation-2026",
+      "활동명": "NFTE World Series of Innovation",
+      "주최": "NFTE (Network for Teaching Entrepreneurship)",
+      "마감일": "2026-12-13"
+    },
+    {
+      "id": "write-the-world-monthly-2026",
+      "활동명": "Write the World 월간 글쓰기 공모",
+      "주최": "Write the World (비영리, 2012년 Harvard University에서 출범)",
+      "마감일": null
+    },
+    {
+      "id": "nhsjs-2026-12",
+      "활동명": "National High School Journal of Science (NHSJS)",
+      "주최": "National High School Journal of Science (NHSJS) 자체 운영. 동료심사는 \"graduate students, postdocs, and scientists\" 및 'Scientist Advisory Board'가 수행",
+      "마감일": null
+    },
+    {
+      "id": "kusaf-weber-essay",
+      "활동명": "윌리엄 E. 웨버 대령 한미동맹상 에세이 콘테스트",
+      "주최": "한미동맹재단(한국 측), 역대 공고에 주한미군전우회 공동 주최 언급. 수상자에게 보훈부장관 명의 상장 수여.",
+      "마감일": null
+    },
+    {
+      "id": "ja-korea-company-of-the-year",
+      "활동명": "JA Korea Company of the Year (청소년 실물창업경진대회)",
+      "주최": "JA Korea(제이에이코리아). 국제대회(아시아태평양 결선)는 JA Asia Pacific·JA Worldwide 주관.",
+      "마감일": null
+    },
+    {
+      "id": "national-geography-olympiad-korea",
+      "활동명": "전국지리올림피아드",
+      "주최": "대한지리학회, 국토연구원(주최) / 전국지리교사연합회(지역지리교과연구회), 지리올림피아드특별위원회(주관)",
+      "마감일": null
+    },
+    {
+      "id": "yongin-book-report-2026",
+      "활동명": "용인특례시 전국 독서감상문 대회 (제33회)",
+      "주최": "용인특례시(용인시도서관)",
+      "마감일": null
+    },
+    {
+      "id": "jeongeup-onebook-essay-2026",
+      "활동명": "2026 정읍시 '한 권의 책' 전국 독후감 공모전",
+      "주최": "정읍시(정읍시립중앙도서관)",
+      "마감일": null
+    },
+    {
+      "id": "saemaul-reading-contest-2026",
+      "활동명": "대통령기 제46회 국민독서경진대회 (독후감 부문)",
+      "주최": "행정안전부·문화체육관광부·새마을운동중앙회 공동주최, 새마을문고중앙회 주관",
+      "마감일": null
+    },
+    {
+      "id": "classics-reading-essay-contest-2026",
+      "활동명": "(대통령상타기) 제35회 전국고전읽기백일장대회",
+      "주최": "사단법인 국민독서문화진흥회",
+      "마감일": null
+    },
+    {
+      "id": "maronie-youth-writing-contest-2026",
+      "활동명": "제37회 마로니에 전국청소년백일장",
+      "주최": "한국문인협회",
+      "마감일": null
+    },
+    {
+      "id": "korea-letter-writing-contest-2026",
+      "활동명": "2026 대한민국 편지쓰기 공모전",
+      "주최": "과학기술정보통신부 우정사업본부(우정인재개발원)",
+      "마감일": null
+    },
+    {
+      "id": "woosuk-univ-highschool-literary-contest-2026",
+      "활동명": "우석대학교 제28회 전국 고교생 문예 백일장",
+      "주최": "우석대학교(문예창작학과)",
+      "마감일": null
+    },
+    {
+      "id": "jejunational-univ-english-essay-2026",
+      "활동명": "제주대학교 전도(全道) 고등학생 영어에세이 대회 (제24회)",
+      "주최": "제주대학교 사범대학 영어교육과",
+      "마감일": null
+    },
+    {
+      "id": "youth-mock-stock-investment-contest-2026",
+      "활동명": "제4회 전국청소년모의주식투자대회",
+      "주최": "한국금융투자협회·전국투자자교육협의회 공동주최, 시립수서청소년센터 주관, 퍼핀 공동주관, 신한투자증권 후원",
+      "마감일": null
+    },
+    {
+      "id": "iymc",
+      "활동명": "International Youth Math Challenge (IYMC)",
+      "주최": "IYMC 조직위 (민간 교육 이니셔티브 Edu.Harbour 운영; 데이터 보호 책임자 Fabian Schneider)",
+      "마감일": null
+    },
+    {
+      "id": "iaac",
+      "활동명": "International Astronomy and Astrophysics Competition (IAAC)",
+      "주최": "IAAC 조직위 (IYMC와 같은 Edu.Harbour 계열 운영)",
+      "마감일": null
+    },
+    {
+      "id": "international-research-olympiad-2027",
+      "활동명": "International Research Olympiad (IRO) 2027",
+      "주최": "International Research Olympiad (학생 설립 독립 비영리; 하버드대 주최 아님 — 결선만 Harvard Gutman Library에서 개최)",
+      "마감일": "2027-02-20"
+    },
+    {
+      "id": "world-of-8-billion-2027",
+      "활동명": "World of 8 Billion Student Video Contest 2027 (옛 World of 7 Billion)",
+      "주최": "Population Education (Population Connection 산하 프로그램)",
+      "마감일": "2027-03-03"
+    },
+    {
+      "id": "pluralplus-youth-video-festival",
+      "활동명": "PLURAL+ Youth Video Festival (UNAOC · IOM)",
+      "주최": "United Nations Alliance of Civilizations (UNAOC) · International Organization for Migration (IOM)",
+      "마감일": null
+    },
+    {
+      "id": "slingshot-challenge-2027",
+      "활동명": "National Geographic Slingshot Challenge 2027 (제5회)",
+      "주최": "National Geographic Society (파트너: Allen Family Philanthropies, RBC Foundation USA)",
+      "마감일": "2027-02-05"
+    },
+    {
+      "id": "smt-stanford-2027",
+      "활동명": "Stanford Math Tournament (SMT) 2027 — Online",
+      "주최": "Stanford University Mathematics Organization (SUMO)",
+      "마감일": null
+    },
+    {
+      "id": "comc-2027",
+      "활동명": "Canadian Open Mathematics Challenge (COMC)",
+      "주최": "Canadian Mathematical Society (CMS)",
+      "마감일": null
+    },
+    {
+      "id": "sin-exam-waterloo-2027",
+      "활동명": "Sir Isaac Newton (SIN) Exam 2027 — University of Waterloo",
+      "주최": "University of Waterloo, Department of Physics & Astronomy",
+      "마감일": null
+    },
+    {
+      "id": "kjwp-2027",
+      "활동명": "코리아 주니어 워터프라이즈 (KJWP) — Stockholm Junior Water Prize 한국 예선",
+      "주최": "(사)한국물포럼",
+      "마감일": null
+    },
+    {
+      "id": "arssdc-2027",
+      "활동명": "International Space Settlement Design Competition (ISSDC) — 아시아 권역 예선 ARSSDC",
+      "주최": "ISSDC(국제) · 아시아 권역은 ARSSDC 조직위 (aerospaceeducationcompetitions.org / arssdc.org)",
+      "마감일": null
+    },
+    {
+      "id": "cyberpatriot",
+      "활동명": "CyberPatriot — National Youth Cyber Defense Competition (AFA)",
+      "주최": "Air & Space Forces Association (AFA)",
+      "마감일": null
+    },
+    {
+      "id": "vex-korea-2027",
+      "활동명": "VEX Robotics Competition — 한국 전국대회 (2026-27 시즌)",
+      "주최": "Robotics Education & Competition Foundation (REC) · 한국 전국대회는 국내 국제학교 등이 호스트",
+      "마감일": "2027-01-15"
+    },
+    {
+      "id": "toyota-dream-car-2027",
+      "활동명": "제20회 토요타 드림 카 아트 콘테스트 (Toyota Dream Car Art Contest) 2027",
+      "주최": "토요타코리아 (국내 예선) · 글로벌 본선 Toyota Motor Corporation",
+      "마감일": "2027-01-13"
+    },
+    {
+      "id": "fai-young-artists-2027",
+      "활동명": "FAI Young Artists Contest 2027 (국제 항공 미술 대회)",
+      "주최": "Fédération Aéronautique Internationale (FAI) · 국내 예선은 FAI 한국 회원단체",
+      "마감일": null
+    },
+    {
+      "id": "aahsff-2027",
+      "활동명": "All American High School Film Festival (AAHSFF) 2027",
+      "주최": "All American High School Film Festival (AAHSFF, 뉴욕)",
+      "마감일": "2027-07-02"
+    }
+  ],
+  "갱신": [
+    {
+      "id": "amc-2026",
+      "활동명": "AMC (American Mathematics Competitions) 2026-27 — 한국 응시 (AMC 8: 2027년 1월 22일)"
+    },
+    {
+      "id": "1365-volunteer-portal",
+      "활동명": "1365 자원봉사포털 청소년 자원봉사"
+    },
+    {
+      "id": "duke-of-edinburgh-award-korea",
+      "활동명": "국제청소년성취포상제 (The Duke of Edinburgh's International Award, Korea)"
+    },
+    {
+      "id": "roots-and-shoots",
+      "활동명": "Roots & Shoots — 한국 '뿌리와 새싹' (생명다양성재단)"
+    },
+    {
+      "id": "iearn",
+      "활동명": "iEARN (International Education and Resource Network) 글로벌 협업 프로젝트"
+    },
+    {
+      "id": "fss-financial-contest-2026",
+      "활동명": "제21회 금융공모전 (청소년 금융창작물 부문) — 2027년 제22회 일정 미공개"
+    },
+    {
+      "id": "koreaz-contest-2026",
+      "활동명": "제2회 KOREAZ 콘텐츠 공모전 (외교부) — 2027년 제3회 미공개"
+    },
+    {
+      "id": "wharton-investment-competition-2027",
+      "활동명": "Wharton Global High School Investment Competition (2026-2027)"
+    },
+    {
+      "id": "the-concord-review-2026",
+      "활동명": "The Concord Review (역사 연구논문 저널) 투고"
+    },
+    {
+      "id": "usaco",
+      "활동명": "USACO (USA Computing Olympiad) 온라인 대회 — 2026-27 시즌"
+    },
+    {
+      "id": "breakthrough-junior-challenge-2026",
+      "활동명": "Breakthrough Junior Challenge (2026 회차 종료 · 2027 미발표)"
+    },
+    {
+      "id": "nasa-citizen-science",
+      "활동명": "NASA Citizen Science (시민과학 프로젝트)"
+    },
+    {
+      "id": "globe-program",
+      "활동명": "The GLOBE Program (국제 환경 관측·교육 프로그램)"
+    },
+    {
+      "id": "zooniverse",
+      "활동명": "Zooniverse (온라인 시민과학 연구 참여)"
+    }
+  ],
+  "제거_마감경과": [
+    {
+      "id": "arteffect-summer-2026",
+      "활동명": "ARTEFFECT 2026 Summer Competition (Unsung Heroes 학생 미술 공모전)",
+      "마감일": "2026-09-15"
+    },
+    {
+      "id": "kcs-chemistry-creator-2026",
+      "활동명": "2026년 대한화학회 화학 크리에이터 대회 (화학 인포그래픽·시화)",
+      "마감일": "2026-09-18"
+    },
+    {
+      "id": "kisa-jeonnam-gwangju-youth-climate-shortform-2026",
+      "활동명": "2026년 전남광주 청소년 기후행동(디지털편) AI 활용 숏폼 공모전",
+      "마감일": "2026-12-04"
+    },
+    {
+      "id": "science-museum-citizen-debate-2026",
+      "활동명": "국립중앙과학관 『시민 참여형 과학 대토론회』 패널·청중 모집",
+      "마감일": "2026-12-03"
+    },
+    {
+      "id": "wildlife-photographer-young-2027",
+      "활동명": "Young Wildlife Photographer of the Year (런던 자연사박물관, 2026년 접수 회차)",
+      "마감일": "2026-12-03"
+    }
+  ],
+  "별점_보정": [
+    {
+      "id": "fss-financial-contest-2026",
+      "활동명": "제21회 금융공모전 (청소년 금융창작물 부문) — 2027년 제22회 일정 미공개",
+      "큐레이터": 2,
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "koreaz-contest-2026",
+      "활동명": "제2회 KOREAZ 콘텐츠 공모전 (외교부) — 2027년 제3회 미공개",
+      "큐레이터": 3,
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "iearn",
+      "활동명": "iEARN (International Education and Resource Network) 글로벌 협업 프로젝트",
+      "큐레이터": 1,
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nasa-citizen-science",
+      "활동명": "NASA Citizen Science (시민과학 프로젝트)",
+      "큐레이터": 3,
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "globe-program",
+      "활동명": "The GLOBE Program (국제 환경 관측·교육 프로그램)",
+      "큐레이터": 3,
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "zooniverse",
+      "활동명": "Zooniverse (온라인 시민과학 연구 참여)",
+      "큐레이터": 3,
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "jspeech-2027",
+      "활동명": "중앙일보 영어말하기대회 (JoongAng English Speech Competition) — 2027 회차 미공개, 2026년 회차 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "optimist-korea-oratorical-2027",
+      "활동명": "Optimist Korea Oratorical Contest (옵티미스트 코리아 연설 대회) — 2027 시즌 미공개, 2026년 대회 기준",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "optimist-korea-essay-2027",
+      "활동명": "Optimist Korea Essay Contest (옵티미스트 코리아 에세이 대회) — 2027 시즌 미공개, 2026년 대회 기준",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-herald-english-speech-2027",
+      "활동명": "코리아헤럴드 영어스피치대회 (The Korea Herald English Speech Contest) — 2027(제56회) 미공개, 2026 제55회 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "muny-winter-2027",
+      "활동명": "2027 UN 청소년 미래 정상 회의 Winter Session (MUNY9)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kmun-2027",
+      "활동명": "고려대 모의유엔 KMUN 2027",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hmca-2027",
+      "활동명": "Harvard Model Congress Asia (HMCA) 2027",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ymun-korea-2027",
+      "활동명": "Yale Model United Nations Korea (YMUN Korea) — 2027(XV) 미공개, 2026 제14회(XIV) 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ocean-territory-debate-2027",
+      "활동명": "2026 청소년 해양영토 토론대회 — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "biosafety-debate-2027",
+      "활동명": "바이오안전성·바이오산업 토론대회 — 2027 미공개, 2026년 대회 기준",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "wfuna-wave-statement-2027",
+      "활동명": "UN SDGs Wave Statement 영어 에세이 & 스피치 대회 — 2027 미공개, 2026년 대회 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hafs-mimun-2027",
+      "활동명": "HAFS MIMUN (용인한국외국어대학교부설고등학교 중학생 모의유엔) — 2027(제21회) 미공개, 2026 제20회 기준",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ksmun-2027",
+      "활동명": "KSMUN (Korea Students Model United Nations, 한국청소년모의유엔) — 2027 미공개, KSMUN 2026 기준",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ippf-2027",
+      "활동명": "International Public Policy Forum (IPPF) 2026-27 — 고등학생 국제 서면·구두 토론 대회",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hmun-2027",
+      "활동명": "Harvard Model United Nations (HMUN) 2027 — 74th Session",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ymun-2027",
+      "활동명": "Yale Model United Nations LIII (YMUN, 제53회) — 미국 뉴헤이븐 본대회",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kmo-2027",
+      "활동명": "한국수학올림피아드(KMO) — 제41회 1차시험·2차시험 (중등부·고등부)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "koi-2027",
+      "활동명": "한국정보올림피아드(KOI) — 2026년도 제43회 기준",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kpho-2027",
+      "활동명": "한국물리올림피아드(KPhO) — 일반물리 통신교육·겨울학교 (IPhO·APhO 대표 선발 과정)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kcho-2027",
+      "활동명": "한국화학올림피아드(KChO) — 여름학교·겨울학교 입교평가 (고등부)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kmchc-2027",
+      "활동명": "한국중학생화학대회(KMChC) — 연 2회(2월·8월), 일반·심화 단계",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kjso-2028",
+      "활동명": "한국중등과학올림피아드(KJSO) 정규 과정·pre(예비) 과정 — IJSO 한국 대표 선발",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kao-2027",
+      "활동명": "한국천문올림피아드(KAO) 교육생(예비/정규) 모집 — 2026 제26회 기준",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kmc-2027",
+      "활동명": "KMC 한국수학인증시험(예선)·한국수학경시대회(본선) — 연 2회(전기·후기)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kbo-biology-olympiad-2028",
+      "활동명": "한국생물올림피아드(KBO) — 국제생물올림피아드(IBO) 국가대표 선발 과정 (2027년 제38회 IBO 대상 회차 기준)",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "middle-school-biology-challenge-2027",
+      "활동명": "중학생생물챌린지 (옛 한국중학생생물대회) — 2026년 제6회 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "koai-2027",
+      "활동명": "2027 한국인공지능올림피아드 (KOAI) — IOAI 2027·APOAI 2027 한국 대표 선발",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kitpa-youth-it-contest-2027",
+      "활동명": "청소년 IT경시대회 (제7회 2026 기준) — 한국정보기술진흥원",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "korea-robot-championship-ftc-2027",
+      "활동명": "2026-2027 코리아로봇챔피언십 (FIRST Tech Challenge 한국 대회 — FIRST Championship 출전 경로)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "iro-korea-2027",
+      "활동명": "국제로봇올림피아드(IRO) 한국대회 — 2026 제28회 IRO KOREA OPEN 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "math-kangaroo-korea-2027",
+      "활동명": "매쓰캥거루(Math Kangaroo) 국제수학경시대회 — 한국 대회 (2026 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "skku-math-english-contest-2027",
+      "활동명": "전국 영어·수학 학력경시대회 (성대경시) — 연 2회(전기·후기), 2026년 후기 제52회 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "hanwha-science-challenge-2027",
+      "활동명": "한화 사이언스 챌린지 2026 (Hanwha Science Challenge)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "dovol-youth-volunteer",
+      "활동명": "청소년자원봉사 DOVOL(두볼) · Do Project (e청소년)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "vms-social-welfare-volunteer",
+      "활동명": "VMS 사회복지 자원봉사 인증관리",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-self-challenge-award-korea",
+      "활동명": "청소년자기도전포상제 (Korea Achievement Award)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-special-assembly-2027",
+      "활동명": "청소년특별회의 청소년위원 — 2027년(제23회) 모집 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-participation-committee",
+      "활동명": "청소년참여위원회 (시·도, 시·군·구)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-steering-committee",
+      "활동명": "청소년운영위원회 (청소년수련시설)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "online-youth-policy-proposal-contest-2027",
+      "활동명": "온라인 청소년 정책제안 공모전 (2026년 기준)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-participation-essay-contest-2027",
+      "활동명": "청소년 참여활동 수기 공모전 (2026년 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-global-competency-delegation-2027",
+      "활동명": "청소년 글로벌 역량강화 사업 파견대표단 (옛 국가 간 청소년 교류, 2026년 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "youth-global-invitation-cultural-exchange-2027",
+      "활동명": "청소년 글로벌 역량강화 초청사업 자기주도적 문화교류회 (2026년 한-튀르키예 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-talent-award-2027",
+      "활동명": "2026 대한민국 인재상 (고등학생·청소년 부문) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "seoul-youth-volunteer-contest-2027",
+      "활동명": "서울청소년자원봉사대회 (2026년 기준)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "seoul-children-youth-award-2027",
+      "활동명": "서울특별시 시민상 (어린이 및 청소년상) (2026년 기준)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "mizy-seoul-bangkok-youth-exchange-2027",
+      "활동명": "서울-방콕 청소년 문화교류 (시립청소년문화교류센터 MIZY, 2026년 기준)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "mizy-sydney-global-talent-2027",
+      "활동명": "2027 시드니 글로벌 인재양성 프로그램 (시립청소년문화교류센터 MIZY)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "international-childrens-peace-prize-2027",
+      "활동명": "International Children's Peace Prize (KidsRights) — 2027 추천 일정 미공개",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "earth-prize-2027",
+      "활동명": "The Earth Prize 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "goodneighbors-hope-letter-contest-2027",
+      "활동명": "굿네이버스 희망편지쓰기대회 (2026년 제18회 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "rotary-youth-exchange",
+      "활동명": "Rotary Youth Exchange (로타리 청소년 교환)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "rotary-interact-clubs",
+      "활동명": "Interact Club (로타리 인터랙트 클럽)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "missing-maps",
+      "활동명": "Missing Maps (인도주의 지도 그리기 원격 봉사)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "distributed-proofreaders",
+      "활동명": "Distributed Proofreaders (Project Gutenberg 전자책 교정 봉사)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ted-translators",
+      "활동명": "TED Translators (TED 강연 자막 번역 봉사)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "amnesty-write-for-rights-2026",
+      "활동명": "국제앰네스티 2026 인권을 위한 편지쓰기 Write for Rights (W4R)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hoby-world-leadership-congress-2027",
+      "활동명": "HOBY World Leadership Congress 2027",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "mof-economy-camp-2026",
+      "활동명": "2026 경제캠프 (재정경제부) — 2027년 미공개",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "bok-youth-economics-lecture",
+      "활동명": "한국은행 청소년 경제강좌 (외부 출강 · 한은 내방)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "archives-record-love-contest-2026",
+      "활동명": "2026년 제19회 기록사랑 공모전 — 2027년 제20회 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "cyber-guardians-security-camp-2026",
+      "활동명": "2026 사이버 가디언즈 보안캠프 (중학생) — 2027년 미공개",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-ocean-olympiad-2026",
+      "활동명": "청소년 해양올림피아드 (중학생) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "moleg-youth-legislation-officer-2026",
+      "활동명": "2026 청소년법제관 · 제19기 어린이법제관 — 2027년 미공개",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-youth-startup-competition-2027",
+      "활동명": "2026 대한민국 청소년 창업경진대회 — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "cansat-competition-2026",
+      "활동명": "2026 캔위성 경연대회 (슬기부·고등학생) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "cansat-experience-camp-2026",
+      "활동명": "2026 캔위성 체험캠프 (초등 5~6학년 ~ 중학생) — 2027년 미공개",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "whitehat-contest-2026",
+      "활동명": "화이트햇 2026 콘테스트 (학생 트랙 청소년부) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "news-reading-diary-contest-2027",
+      "활동명": "제8회 뉴스읽기 뉴스일기 공모전",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kopri-21c-dasan-junior-2027",
+      "활동명": "극지연구소 청소년 북극연구체험단 「21C 다산주니어」",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nie-ecology-club-contest-2026",
+      "활동명": "제10회 생태동아리 탐구대회 (국립생태원) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "moe-privacy-case-contest-2026",
+      "활동명": "2026 안전한 개인정보 보호 사례 공모전 (교육부) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "unikorea-peace-content-contest-2026",
+      "활동명": "2026 평화·통일미래 콘텐츠 공모전 (통일부) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kma-weather-bigdata-contest-2026",
+      "활동명": "2026 날씨 빅데이터 콘테스트 (기상청) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-science-newspaper-contest-2026",
+      "활동명": "제11회 전국청소년과학신문공모전 (국립대구과학관) — 2027년 제12회 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nhrc-human-rights-contest-2026",
+      "활동명": "2026 인권공모전 (국가인권위원회) — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kymf-2026",
+      "활동명": "제26회 KYMF 대한민국청소년미디어대전 — 2027년 제27회 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kaist-ip-ceo-2027",
+      "활동명": "2027학년도 KAIST IP영재기업인교육원 18기 신입생 선발 (차세대영재기업인)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "seoul-bigdata-contest-2026",
+      "활동명": "2026 서울시 빅데이터 활용 경진대회 — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-forest-love-contest-2026",
+      "활동명": "제36회 전국 청소년 숲사랑 작품공모전 — 2027년 제37회 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kasa-space-pathfinder-2026",
+      "활동명": "우주항공 현장탐방 프로그램 「경상권-스페이스 패스파인더」 (우주항공청, 고등학생·시범운영)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kywa-youth-global-competency-2026",
+      "활동명": "청소년 글로벌 역량강화 (국가 간 청소년교류) 파견대표단 — 2027년 미공개",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "mogef-youth-international-programs",
+      "활동명": "성평등가족부 청소년 국제교류 사업 — 국제회의 참가단 · 청소년 해외자원봉사단 · 청소년 국외역사체험활동",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-ocean-talent-school-2026",
+      "활동명": "청소년 해양인재학교 (중학생·학교 밖 청소년) — 2027년 미공개",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "yygs-2027",
+      "활동명": "Yale Young Global Scholars (YYGS) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "sumac-2027",
+      "활동명": "Stanford University Mathematics Camp (SUMaC) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "stanford-pre-collegiate-summer-institutes-2027",
+      "활동명": "Stanford Pre-Collegiate Summer Institutes 2027 (온라인)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "stanford-summer-humanities-institute-2027",
+      "활동명": "Stanford Summer Humanities Institute (SHI) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "stanford-summer-session-high-school-2027",
+      "활동명": "Stanford Summer Session 2027 (High School Summer College)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "wharton-global-youth-on-campus-2027",
+      "활동명": "Wharton Global Youth Program 2027 — 필라델피아 캠퍼스 여름 프로그램 (Leadership in the Business World 등 9개)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "wharton-global-youth-online-2027",
+      "활동명": "Wharton Global Youth Program 2027 — 온라인 여름 프로그램 (Future of the Business World 등)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "promys-2027",
+      "활동명": "PROMYS (Program in Mathematics for Young Scientists) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ross-mathematics-program-2027",
+      "활동명": "Ross Mathematics Program 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "canada-usa-mathcamp-2027",
+      "활동명": "Canada/USA Mathcamp 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ucsb-research-mentorship-program-2027",
+      "활동명": "UC Santa Barbara Research Mentorship Program (RMP) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ucsb-summer-research-academies-2027",
+      "활동명": "UC Santa Barbara Summer Research Academies (SRA) 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "notre-dame-leadership-seminars-2027",
+      "활동명": "University of Notre Dame Leadership Seminars 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "harvard-pre-college-program-2027",
+      "활동명": "Harvard Pre-College Program 2027 (Harvard Summer School)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "harvard-secondary-school-program-2027",
+      "활동명": "Harvard Secondary School Program (SSP) 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "columbia-pre-college-summer-2027",
+      "활동명": "Columbia University Pre-College Programs — Summer 2027 (NYC Residential · Commuter · Online)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "cornell-precollege-studies-2027",
+      "활동명": "Cornell University Precollege Studies — Summer 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "penn-sas-high-school-summer-2027",
+      "활동명": "Penn Arts & Sciences High School Summer Programs 2027 (Pre-College Residential · Online · Summer Academies)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "jhu-pre-college-summer-2027",
+      "활동명": "Johns Hopkins Pre-College Programs & Summer Term 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kcl-pre-university-summer-school-2027",
+      "활동명": "King's College London Pre-University Summer School 2027",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "downing-college-international-specialist-programme-2027",
+      "활동명": "Downing College (Cambridge) International Specialist Programme 2027 (15–17 years)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "fitzwilliam-college-fitzed-summer-school",
+      "활동명": "Fitzwilliam College (Cambridge) FitzEd Summer School",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "summer-science-program-2027",
+      "활동명": "Summer Science Program (SSP) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "yale-summer-program-in-astrophysics-2027",
+      "활동명": "Yale Summer Program in Astrophysics (YSPA) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "pioneer-research-institute-2027",
+      "활동명": "Pioneer Research Institute (Pioneer Academics) — 2027 Spring-through-Summer · Summer term",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "beamline-for-schools-2027",
+      "활동명": "CERN Beamline for Schools (BL4S) 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "snu-science-camp-2027",
+      "활동명": "서울대학교 자연과학대학 SNU 자연과학캠프 (자연과학 체험캠프)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "snu-saturday-science-lecture-2027",
+      "활동명": "서울대학교 자연과학대학 토요과학 공개강좌",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "lg-ai-youth-camp-2027",
+      "활동명": "LG AI 청소년 캠프 4기 (2026 선발 · 2027 교육)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "naver-connect-robotics-cup-2026",
+      "활동명": "네이버 커넥트 로보틱스 컵 2026 (NCRC 2026, powered by NVIDIA Isaac Sim)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "teen-mk-test-2026",
+      "활동명": "틴매경TEST 제55회 (매일경제 청소년 경제·금융 이해력 시험, 2026-12-05 시행)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "junior-tesat-2027",
+      "활동명": "주니어 TESAT 2027 (한경 청소년 경제이해력 검증시험, 제47~49회)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-design-exhibition-youth-2026",
+      "활동명": "제61회 대한민국디자인전람회 청소년(초·중·고) 부문 (2026)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ewha-kyunghyang-music-concours-2027",
+      "활동명": "제76회 이화경향음악콩쿠르 (2027)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "donga-musical-concours-2026",
+      "활동명": "제10회 동아뮤지컬콩쿠르 (2026 접수 · 2027년 1월 본선)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "donga-dance-concours-2026",
+      "활동명": "제56회 동아무용콩쿠르 (2026) — 고등부·중등부(발레)·초등부(발레)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "sony-world-photography-awards-youth-2027",
+      "활동명": "Sony World Photography Awards 2027 — Youth Competition",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "arteffect-2027",
+      "활동명": "ARTEFFECT 2027 Annual Competition (Unsung Heroes 학생 미술 공모전)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "science-without-borders-challenge-2027",
+      "활동명": "Science Without Borders® Challenge 2027 (국제 학생 해양 미술 공모전)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "one-earth-young-filmmakers-contest-2027",
+      "활동명": "One Earth Young Filmmakers Contest 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "blue-ocean-competition-2027",
+      "활동명": "Blue Ocean Student Entrepreneur Competition 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "john-locke-essay-2027",
+      "활동명": "John Locke Institute Global Essay Prize (2027 — 일정 미공개, 2026 회차 기준)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "immerse-essay-competition-2027",
+      "활동명": "Immerse Education Essay Competition (2027 라운드)",
+      "계산": 3,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ihbb-korea-championships-2027",
+      "활동명": "International History Bee and Bowl — Korea Championships (2026-27 시즌, 서울)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "international-geography-bee-asia-2027",
+      "활동명": "International Geography Bee — Asia (2026-27 시즌, 온라인 예선 ORQE)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hieec-2027",
+      "활동명": "Harvard International Economics Essay Contest (HIEEC) 2026–27",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "jei",
+      "활동명": "Journal of Emerging Investigators (JEI) 투고",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ijhsr",
+      "활동명": "International Journal of High School Research (IJHSR) 투고",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "curieux-review",
+      "활동명": "The Curieux Review (옛 Curieux Academic Journal) 투고",
+      "계산": 3,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "the-schola",
+      "활동명": "The Schola (인문·사회과학 고교생 에세이 저널) 투고",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "patricia-grodd-poetry-prize-2026",
+      "활동명": "Patricia Grodd Poetry Prize for Young Writers (The Kenyon Review) — 2026 접수",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "bennington-young-writers-awards-2027",
+      "활동명": "Bennington College Young Writers Awards (2027 일정 미공개 — 2026 기준)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "foyle-young-poets-2027",
+      "활동명": "Foyle Young Poets of the Year Award (2027 일정 미공개 — 2026 기준)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "adroit-prizes-2027",
+      "활동명": "The Adroit Prizes for Poetry and Prose (2027 일정 미공개 — 2026 기준)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "polyphony-lit",
+      "활동명": "Polyphony Lit (고교생 국제 문예지) 투고와 계절 공모 — Winter Contest 2026-2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kpo-2027",
+      "활동명": "제37회 한국철학올림피아드(KPO) · 제35회 국제철학올림피아드(IPO) 국내 예선",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "klo-2027",
+      "활동명": "2026/27 한국언어학올림피아드(KLO) — IOL 2027 국가대표 선발 예선",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "himcm-midmcm-2027",
+      "활동명": "HiMCM / MidMCM (COMAP 고교·중학 수학 모델링 대회) — 2026 회차 종료, 2027 예정",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "purple-comet-2027",
+      "활동명": "Purple Comet! Math Meet 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "physicsbowl-2027",
+      "활동명": "PhysicsBowl 2027 (AAPT)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "junior-academy-2027",
+      "활동명": "The Junior Academy (New York Academy of Sciences) — 2027 모집",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "genius-olympiad-2027",
+      "활동명": "GENIUS Olympiad 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "nss-space-settlement-contest-2027",
+      "활동명": "NSS Gerard K. O'Neill Space Settlement Contest 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "zero-robotics-2027",
+      "활동명": "Zero Robotics 2027 High School Tournament (MIT)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "conrad-challenge-2027",
+      "활동명": "Conrad Challenge 2026-2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "swift-student-challenge-2027",
+      "활동명": "Apple Swift Student Challenge 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "picoctf-2027",
+      "활동명": "picoCTF / CyLab Security Academy 대회 (카네기멜런대) — 2027 일정 미발표",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "technovation-2027",
+      "활동명": "Technovation Challenge 2026-2027 시즌 (Technovation Girls · 2027 신설 Co-ed 트랙)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "acsl-2027",
+      "활동명": "ACSL (American Computer Science League) 2026-27 시즌",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "cemc-contests-2027",
+      "활동명": "CEMC 수학·컴퓨팅 경시대회 2026/2027 (워털루대 — Pascal·Cayley·Fermat·Euclid·CCC 등, 해외 학교 참가)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "bmt-online-2026",
+      "활동명": "Berkeley Math Tournament (BMT) 2026 Online",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hmmt-february-2027",
+      "활동명": "HMMT (Harvard-MIT Mathematics Tournament) February 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "iasc-asteroid-search",
+      "활동명": "IASC 소행성 탐색 캠페인 (International Astronomical Search Collaboration)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "igem-high-school-2027",
+      "활동명": "iGEM Competition — High School 부문 (2026 요금 기준 · 2027 미발표)",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "astronomy-photographer-young-2027",
+      "활동명": "ZWO Astronomy Photographer of the Year 19 — Young Competition (2027)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nffty-2027",
+      "활동명": "NFFTY 2027 (National Film Festival for Talented Youth) 출품",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "csiamun-2027",
+      "활동명": "CSIAMUN XIX (청심국제아카데미 모의유엔, 제19회) — 2027",
+      "계산": 1,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "wfuna-global-mun-ny-2027",
+      "활동명": "Global Model UN (GMUN) New York 2027 — WFUNA(유엔협회세계연맹)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "korea-youth-assembly",
+      "활동명": "대한민국청소년의회 청소년의원 (사단법인 대한민국청소년의회)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "iyf-english-speech-2027",
+      "활동명": "IYF 영어말하기대회 (국제청소년연합) — 2027 미공개, 2026 제26회 기준",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "fll-korea-2027",
+      "활동명": "FIRST LEGO League KOREA (FLL Korea) 2026-2027 시즌",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "premier-robot-league-fest-2027",
+      "활동명": "프리미어로봇리그(Premier Robot League, PRL) 챔피언십 (창의공학교육협회)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "asto-sw-thinking-olympiad-2027",
+      "활동명": "제12회 AI·SW사고력올림피아드(ASTO, 구 SW사고력올림피아드)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kitpa-youth-it-academic-conference-2027w",
+      "활동명": "2027 동계 청소년 IT학술대회 (한국정보기술진흥원, KITPA)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "aichallenge4all-youth-tracks-2026",
+      "활동명": "모두의 AI를 위한 전국민 AI 경진대회 — 청소년 참가 트랙(AI 창작대회·로보틱스 챌린지)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-brain-camp-2027",
+      "활동명": "한국 뇌캠프 (국제 뇌과학올림피아드 한국대표 선발전)",
+      "계산": 3,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kps-girls-physics-camp-2027",
+      "활동명": "KPS 여고생 물리캠프",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kgsea-overseas-math-selection-2027",
+      "활동명": "KGSEA 해외 수학팀대회 한국대표 선발·파견 (HMMT·ARML·WMTC)",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "kiyo4i-2027",
+      "활동명": "세계청소년올림피아드 KIYO4i (Korea International Youth Olympiad)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "national-youth-volunteer-award-2026",
+      "활동명": "제28회 전국청소년자원봉사대회",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-social-participation-presentation-2026",
+      "활동명": "제17회 청소년사회참여발표대회",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-youth-grand-forum-2026",
+      "활동명": "2026 대한민국 청소년 대토론회 (제22회 대한민국청소년박람회 연계)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "savethechildren-earthemble",
+      "활동명": "지구기후팬클럽 어셈블(Earthemble)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "vank-digital-metaverse-diplomat",
+      "활동명": "반크(VANK) 디지털 메타버스 외교관 · 한국홍보대사",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "mizy-japan-kansai",
+      "활동명": "미지센터 동아시아 청소년 교류 일본(간사이) 문화 탐방",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "mizy-sichuan-camp",
+      "활동명": "미지센터 중국 쓰촨성 초청 청소년캠프",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "tunza-eco-generation-regional-ambassador",
+      "활동명": "Tunza Eco-generation Regional Ambassador (에코제너레이션 지역 앰배서더)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "smithsonian-transcription-center",
+      "활동명": "Smithsonian Transcription Center (스미소니언 디지털 자원봉사)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "girl-up-clubs",
+      "활동명": "Girl Up Clubs (걸업 클럽)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "global-student-prize",
+      "활동명": "Global Student Prize (글로벌 스튜던트 프라이즈)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "codegate-2026-junior-league",
+      "활동명": "코드게이트 2026 국제해킹방어대회 주니어부 (CODEGATE 2026 Junior League)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "bob-15th-2026",
+      "활동명": "2026 차세대 보안리더 양성 프로그램 BoB 15기",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "whitehatschool-4th-2026",
+      "활동명": "2026 차세대 보안리더 양성 프로그램 화이트햇스쿨(WhiteHat School) 4기",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "information-security-gifted-education-center",
+      "활동명": "정보보호영재교육원 교육생(서울여대·건양대·대구대·목포대 4개 권역) — 2027학년도는 공고 전",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kasi-astrophoto-34th",
+      "활동명": "제34회 천체사진공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "aichallenge4all-2026-ai-creative",
+      "활동명": "2026 전국민 AI 경진대회 — 인공지능(AI) 창작 경진대회",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "aichallenge4all-2026-robotics-challenge",
+      "활동명": "2026 전국민 AI 경진대회 — 로보틱스 챌린지",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "gwacheon-sciencecenter-2026-ai-shortform",
+      "활동명": "2026 국립과천과학관 AI 활용 숏폼 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "gwacheon-sciencecenter-ai-bootcamp-2026-11",
+      "활동명": "국립과천과학관 인공지능 부트캠프(2026년 11월 회차)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "biodiversity-illustration-ai-contest-2026-21st",
+      "활동명": "제21회 생물다양성 세밀화·AI이미지 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "comfort-women-youth-artwork-contest-2026",
+      "활동명": "2026 일본군 '위안부' 피해자 관련 청소년 작품 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "national-data-utilization-contest-2027",
+      "활동명": "국가데이터 활용대회 (국가데이터처·한국통계진흥원, 2026년 'Unbox the Data!' — 2027년도 예년기준)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nts-youth-tax-work-contest-2027",
+      "활동명": "전국 청소년 세금작품 공모전 (국세청, 2026년 개청 60주년 기념 — 2027년도 예년기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "gyeonggi-youth-china-exchange-2027",
+      "활동명": "경기도 청소년 국제교류(청소년 문화 브리지) — 중국 광둥성·장쑤성 (예년 2026년 기준)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "gyeonggi-youth-career-march-2027",
+      "활동명": "청소년의 진로를 향한 행진 (경기도미래세대재단, 예년 2026년 기준)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "brown-precollege-2027",
+      "활동명": "Brown University Pre-College Programs — Summer@Brown · Leadership Institute · Brown Pre-College Online (2027)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "uchicago-precollege-summer-2027",
+      "활동명": "University of Chicago Pre-College Summer Session — Immersion · Experience · Enrichment · Practicum · Online (2027)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "berkeley-precollege-scholars-2027",
+      "활동명": "UC Berkeley Pre-College Scholars — Virtual Track · Residential Track · Non-Credit Track (2027)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "cmu-precollege-summer-2027",
+      "활동명": "Carnegie Mellon University Pre-College Summer Session (일반 유료 과정, 2027)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "nd-summer-scholars-2027",
+      "활동명": "University of Notre Dame Summer Scholars 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "nd-iled-2027",
+      "활동명": "University of Notre Dame Summer Scholars — iLED (International Leadership, Enrichment and Development Program) 2027",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "iowa-young-writers-studio-residential-2027",
+      "활동명": "Iowa Young Writers' Studio — 2-Week Summer Residential Program 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "iowa-young-writers-studio-online",
+      "활동명": "Iowa Young Writers' Studio — 6-Week Online Creative Writing Courses",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "jhu-cty-2027",
+      "활동명": "Johns Hopkins Center for Talented Youth (CTY) — 온라인/여름 프로그램",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "imperial-global-summer-school-2027",
+      "활동명": "Imperial College London Global Summer School 2027",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "wharton-hs-data-science-competition-2027",
+      "활동명": "Wharton High School Data Science Competition 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "yonsei-ymun-2027",
+      "활동명": "연세모의유엔총회 (YMUN) 2027",
+      "계산": 1,
+      "축": {
+        "미국입시": 1,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "junior-kaist-2026",
+      "활동명": "주니어 KAIST (Junior KAIST, 구 KAIST 사이버영재교육) 온라인 탐구 플랫폼",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "ibs-hibst-2027",
+      "활동명": "IBS 고교생 뇌과학캠프 (HiBST, Highschool camp for Brain Science Training)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "snu-engineering-frontier-camp-2027",
+      "활동명": "서울대학교 공과대학 청소년 공학 프런티어 캠프",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "snu-seoul-biotech-camp-2027",
+      "활동명": "서울대학교 농업생명과학대학 × 서울신문 생명공학캠프",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "snu-lesec-youth-biolab-2027",
+      "활동명": "서울대학교 농생명과학공동기기원(NICEM) 생명·환경과학교육센터 청소년 체험학습",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "snu-lg-ai-youth-camp-2027",
+      "활동명": "LG AI 청소년 캠프 (LG디스커버리랩 × 서울대학교)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "snu-gifted-joint-online-precourse-2027",
+      "활동명": "전국 대학부설 과학영재교육원 공동 온라인 선교육과정 (서울대학교과학영재교육원 등 참여)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "samsung-humantech-paper-award-33",
+      "활동명": "삼성휴먼테크논문대상 (제33회, 고교 부문)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "prompt-to-film-2026",
+      "활동명": "Prompt to Film 2026 — AI 단편영화 창작 지원",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "future-bee-challenge-2026",
+      "활동명": "2026 퓨처비 챌린지",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "lg-hellovision-ai-digital-life-contest-2026",
+      "활동명": "2026년 바른 AI·디지털 생활 미디어 콘텐츠 창작 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "lg-discovery-lab-youth-ai-program",
+      "활동명": "LG디스커버리랩 청소년 AI 교육 프로그램(상시)",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ai-challenge-for-all-youth-robotics-challenge-2026",
+      "활동명": "전국민 AI 경진대회 — 청소년 로보틱스 챌린지(2026)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kbedu-ai-ethics-on-camp-2026",
+      "활동명": "청소년 AI윤리ON 캠프(제2회)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kbedu-teacher-pride-contest-2026",
+      "활동명": "2026 전국 우리쌤 자랑대회",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "cj-donorscamp-culture-club-2026",
+      "활동명": "2026 CJ도너스캠프 문화동아리",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "intl-youth-startup-olympiad-2026",
+      "활동명": "2026 국제 유스 창업 올림피아드",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "skbroadband-blossom-youth-music-festival-2026",
+      "활동명": "SK브로드밴드 블러썸 청소년 음악제 2026",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hyundai-kids-motor-show-contest-2026",
+      "활동명": "제10회 현대키즈모터쇼 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "toyota-dream-car-art-contest-korea-2027",
+      "활동명": "제20회 토요타 드림 카 아트 콘테스트 (한국 예선)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kumho-young-talent-concert-audition-2027",
+      "활동명": "금호영재콘서트 오디션",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kumho-young-artist-concert-audition-2027",
+      "활동명": "금호영아티스트콘서트 오디션",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "naver-webtoon-high-school-championship-2026",
+      "활동명": "2026 네이버웹툰 고등 최강자전",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "komacon-student-manhwa-contest-2026",
+      "활동명": "제27회 전국학생만화공모전",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "29-seconds-film-festival-youth-division-2026",
+      "활동명": "29초영화제 청소년부",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "biky-ready-action-2026",
+      "활동명": "부산국제어린이청소년영화제(BIKY) 경쟁부문 '레디~액션!'",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "suwon-korea-youth-film-awards-2026",
+      "활동명": "제24회 대한민국청소년영상대전",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nammok-miral-youth-film-festival-2026",
+      "활동명": "제18회 대한민국청소년밀알영상제",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "miraen-youth-shortform-film-festival-2026",
+      "활동명": "제5회 청소년창작영상제 숏폼 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "unyec-2026",
+      "활동명": "UN청소년환경총회(14th, UNYEC)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "un-biodiversity-youth-forum-2026",
+      "활동명": "UN생물다양성유스포럼",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "climate-csat-kr-2026",
+      "활동명": "기후수학능력시험(기후수능) 제3회",
+      "계산": 1,
+      "축": {
+        "미국입시": 0,
+        "선발성": 0,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-junior-water-prize-2026",
+      "활동명": "코리아 주니어 워터프라이즈(한국물포럼) — 스톡홀름 주니어 워터프라이즈(SJWP) 한국대표 선발전",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ng-slingshot-challenge-2027",
+      "활동명": "National Geographic Society Slingshot Challenge (5th Annual / 2027)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "jqa-environmental-drawing-contest-2027",
+      "활동명": "JQA International Environmental Children's Drawing Contest (제27회)",
+      "계산": 3,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "zayed-sustainability-global-high-schools-2028",
+      "활동명": "Zayed Sustainability Prize — Global High Schools Category (다음 사이클, 2028 시상 예정)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "pulitzer-fighting-words-poetry-contest-2027",
+      "활동명": "Fighting Words: Poetry in Response to Current Events — Pulitzer Center (연례 시 공모전, 2026년 제9회 기준)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "wwf-korea-panda-drawing-contest-2026",
+      "활동명": "WWF 판다 그림그리기 대회 (세계자연기금 한국본부, 2026년 회차)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "julia-wood-history-essay-2027",
+      "활동명": "Julia Wood History Essay Competition (St Hugh's College, Oxford)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "mary-renault-prize-2027",
+      "활동명": "Mary Renault Classical Reception Essay Prize (St Hugh's College, Oxford)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "robert-walker-law-essay-2027",
+      "활동명": "Robert Walker Prize for Essays in Law (Trinity College, Cambridge)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "hir-academic-writing-contest",
+      "활동명": "HIR Academic Writing Contest (Harvard International Review)",
+      "계산": 4,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "wha-world-historian-essay-2027",
+      "활동명": "World Historian Student Essay Competition",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nfte-world-series-of-innovation-2026",
+      "활동명": "NFTE World Series of Innovation",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "write-the-world-monthly-2026",
+      "활동명": "Write the World 월간 글쓰기 공모",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "nhsjs-2026-12",
+      "활동명": "National High School Journal of Science (NHSJS)",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kusaf-weber-essay",
+      "활동명": "윌리엄 E. 웨버 대령 한미동맹상 에세이 콘테스트",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "ja-korea-company-of-the-year",
+      "활동명": "JA Korea Company of the Year (청소년 실물창업경진대회)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "national-geography-olympiad-korea",
+      "활동명": "전국지리올림피아드",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "yongin-book-report-2026",
+      "활동명": "용인특례시 전국 독서감상문 대회 (제33회)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "jeongeup-onebook-essay-2026",
+      "활동명": "2026 정읍시 '한 권의 책' 전국 독후감 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "saemaul-reading-contest-2026",
+      "활동명": "대통령기 제46회 국민독서경진대회 (독후감 부문)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "classics-reading-essay-contest-2026",
+      "활동명": "(대통령상타기) 제35회 전국고전읽기백일장대회",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "maronie-youth-writing-contest-2026",
+      "활동명": "제37회 마로니에 전국청소년백일장",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "korea-letter-writing-contest-2026",
+      "활동명": "2026 대한민국 편지쓰기 공모전",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "woosuk-univ-highschool-literary-contest-2026",
+      "활동명": "우석대학교 제28회 전국 고교생 문예 백일장",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "jejunational-univ-english-essay-2026",
+      "활동명": "제주대학교 전도(全道) 고등학생 영어에세이 대회 (제24회)",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "youth-mock-stock-investment-contest-2026",
+      "활동명": "제4회 전국청소년모의주식투자대회",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "iymc",
+      "활동명": "International Youth Math Challenge (IYMC)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "iaac",
+      "활동명": "International Astronomy and Astrophysics Competition (IAAC)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "international-research-olympiad-2027",
+      "활동명": "International Research Olympiad (IRO) 2027",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "world-of-8-billion-2027",
+      "활동명": "World of 8 Billion Student Video Contest 2027 (옛 World of 7 Billion)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "pluralplus-youth-video-festival",
+      "활동명": "PLURAL+ Youth Video Festival (UNAOC · IOM)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "slingshot-challenge-2027",
+      "활동명": "National Geographic Slingshot Challenge 2027 (제5회)",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "smt-stanford-2027",
+      "활동명": "Stanford Math Tournament (SMT) 2027 — Online",
+      "계산": 5,
+      "축": {
+        "미국입시": 2,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "comc-2027",
+      "활동명": "Canadian Open Mathematics Challenge (COMC)",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "sin-exam-waterloo-2027",
+      "활동명": "Sir Isaac Newton (SIN) Exam 2027 — University of Waterloo",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "kjwp-2027",
+      "활동명": "코리아 주니어 워터프라이즈 (KJWP) — Stockholm Junior Water Prize 한국 예선",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "arssdc-2027",
+      "활동명": "International Space Settlement Design Competition (ISSDC) — 아시아 권역 예선 ARSSDC",
+      "계산": 3,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 0
+      }
+    },
+    {
+      "id": "vex-korea-2027",
+      "활동명": "VEX Robotics Competition — 한국 전국대회 (2026-27 시즌)",
+      "계산": 2,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 0
+      }
+    },
+    {
+      "id": "toyota-dream-car-2027",
+      "활동명": "제20회 토요타 드림 카 아트 콘테스트 (Toyota Dream Car Art Contest) 2027",
+      "계산": 2,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 0,
+        "비용": 1
+      }
+    },
+    {
+      "id": "fai-young-artists-2027",
+      "활동명": "FAI Young Artists Contest 2027 (국제 항공 미술 대회)",
+      "계산": 3,
+      "축": {
+        "미국입시": 0,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    },
+    {
+      "id": "aahsff-2027",
+      "활동명": "All American High School Film Festival (AAHSFF) 2027",
+      "계산": 4,
+      "축": {
+        "미국입시": 1,
+        "선발성": 1,
+        "국제성": 1,
+        "비용": 1
+      }
+    }
+  ],
+  "별점_미판정": [
+    {
+      "id": "soleil-mun-2027",
+      "활동명": "SOLEIL Model United Nations (SOLEIL MUN) — 제4회 미공개, 제3회(2026-03-29) 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "chuncheon-youth-english-speech-2027",
+      "활동명": "춘천시 청소년 영어 스피치 대회 — 2027(제5회) 미공개, 2026 제4회 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "peec-language-festival-2027",
+      "활동명": "Language Festival 영어 말하기 대회 (평택시국제교류재단) — 2027(제8회) 미공개, 2026 제7회 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "world-scholars-cup-2027",
+      "활동명": "World Scholar's Cup 2027 (한국 라운드 일정 미공개 — 2026년 Seoul Round·Seoul Global Round 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "mtn-economy-speech-2027",
+      "활동명": "MTN 경제스피치대회 — 2027(제13회) 미공개, 2026 제12회 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "btf-un-youth-delegate-speech-2027",
+      "활동명": "2027 UN 청소년 대표단 선발 스피치 대회 「로드 투 UN」 (푸른나무재단)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ted-ed-student-talks",
+      "활동명": "TED-Ed Student Talks 프로그램",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "nsda-international",
+      "활동명": "National Speech & Debate Association (NSDA) 국제 회원교 프로그램 — International District Tournament 경로",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ytn-hufs-youth-english-debate-2027",
+      "활동명": "YTN·한국외대 청소년 영어토론대회 (YTN-HUFS Youth English Debating Championship) — 2027 미공개, 2026년(제17회 중학생 대회) 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "yangcheon-ai-english-speech-2027",
+      "활동명": "전국 AI 영어스피치 경진대회 (양천구 Y교육박람회) — 2027(제5회) 미공개, 2026 제4회 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kjmo-2027",
+      "활동명": "한국주니어수학올림피아드(KJMO)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kps-physics-league-2027",
+      "활동명": "물리대회(The Physics League; TPL) — 한국물리학회",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "keso-2027",
+      "활동명": "한국지구과학올림피아드(KESO) 교육프로그램 — 2026년 제24회 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kypt-2027",
+      "활동명": "한국청소년물리토너먼트 (KYPT) — IYPT 한국 대표 선발",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kofses-science-creativity-contest-2027",
+      "활동명": "과학창의대회 (자연관찰캠프·과학실험한마당·고등학교과학탐구올림픽·과학동아리창의력페스티벌) — 한국과학교육단체총연합회",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-code-fair-sw-contest-2027",
+      "활동명": "한국코드페어 SW공모전 (제8회 2026 기준) — ISEF 한국대표 선발 연계",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-code-fair-hackathon-2027",
+      "활동명": "한국코드페어 해커톤 (제8회 2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "nypc-2027",
+      "활동명": "NYPC (NEXON YOUNG PROGRAMMERS CUP, 옛 넥슨 청소년 프로그래밍 챌린지) — ROOKIE TRACK",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-student-invention-exhibition-2027",
+      "활동명": "대한민국학생발명전시회 (제39회 2026 기준) — YIP 청소년 발명가 프로그램 연계",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-student-creativity-championship-2027",
+      "활동명": "대한민국 학생창의력 챔피언대회 (2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "national-science-exhibition-2027",
+      "활동명": "전국과학전람회 (제72회 2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "national-student-science-invention-contest-2027",
+      "활동명": "전국학생과학발명품경진대회 (제47회 2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "bebras-korea-2027",
+      "활동명": "비버챌린지(Bebras Challenge) — 한국비버챌린지 2026 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "national-student-statistics-contest-2027",
+      "활동명": "전국학생통계활용대회 (통계포스터 경진대회) — 제28회 2026 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "islp-poster-competition-2027",
+      "활동명": "2026~2027 ISLP 국제 통계 포스터 대회 (International Poster Competition) — 한국 접수",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kipa-invention-writing-cartoon-contest-2027",
+      "활동명": "전국 초·중학생 발명글짓기·만화 공모전 (제50회 2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ip-ceo-program-kaist-postech-2027",
+      "활동명": "차세대영재기업인 육성사업 (KAIST IP영재기업인교육원 · POSTECH 영재기업인교육원)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "robocup-korea-open-2027",
+      "활동명": "제15회 2027 한국로보컵오픈 (RoboCup Korea Open 2027) — RoboCupJunior 포함",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kps-physics-festival-2027",
+      "활동명": "물리페스티벌 (초등학생 / 중·고등학생) — 한국물리학회, 2026 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-code-fair-online-sw-study-room",
+      "활동명": "한국코드페어 온라인SW공부방 (2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "young-eco-hero-awards-2027",
+      "활동명": "International Young Eco-Hero Awards 2027 (Action for Nature)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kbsi-junior-doctor-2027",
+      "활동명": "한국기초과학지원연구원(KBSI) 주니어닥터",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "trinity-college-essay-prizes-2027",
+      "활동명": "Trinity College, Cambridge 에세이상 (R.A. Butler 정치 · Robson 역사 · Gould 영문학 · Languages and Cultures) — 2027 미공개, 2026 기준",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "snu-high-school-veterinary-academy-2027",
+      "활동명": "서울대학교 수의과대학 고교수의학아카데미",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "snu-american-studies-academy-2027",
+      "활동명": "서울대학교 미국학연구소 미국학 아카데미",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "postech-science-engineering-exploration-summer-2027",
+      "활동명": "POSTECH 하계 이공계학과대탐험",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "supercomputing-youth-camp-2027",
+      "활동명": "KISTI·UNIST 슈퍼컴퓨팅 청소년캠프",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kast-youth-science-mentoring-2027",
+      "활동명": "한국과학기술한림원 청소년과학영재사사",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "poscodx-ai-youth-challenge-2026",
+      "활동명": "제7회 전국 청소년 AI 창의 경진대회 (2026 AI Youth Challenge)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "tesat",
+      "활동명": "TESAT 2027 정기시험 (한경 경제이해력검증시험 · 고교생 응시 가능)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kyobo-change-leadership",
+      "활동명": "교보교육재단 청소년 리더십 프로그램 '체.인.지'",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kyobo-chaekgalpi-letter-contest-2027",
+      "활동명": "교보교육재단 책갈피 독서편지 공모전 (2027 일정 미공개 — 2026 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "biky-bikies-2027",
+      "활동명": "제22회 부산국제어린이청소년영화제 어린이청소년집행위원 '비키즈(BIKies)' (2027)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "blue-planet-awareness-contest-2027",
+      "활동명": "2027 Ocean Awareness Contest — Nature of Truth: Environmentalism in an Age of Disinformation",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "icefa-lidice-2027",
+      "활동명": "제55회 리디체 국제 어린이 미술전 (55th International Children's Exhibition of Fine Arts Lidice 2027)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "kao-environment-painting-contest-2026",
+      "활동명": "제17회 Kao 국제 어린이 환경 그림 콘테스트 (Kao International Environment Painting Contest for Children, 2026)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "global-canvas-2027",
+      "활동명": "Global Canvas 2027 — \"Ecosystem Engineers!\" (David Shepherd Wildlife Foundation 어린이 미술 공모전)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ayn-rand-essay-contests-2027",
+      "활동명": "Ayn Rand Institute 에세이 콘테스트 (Anthem · The Fountainhead · Atlas Shrugged)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "diamond-challenge-2027",
+      "활동명": "Diamond Challenge 2026-2027 (고교생 창업 대회)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "hpec-2027",
+      "활동명": "Harvard Pre-Collegiate Economics Challenge (HPEC) 2027",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "daesan-youth-literary-award-2027",
+      "활동명": "대산청소년문학상 (2027 일정 미공개 — 예년 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ieo-korea-selection-2027",
+      "활동명": "국제경제올림피아드(IEO) 한국 대표 선발 — 테샛(TESAT) 성적 기준 (2027 공고 미공개)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "gulnara-book-report-contest-2027",
+      "활동명": "글나라 독서감상문 대회 (2027 일정 미공개 — 2026 제15회 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "gangnam-world-youth-baegiljang-2027",
+      "활동명": "강남구 세계청소년백일장 (2027 일정 미공개 — 2026 제2회 기준)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "nulondon-ai-futures-challenge-2027",
+      "활동명": "Northeastern University London AI Futures Challenge 2027",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "immc-2027",
+      "활동명": "IM²C 2027 (International Mathematical Modeling Challenge)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "regeneron-isef-2027",
+      "활동명": "Regeneron ISEF 2027 — 한국 제휴 대회를 통한 출전 경로",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "nasa-space-apps-2027",
+      "활동명": "NASA International Space Apps Challenge (2026 종료 · 2027 미발표)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "waicy-2026",
+      "활동명": "WAICY 2026 (World Artificial Intelligence Competition for Youth)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "mit-battlecode-2027",
+      "활동명": "MIT Battlecode 2027",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "nasa-herc-2027",
+      "활동명": "NASA Human Exploration Rover Challenge (HERC) 2027",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "paradigm-challenge-2027",
+      "활동명": "The Paradigm Challenge (2027-05-01 마감 회차)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "never-such-innocence-2027",
+      "활동명": "Never Such Innocence International Competition 2026/27 「Through My Eyes」",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "lions-peace-poster-2027",
+      "활동명": "Lions International Peace Poster Contest 2026-2027 「Harmony in Humanity」",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "wro-korea-2027",
+      "활동명": "WRO KOREA (World Robot Olympiad 한국대회)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-creative-coding-contest-2027",
+      "활동명": "2026 한국창의코딩대회",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "codegate-ctf-junior-2026",
+      "활동명": "코드게이트(CODEGATE) 2026 CTF 주니어부",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "cce-youth-2026",
+      "활동명": "사이버공격방어대회(CCE) 청소년부",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "ioi-korea-team-selection-2027",
+      "활동명": "국제정보올림피아드(IOI) 한국대표 선발과정(교육생 선발~국가대표 선발고사)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "samsung-humantech-highschool-2027",
+      "활동명": "삼성휴먼테크논문대상 고교부문",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "unicef-korea-child-council",
+      "활동명": "유니세프 아동의회",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-rcy-youth-red-cross",
+      "활동명": "청소년적십자(RCY)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-4h-student",
+      "활동명": "한국4-H 학생4-H 활동 (과제경진대회·리더십캠프·미국 파견·대만 교류)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "korea-scout-jamboree",
+      "활동명": "한국스카우트연맹 스카우트 활동·세계스카우트잼버리",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "girlscout-korea",
+      "활동명": "한국걸스카우트연맹 대원 활동",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "cisv-korea",
+      "활동명": "CISV Korea 국제 상호문화 교육 프로그램 (Village·Youth Meeting·Step Up·Seminar Camp)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "worldvision-dreampost-2026",
+      "활동명": "월드비전 꿈엽서그리기대회 (2026 제8회)",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "mokwon-finance-academy-2026",
+      "활동명": "목원대학교 전국 고등학생과 함께하는 금융투자아카데미(모의주식투자대회) 2026",
+      "미판정축": [
+        "비용"
+      ]
+    },
+    {
+      "id": "cyberpatriot",
+      "활동명": "CyberPatriot — National Youth Cyber Defense Competition (AFA)",
+      "미판정축": [
+        "비용"
+      ]
+    }
+  ]
+}
