@@ -120,6 +120,10 @@ __OG_URL_META__
   .go{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 14px;border-radius:10px;
     background:var(--red);color:#fff;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
   .go:hover{background:#8A0108}
+  .copy{min-height:40px;padding:0 12px;border:1px solid var(--line-ui);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+  .copy:hover{background:#f6f6f6}
+  /* 공유받은 활동 하나만 볼 때(?id=) — 탭·필터·쪽 이동은 감춘다 */
+  .one .tabs,.one .panel,.one .size,.one .pager{display:none}
   /* 몇 개씩 · 쪽 이동 */
   .size{margin-left:auto;display:inline-flex;border:1px solid var(--line-ui);border-radius:10px;overflow:hidden;background:#fff}
   .size button{min-height:36px;padding:0 12px;border:0;background:none;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer}
@@ -151,14 +155,17 @@ __OG_URL_META__
     .sort{width:100%}
     .card{grid-template-columns:minmax(0,1fr);padding:16px}
     body h3.title{font-size:17px}
-    .side{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 10px;border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
-    .side .chk{order:3;flex-basis:100%}
+    /* 휴대폰에서는 마감·공식 페이지를 카드 맨 위로(외부 검토 — 마감이 카드 아래 500px 에 있었다) */
+    .side{order:-1;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 10px;border-left:0;padding-left:0;border-bottom:1px solid var(--line);margin-bottom:12px;padding-bottom:12px}
+    .side .when{flex:1 1 auto}
+    .side .chk{order:3;flex:1 1 auto}
+    .side .copy{order:4;min-height:36px}
     .go{margin:0 0 0 auto}
     .size{margin-left:0}
     .pager{gap:4px}
     .pg{min-width:36px;padding:0 4px}
   }
-  @media print{.tabs,.panel,.size,.pager,.dtl,.go{display:none!important}.card{break-inside:avoid}.facts dd{display:block;overflow:visible}}
+  @media print{.tabs,.panel,.size,.pager,.dtl,.go,.copy{display:none!important}.card{break-inside:avoid}.facts dd{display:block;overflow:visible}}
 </style>
 </head>
 <body>
@@ -190,10 +197,11 @@ __OG_URL_META__
     </div>
     <div class="frow"><span class="flab" id="lab-field">분야</span><div class="chips" id="f-field" role="group" aria-labelledby="lab-field"></div></div>
     <div class="frow"><span class="flab" id="lab-grade">학년</span><div class="chips" id="f-grade" role="group" aria-labelledby="lab-grade"></div></div>
+    <div class="frow"><span class="flab" id="lab-type">종류</span><div class="chips" id="f-type" role="group" aria-labelledby="lab-type"></div></div>
     <div class="frow"><span class="flab" id="lab-more">조건</span><div class="chips" id="f-more" role="group" aria-labelledby="lab-more"></div></div>
   </section>
 
-  <div class="result" id="result"><span id="count" role="status" aria-live="polite"></span><button type="button" class="linkbtn" id="reset" hidden>조건 모두 지우기</button>
+  <div class="result" id="result"><span id="count" role="status" aria-live="polite"></span><button type="button" class="linkbtn" id="reset" hidden>조건 모두 지우기</button><button type="button" class="linkbtn" id="all" hidden>전체 목록 보기</button>
     <div class="size" id="size" role="group" aria-label="한 쪽에 보일 개수"></div></div>
   <ul class="list" id="list"></ul>
   <div class="empty" id="empty" hidden></div>
@@ -202,7 +210,7 @@ __OG_URL_META__
   <footer class="note">
     <p><b>안내.</b> 본 정보는 확인 시점 기준이며 일정·요강은 바뀔 수 있습니다. 신청 전 반드시 공식 페이지에서 최종 확인하세요.</p>
     <p><b>SDC 추천</b>은 공신력·학생 수준·비용을 종합해 SDC가 먼저 살펴보길 권하는 활동으로, 합격·수상 보장이 아닌 참고용 표시입니다.</p>
-    <p><b>선발형</b>은 심사·경쟁으로 뽑는 활동, <b>누구나 참여</b>는 조건만 맞으면 참여할 수 있는 활동입니다. <b>국제</b>는 해외 주최이거나 여러 나라 학생이 함께하는 활동입니다.</p>
+    <p><b>심사 거쳐 참가</b>는 지원서·서류·영상·면접 등으로 뽑혀야 참가하는 활동, <b>누구나 참가</b>는 조건만 맞으면 신청·응시할 수 있는 활동입니다(수상 심사는 따로 있을 수 있습니다). <b>소액</b>은 약 3만 원 이하, <b>해외·국제</b>는 해외 주최이거나 여러 나라 학생이 함께하는 활동입니다.</p>
     <p><b>「예년 ○월 접수」</b>는 지난 회차를 기준으로 한 안내이며 확정 전 정보입니다. 새 공고가 나오면 매주 갱신 때 반영합니다.</p>
   </footer>
 </main>
@@ -213,8 +221,9 @@ const BUILT_ON = "__BUILT_ON__";
 const SIZES = [10, 30, 50];
 const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 한국 날짜
 const NOW_M = +TODAY.slice(5, 7);
-const FIELDS = ["과학·공학·수학생명·AI", "국제·리더십·사회참여", "글쓰기·논문·인문사회", "스피치·토론", "환경·예술·공익", "스포츠·문화·봉사"];
+const FIELDS = ["수학", "과학·공학·생명·AI", "국제·리더십·사회참여", "글쓰기·논문·인문사회", "스피치·토론", "환경·예술·공익", "스포츠·문화·봉사"];
 const GRADES = ["초", "중", "고"];
+const TYPES = ["대회·공모전", "캠프·프로그램", "상시 활동"];
 const TABS = [
   { k: "now", label: "지금 신청 가능", has: (s) => s === "접수중" || s === "상시" },
   { k: "soon", label: "곧 열림", has: (s) => s === "접수예정" },
@@ -222,10 +231,10 @@ const TABS = [
   { k: "all", label: "전체", has: () => true },
 ];
 const MORE = [
-  { k: "free", label: "무료", test: (d) => d.비용_구분 === "무료" },
-  { k: "open", label: "누구나 참여", test: (d) => d.선발성 === false },
-  { k: "sel", label: "선발형", test: (d) => d.선발성 === true },
-  { k: "intl", label: "국제", test: (d) => d.국제성 === true },
+  { k: "free", label: "무료·소액", test: (d) => d.비용_구분 === "무료" || d.비용_구분 === "소액" },
+  { k: "open", label: "누구나 참가", test: (d) => d.심사선발 === false },
+  { k: "sel", label: "심사 거쳐 참가", test: (d) => d.심사선발 === true },
+  { k: "intl", label: "해외·국제", test: (d) => d.국제성 === true },
 ];
 const WD = ["일", "월", "화", "수", "목", "금", "토"];
 const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -234,6 +243,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 /* 접수 상태 — 빌드 때 정한 회차에, 보는 날짜 기준 마감 지남을 덧씌운다(주 1회 갱신 사이에 마감이 지나도 맞게). */
 function status(d) {
   let s = d.회차 || "대기";
+  if (s === "접수예정" && d.접수시작 && d.접수시작 <= TODAY) s = "접수중";
   if (d.마감일) {
     if (d.마감일 < TODAY) s = "대기";
     else if (s === "대기") s = "접수중";
@@ -270,6 +280,10 @@ function nextOpen(d) {
 }
 function when(d, s) {
   if (s === "상시") return { t: "언제든 신청", u: false };
+  if (s === "접수예정" && d.접수시작 && d.접수시작 > TODAY) {
+    const open = md(d.접수시작) + " 열림";
+    return { t: d.마감일 ? open + " · " + md(d.마감일) + " 마감" : open, u: false };
+  }
   if (d.마감일 && s !== "대기") {
     const n = days(d.마감일);
     const left = n === 0 ? "오늘 마감" : n === 1 ? "내일 마감" : "D-" + n;
@@ -297,36 +311,44 @@ const SORTS = {
 };
 
 /* ── 상태: URL 이 정본(공유·뒤로 가기·새로고침에 남는다) ── */
-const st = { tab: "now", q: "", field: new Set(), grade: new Set(), more: new Set(), sort: "deadline", size: 10, page: 1 };
+const st = { id: "", tab: "now", q: "", field: new Set(), grade: new Set(), type: new Set(), more: new Set(), sort: "deadline", size: 10, page: 1 };
 function fromUrl() {
   const p = new URLSearchParams(location.search);
+  st.id = DATA.some((d) => d.id === p.get("id")) ? p.get("id") : "";
   st.tab = TABS.some((t) => t.k === p.get("tab")) ? p.get("tab") : "now";
   st.q = p.get("q") || "";
   st.field = new Set((p.get("field") || "").split(",").filter((v) => FIELDS.includes(v)));
   st.grade = new Set((p.get("grade") || "").split(",").filter((v) => GRADES.includes(v)));
+  st.type = new Set((p.get("type") || "").split(",").filter((v) => TYPES.includes(v)));
   st.more = new Set((p.get("more") || "").split(",").filter((v) => MORE.some((m) => m.k === v)));
   st.sort = SORTS[p.get("sort")] ? p.get("sort") : "deadline";
   st.size = SIZES.includes(+p.get("size")) ? +p.get("size") : 10;
   st.page = Math.max(1, parseInt(p.get("page"), 10) || 1);
 }
-function toUrl() {
+/* 쪽 넘김·활동 하나 열기는 방문 기록에 쌓는다(push) — 카톡 안 브라우저에서 뒤로 가기가 사이트를 나가지 않게. 조건 바꾸기는 덮어쓴다. */
+function toUrl(push) {
   const p = new URLSearchParams();
+  if (st.id) p.set("id", st.id);
   if (st.tab !== "now") p.set("tab", st.tab);
   if (st.q) p.set("q", st.q);
   if (st.field.size) p.set("field", [...st.field].join(","));
   if (st.grade.size) p.set("grade", [...st.grade].join(","));
+  if (st.type.size) p.set("type", [...st.type].join(","));
   if (st.more.size) p.set("more", [...st.more].join(","));
   if (st.sort !== "deadline") p.set("sort", st.sort);
   if (st.size !== 10) p.set("size", st.size);
   if (st.page > 1) p.set("page", st.page);
-  const s = p.toString();
-  history.replaceState(null, "", s ? "?" + s : location.pathname);
+  const s = p.toString(), url = s ? "?" + s : location.pathname;
+  if (url === location.search || (!s && !location.search)) return;
+  history[push ? "pushState" : "replaceState"](null, "", url);
 }
 
-function hay(d) { return [d.활동명, d.주최, d.한줄, d.핵심내용, ...(d.과목태그 || []), ...(d.키워드 || [])].join(" ").toLowerCase(); }
+function hay(d) { return [d.활동명, d.주최, d.한줄, d.핵심내용, d.대상요약, d.대상_원문, d.유형, ...(d.과목태그 || []), ...(d.키워드 || [])].join(" ").toLowerCase(); }
 DATA.forEach((d) => { d._h = hay(d); });
 /* 축 하나를 뺀 조건 — 칩·탭 옆 건수를 셀 때 쓴다(골랐는데 숫자와 다르게 나오지 않게). */
 function pass(d, except) {
+  if (st.id) return d.id === st.id;
+  if (except !== "type" && st.type.size && !st.type.has(d.유형)) return false;
   if (except !== "tab" && !TABS.find((t) => t.k === st.tab).has(status(d))) return false;
   if (except !== "field" && st.field.size && !st.field.has(d.분야)) return false;
   if (except !== "grade" && st.grade.size && !(d.대상_학년 || []).some((g) => st.grade.has(g))) return false;
@@ -360,6 +382,7 @@ function renderControls() {
   };
   fill("f-field", FIELDS, "field", st.field, (o) => o, (d, o) => d.분야 === o);
   fill("f-grade", GRADES, "grade", st.grade, (o) => o + (o === "초" ? "등" : o === "중" ? "학" : "등"), (d, o) => (d.대상_학년 || []).includes(o));
+  fill("f-type", TYPES, "type", st.type, (o) => o, (d, o) => d.유형 === o);
   fill("f-more", MORE, "more", st.more, (o) => o.label, (d, o) => o.test(d));
   document.getElementById("q").value !== st.q && (document.getElementById("q").value = st.q);
   document.getElementById("sort").value = st.sort;
@@ -377,21 +400,22 @@ function card(d, i) {
   const g = GRADES.filter((x) => (d.대상_학년 || []).includes(x)).join("·");
   const tags = [];
   if (g) tags.push('<span class="tag">' + esc(g) + "</span>");
-  if (d.비용_구분) tags.push('<span class="tag">' + esc(d.비용_구분) + "</span>");
-  if (d.선발성 === true) tags.push('<span class="tag sel">선발형</span>');
-  if (d.선발성 === false) tags.push('<span class="tag open">누구나 참여</span>');
-  if (d.국제성 === true) tags.push('<span class="tag intl">국제</span>');
+  if (d.비용_구분) tags.push('<span class="tag">' + (d.비용_구분 === "미확인" ? "비용 미확인" : esc(d.비용_구분)) + "</span>");
+  if (d.심사선발 === true) tags.push('<span class="tag sel">심사 거쳐 참가</span>');
+  if (d.심사선발 === false) tags.push('<span class="tag open">누구나 참가</span>');
+  if (d.국제성 === true) tags.push('<span class="tag intl">해외·국제</span>');
   const url = safeUrl(d.웹사이트);
   const sum = d.한줄 || d.핵심내용 || "";
   const desc = d.한줄 && d.핵심내용 && d.핵심내용 !== d.한줄 ? d.핵심내용 : "";
-  const rows = [["대상", d.대상_원문], ["신청", d.신청기간_원문], ["예년", d.예년주기]]
+  /* 원문 칸(영어·조사 메모가 섞임)은 학생 화면에 내지 않는다 — 요약이 없으면 학년만. 원문은 교사앱 「전체 보기」. */
+  const rows = [["대상", d.대상요약 || (g ? g + "학생" : "")], ["신청", d.신청요약], ["예년", d.예년요약]]
     .filter(([, v]) => v).map(([k, v]) => "<dt>" + k + "</dt><dd>" + esc(v) + "</dd>").join("");
   const chk = d.갱신일 ? "확인 " + d.갱신일.split("-").slice(1).map(Number).join("/") : "";
   return '<li class="card"><div class="main">'
     + '<div class="st"><span class="badge ' + bc + '">' + bt + "</span>"
     + ((d.SDC_적합도 || 0) >= 4 ? '<span class="rec">SDC 추천</span>' : "") + "</div>"
     + '<h3 class="title">' + esc(d.활동명) + "</h3>"
-    + '<p class="org">' + esc(d.주최 || "") + (d.분야 ? (d.주최 ? " · " : "") + '<span class="fld">' + esc(d.분야) + "</span>" : "") + "</p>"
+    + '<p class="org">' + [esc(d.주최 || ""), d.분야 ? '<span class="fld">' + esc(d.분야) + "</span>" : "", esc(d.유형 || "")].filter(Boolean).join(" · ") + "</p>"
     + (sum ? '<p class="sum">' + esc(sum) + "</p>" : "")
     + (desc ? '<p class="desc">' + esc(desc) + "</p>" : "")
     + (rows ? '<dl class="facts" id="dt' + i + '">' + rows + "</dl>" : "")
@@ -401,6 +425,7 @@ function card(d, i) {
     + '<div class="side"><span class="when' + (w.u ? " urgent" : "") + '"' + (w.aria ? ' aria-label="' + esc(w.aria) + '"' : "") + ">" + esc(w.t) + "</span>"
     + (chk ? '<span class="chk">' + chk + "</span>" : "")
     + (url ? '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener">공식 페이지<span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>' : "")
+    + '<button type="button" class="copy" data-copy="' + esc(d.id) + '" aria-label="' + esc(d.활동명) + ' 링크 복사">링크 복사</button>'
     + "</div></li>";
 }
 
@@ -439,8 +464,10 @@ function render() {
   const ul = document.getElementById("list");
   ul.innerHTML = list.slice(from, from + st.size).map((d, k) => card(d, from + k)).join("");
   fitDtl();
-  const any = st.q || st.field.size || st.grade.size || st.more.size;
-  document.getElementById("count").innerHTML = "<b>" + list.length + "건</b>"
+  document.body.classList.toggle("one", !!st.id);
+  document.getElementById("all").hidden = !st.id;
+  const any = !st.id && (st.q || st.field.size || st.grade.size || st.type.size || st.more.size);
+  document.getElementById("count").innerHTML = st.id ? "<b>공유받은 활동</b>" : "<b>" + list.length + "건</b>"
     + (list.length > st.size ? " 중 " + (from + 1) + "–" + Math.min(from + st.size, list.length) : "")
     + (any ? " · 조건에 맞는 활동" : "");
   document.getElementById("reset").hidden = !any;
@@ -460,7 +487,7 @@ function render() {
   }
 }
 function update() { toUrl(); renderControls(); render(); }
-function resetAll() { st.q = ""; st.field.clear(); st.grade.clear(); st.more.clear(); st.page = 1; document.getElementById("q").value = ""; update(); document.getElementById("q").focus(); }
+function resetAll() { st.q = ""; st.field.clear(); st.grade.clear(); st.type.clear(); st.more.clear(); st.page = 1; document.getElementById("q").value = ""; update(); document.getElementById("q").focus(); }
 
 document.getElementById("reset").addEventListener("click", resetAll);
 document.getElementById("list").addEventListener("click", (e) => {
@@ -471,9 +498,17 @@ document.getElementById("list").addEventListener("click", (e) => {
   b.closest(".card").classList.toggle("open", open);
 });
 document.getElementById("empty").addEventListener("click", (e) => { if (e.target.closest("[data-reset]")) resetAll(); });
+/* 링크 복사 — 그 활동 하나만 여는 주소(?id=). 카톡 안 브라우저처럼 복사가 막히면 주소를 띄워 손으로 복사하게 한다. */
+document.getElementById("list").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const url = location.origin + location.pathname + "?id=" + encodeURIComponent(b.dataset.copy);
+  const done = () => { b.textContent = "복사됨 ✓"; setTimeout(() => { b.textContent = "링크 복사"; }, 2000); };
+  (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(done, () => { window.prompt("이 주소를 길게 눌러 복사하세요", url); });
+});
+document.getElementById("all").addEventListener("click", () => { st.id = ""; toUrl(true); renderControls(); render(); });
 document.getElementById("pager").addEventListener("click", (e) => {
   const b = e.target.closest("[data-page]"); if (!b || b.disabled) return;
-  st.page = +b.dataset.page; toUrl(); render();
+  st.page = +b.dataset.page; toUrl(true); render();
   const top = document.getElementById("result");
   if (top.getBoundingClientRect().top < 0) top.scrollIntoView({ block: "start" });
 });

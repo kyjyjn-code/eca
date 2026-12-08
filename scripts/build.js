@@ -29,8 +29,36 @@ function 회차Of(item) {
 // 스피치·토론 대회는 공개 목록에서 따로 묶는다(사용자 요청 2026-12-08). 내부 분야(5개, KPI 기준)는 건드리지 않는다.
 // 「대토론회」(정책 포럼)·「토론 팀대회」(물리 토너먼트)·모의유엔은 들지 않게 대회 낱말까지 본다.
 const SPEECH = /스피치|말하기\s*대회|웅변|연설\s*대회|Oratorical|Speech|Student Talks|토론\s*대회|토론대회|Debat/i;
+// 수학도 따로 뗀다(2026-12-08 외부 검토 — 「중2·수학」으로 찾으면 수학 대회가 0건이었다).
+// 과학 분야 안에서 과목이 수학이고 활동명에 수학/Math 가 있는 것만 — 기후수능(환경)·화학대회(KMChC)는 들지 않는다.
+const MATH = /수학|Math/i;
+const 과학 = '과학·공학·수학생명·AI';
 function 분야Of(item) {
-  return SPEECH.test(`${item.활동명 || ''} ${item._한줄 || ''}`) ? '스피치·토론' : item.분야;
+  if (SPEECH.test(`${item.활동명 || ''} ${item._한줄 || ''}`)) return '스피치·토론';
+  if (item.분야 === 과학 && (item.과목태그 || []).includes('수학') && MATH.test(item.활동명 || '')) return '수학';
+  // 내부 분야 이름(KPI 기준)은 그대로 두고 공개 이름만 고친다 — 수학을 뗐고, 「수학생명」은 가운뎃점이 빠진 꼴이었다.
+  return item.분야 === 과학 ? '과학·공학·생명·AI' : item.분야;
+}
+// 같은 활동이 이름만 조금 달리 새로 들어온 것을 잡는다(merge.js 가 신규 항목에 쓴다).
+// ① 이름이 같거나 ② 한쪽 이름이 다른 쪽을 품고 남는 말이 「예선·부문·한국」뿐이며 사이트가 같거나
+// ③ 주소(경로·물음표 뒤까지)가 같고 이름 낱말이 대부분 겹치면 같은 활동으로 본다.
+// 주니어 TESAT·TESAT, YMUN Korea·YMUN, 화이트햇스쿨·BoB(같은 게시판 다른 글)는 다른 활동이다 — 시험이 지킨다.
+function 이름키(x) { return String(x._정규이름 || x.활동명 || '').toLowerCase().replace(/\(.*?\)|20\d\d|제\s*\d+\s*회|[^a-z0-9가-힣]/g, ''); }
+function 낱말(x) { return new Set(String(x._정규이름 || x.활동명 || '').toLowerCase().split(/[^a-z0-9가-힣]+/).filter((w) => w.length > 1 && !/^20\d\d$/.test(w))); }
+function 사이트(u) { try { return new URL(u).host.replace(/^www\./, ''); } catch { return null; } }
+function 주소키(u) { try { const p = new URL(u); const k = p.pathname.replace(/\/+$/, '') + p.search; return k ? 사이트(u) + k : null; } catch { return null; } }
+const 덧말 = /^(한국|korea|국내)?(예선|본선|부문|고교부문|중등부|고등부|라운드|round)?$/;
+function 같은활동(a, b) {
+  const ka = 이름키(a), kb = 이름키(b);
+  if (ka.length >= 4 && ka === kb) return true;
+  const [짧, 긴] = ka.length <= kb.length ? [ka, kb] : [kb, ka];
+  if (짧.length >= 4 && 긴.includes(짧) && 사이트(a.웹사이트) && 사이트(a.웹사이트) === 사이트(b.웹사이트)
+    && 덧말.test(긴.replace(짧, ''))) return true;
+  const ua = 주소키(a.웹사이트), ub = 주소키(b.웹사이트);
+  if (!ua || ua !== ub) return false;
+  const wa = 낱말(a), wb = 낱말(b);
+  const 겹침 = [...wa].filter((w) => wb.has(w)).length;
+  return 겹침 / Math.max(1, Math.min(wa.size, wb.size)) >= 0.6;
 }
 // 보기만 해서는 뜻을 모를 약자 — 글 안에서 처음 한 번만 풀어 쓴다. 이미 괄호로 풀었으면 두지 않는다.
 const GLOSS = [
@@ -63,6 +91,8 @@ function glossName(name, done) {
   return out.length ? ' (' + out.join(' · ') + ')' : '';
 }
 
+const 메모말 = /페이지에 없|추정|미확인|2차 출처|확인\s*못|확인하지 않|오늘|현재|접수\s*중|이미 종료|마감 임박|[A-Za-z][A-Za-z ,.'"-]{14,}/;
+const 유형들 = ['대회·공모전', '캠프·프로그램', '상시 활동'];
 function toPublic(item) {
   const o = {};
   for (const f of PUBLIC_FIELDS) if (item[f] !== undefined) o[f] = item[f];
@@ -74,6 +104,14 @@ function toPublic(item) {
   if (o.핵심내용) o.핵심내용 += glossName(o.활동명, done);
   if (item._예년주기) o.예년주기 = item._예년주기;
   if (Array.isArray(item._접수월) && item._접수월.length) o.접수월 = item._접수월;
+  // 2026-12-08 외부 검토 — 원문 칸은 영어·조사 메모가 섞여 학생 화면에는 이 요약을 낸다(원문은 교사앱 「전체 보기」).
+  // 요약에 조사 메모·날짜 지나면 틀리는 말·영어 문장이 섞였으면 그 칸만 내지 않는다(주간 게시 전체를 세우지는 않는다).
+  for (const [from, to] of [['_대상요약', '대상요약'], ['_신청요약', '신청요약'], ['_예년요약', '예년요약']]) {
+    if (item[from] && !메모말.test(item[from])) o[to] = item[from];
+  }
+  if (/^\d{4}-\d{2}-\d{2}$/.test(item._접수시작 || '')) o.접수시작 = item._접수시작;
+  if (유형들.includes(item._유형)) o.유형 = item._유형;
+  if (typeof item._심사선발 === 'boolean') o.심사선발 = item._심사선발;
   return o;
 }
 
@@ -141,4 +179,5 @@ async function main() {
   log(`빌드 완료 — 게시 ${published.length}건 · 공고 예정 ${upcoming.length}건 → docs/index.html, docs/data.json, docs/upcoming.json (아카이브: ${archiveKey})`);
 }
 
-main();
+if (require.main === module) main();
+module.exports = { 분야Of, 같은활동, toPublic };

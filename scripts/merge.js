@@ -8,6 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const { P, readJson, writeJson, ensureDir, today, month, args, isExpired, log } = require('./lib');
 const { apply: 별점적용 } = require('./score');
+const { 같은활동 } = require('./build');
 
 function pickCuratedFile() {
   const a = args();
@@ -33,7 +34,7 @@ function main() {
   const masterById = new Map(master.map((x) => [x.id, x]));
 
   const report = { 기준일: ref, 월: m, curated파일: curatedFile ? path.basename(curatedFile) : null,
-    신규: [], 갱신: [], 제거_마감경과: [], 별점_보정: [], 별점_미판정: [] };
+    신규: [], 갱신: [], 제거_마감경과: [], 별점_보정: [], 별점_미판정: [], 중복_제외: [] };
 
   // 1) 당월 curated 병합
   const curated = curatedFile ? readJson(curatedFile, []) : [];
@@ -53,6 +54,12 @@ function main() {
       added.수집월 = item.수집월 || m;
       added.갱신일 = ref;
       if (!added.게시상태) added.게시상태 = '게시';
+      // 이름만 조금 다른 같은 활동이 새 id 로 들어오면 게시하지 않는다(2026-12-08 — 토요타·LG 캠프 등 5쌍이 두 장씩 나갔다).
+      const 짝 = added.게시상태 === '게시' && [...masterById.values()].find((x) => String(x.게시상태).startsWith('게시') && 같은활동(x, added));
+      if (짝) {
+        added.게시상태 = `제외(중복: ${짝.id})`;
+        report.중복_제외.push({ id: added.id, 활동명: added.활동명, 기존: 짝.id });
+      }
       masterById.set(item.id, added);
       report.신규.push({ id: added.id, 활동명: added.활동명, 주최: added.주최 || '', 마감일: added.마감일 ?? null });
     }
@@ -105,6 +112,7 @@ function main() {
 
   log(`병합 완료 — 신규 ${report.신규.length} / 갱신 ${report.갱신.length} / 제거(마감경과) ${report.제거_마감경과.length} / 마스터 총 ${kept.length}건`);
   if (report.별점_보정.length) log(`  별점 보정 ${report.별점_보정.length}건 (큐레이터 값과 계산값이 다름 — PR 본문에 표로 실린다)`);
+  if (report.중복_제외.length) log(`  중복 제외 ${report.중복_제외.length}건 — ${report.중복_제외.map((x) => `${x.id}→${x.기존}`).join(', ')}`);
   if (report.별점_미판정.length) log(`  별점 미판정 ${report.별점_미판정.length}건 (선발성·국제성 근거 없음 — 기존 별점 보존)`);
 }
 
