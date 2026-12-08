@@ -26,11 +26,52 @@ function 회차Of(item) {
   return '대기';
 }
 
+// 스피치·토론 대회는 공개 목록에서 따로 묶는다(사용자 요청 2026-12-08). 내부 분야(5개, KPI 기준)는 건드리지 않는다.
+// 「대토론회」(정책 포럼)·「토론 팀대회」(물리 토너먼트)·모의유엔은 들지 않게 대회 낱말까지 본다.
+const SPEECH = /스피치|말하기\s*대회|웅변|연설\s*대회|Oratorical|Speech|Student Talks|토론\s*대회|토론대회|Debat/i;
+function 분야Of(item) {
+  return SPEECH.test(`${item.활동명 || ''} ${item._한줄 || ''}`) ? '스피치·토론' : item.분야;
+}
+// 보기만 해서는 뜻을 모를 약자 — 글 안에서 처음 한 번만 풀어 쓴다. 이미 괄호로 풀었으면 두지 않는다.
+const GLOSS = [
+  [/SDGs?(?![A-Za-z(])/, '유엔 지속가능발전목표'],
+  [/STEM(?![A-Za-z(])/, '과학·기술·공학·수학'],
+  [/(?<![(A-Za-z])CTF(?![A-Za-z)(])/, '해킹 문제 풀이'],
+  [/(?<![A-Za-z])CS(?![A-Za-z(])/, '컴퓨터과학'],
+];
+function gloss(text, done) {
+  if (!text) return text;
+  let t = text;
+  for (const [re, mean] of GLOSS) {
+    if (done.has(re)) continue;
+    const m = t.match(re);
+    if (!m) continue;
+    done.add(re);
+    if (t[m.index - 1] === '(') continue;
+    t = t.slice(0, m.index) + m[0] + '(' + mean + ')' + t.slice(m.index + m[0].length);
+  }
+  return t;
+}
+// 활동명은 공식 표기 그대로 둔다(나중에 학생 기록과 이을 때 표기 통일의 기준). 이름에만 약자가 있으면 설명 끝에 풀이를 단다.
+function glossName(name, done) {
+  const out = [];
+  for (const [re, mean] of GLOSS) {
+    if (done.has(re)) continue;
+    const m = String(name || '').match(re);
+    if (m) out.push(m[0] + ': ' + mean);
+  }
+  return out.length ? ' (' + out.join(' · ') + ')' : '';
+}
+
 function toPublic(item) {
   const o = {};
   for (const f of PUBLIC_FIELDS) if (item[f] !== undefined) o[f] = item[f];
+  o.분야 = 분야Of(item);
   o.회차 = 회차Of(item);
-  if (item._한줄) o.한줄 = item._한줄;
+  const done = new Set();
+  if (item._한줄) o.한줄 = gloss(item._한줄, done);
+  if (o.핵심내용) o.핵심내용 = gloss(o.핵심내용, done);
+  if (o.핵심내용) o.핵심내용 += glossName(o.활동명, done);
   if (item._예년주기) o.예년주기 = item._예년주기;
   if (Array.isArray(item._접수월) && item._접수월.length) o.접수월 = item._접수월;
   return o;
