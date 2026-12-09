@@ -36,6 +36,12 @@ function isBlocked(reason) {
   return /HTTP 401|HTTP 403|HTTP 429/.test(String(reason || ''));
 }
 
+// 인증서·암호 설정 오류(Node 가 엄격히 거절) — 브라우저로는 열리는 사이트가 많다(kywa.or.kr · 통계활용대회 · CISV 등 2026-12-09 재확인에서 11건 전부 생존).
+// 죽은 링크가 아니므로 자동 제외하지 않고 '확인 필요'로만 남긴다. 이미 제외된 항목의 상태는 건드리지 않는다(복구는 사람이 자료를 보고 정한다).
+function isTlsError(reason) {
+  return /CERT|SSL|LEAF_SIGNATURE|ISSUER_CERT|SELF_SIGNED|DH_KEY/i.test(String(reason || ''));
+}
+
 async function checkUrl(url) {
   if (!url || typeof url !== 'string' || !/^https?:\/\//i.test(url)) {
     return { ok: false, reason: 'URL 형식 아님' };
@@ -86,7 +92,11 @@ async function main() {
     const prevExcluded = typeof item.게시상태 === 'string' && item.게시상태.startsWith('제외');
     const linkAutoExcluded = prevExcluded && item.게시상태.includes('링크오류');
 
-    if (!web.ok) {
+    if (!web.ok && isTlsError(web.reason)) {
+      if (!prevExcluded) item.게시상태 = item.게시상태 || '게시';
+      item._링크확인필요 = web.reason;
+      report.확인필요.push({ id: item.id, 활동명: item.활동명, 웹사이트: item.웹사이트, 사유: web.reason });
+    } else if (!web.ok) {
       if (isBlocked(web.reason) || (isTrusted(item.웹사이트) && !isHardDead(web.reason))) {
         // 차단(401·403·429) 이거나, 신뢰 도메인의 일시 오류 → 게시 유지하고 '확인 필요'로만 표시
         if (!item.게시상태 || item.게시상태.startsWith('제외')) item.게시상태 = '게시';
