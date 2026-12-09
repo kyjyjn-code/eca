@@ -2,7 +2,7 @@
 <!--
   학생·학부모용 공개 사이트 틀 (2026-12-08 개편). scripts/build.js 가 자리표시자 넷(데이터·빌드 날짜·OG 그림·OG 주소,
   밑줄 두 개로 감싼 대문자 이름)을 채워 docs/index.html 을 만든다. 이 주석에 자리표시자 이름을 그대로 적지 않는다 — 첫 자리만 바뀐다.
-  개편 근거(벤치마킹): 상태·D-day 를 카드 맨 위에(링커리어·위비티), 「지금 신청 가능」을 기본으로(캠퍼스픽),
+  개편 근거(벤치마킹): 상태·D-day 를 카드 맨 위에(링커리어·위비티), 「지금 신청 가능」 탭(캠퍼스픽 — 12/9 부터 기본은 「전체」, 안 열린 대회도 검색에 걸리게),
   입시 「관련도 낮음/보통」 대신 사실 칩(선발형·누구나 참여·국제 — CollegeVine 의 규모·선발 틀), 적용 필터·건수 표시(TeenLife).
   교사앱 /ec 화면(EcBoard.tsx)이 같은 구성을 따른다 — 한쪽을 바꾸면 다른 쪽도 본다.
 -->
@@ -232,10 +232,10 @@ const FIELDS = ["수학", "과학·공학·생명·AI", "국제·리더십·사�
 const GRADES = ["초", "중", "고"];
 const TYPES = ["대회·공모전", "캠프·프로그램", "상시 활동"];
 const TABS = [
+  { k: "all", label: "전체", has: () => true },
   { k: "now", label: "지금 신청 가능", has: (s) => s === "접수중" || s === "상시" },
   { k: "soon", label: "곧 열림", has: (s) => s === "접수예정" },
   { k: "wait", label: "다음 회차 대기", has: (s) => s === "대기" },
-  { k: "all", label: "전체", has: () => true },
 ];
 const MORE = [
   { k: "open", label: "누구나 참가", test: (d) => d.심사선발 === false },
@@ -333,11 +333,11 @@ const SORTS = {
 };
 
 /* ── 상태: URL 이 정본(공유·뒤로 가기·새로고침에 남는다) ── */
-const st = { id: "", tab: "now", q: "", field: new Set(), grade: new Set(), type: new Set(), place: new Set(), price: new Set(), more: new Set(), sort: "deadline", size: 10, page: 1 };
+const st = { id: "", tab: "all", q: "", field: new Set(), grade: new Set(), type: new Set(), place: new Set(), price: new Set(), more: new Set(), sort: "deadline", size: 10, page: 1 };
 function fromUrl() {
   const p = new URLSearchParams(location.search);
   st.id = DATA.some((d) => d.id === p.get("id")) ? p.get("id") : "";
-  st.tab = TABS.some((t) => t.k === p.get("tab")) ? p.get("tab") : "now";
+  st.tab = TABS.some((t) => t.k === p.get("tab")) ? p.get("tab") : "all";
   st.q = p.get("q") || "";
   st.field = new Set((p.get("field") || "").split(",").filter((v) => FIELDS.includes(v)));
   st.grade = new Set((p.get("grade") || "").split(",").filter((v) => GRADES.includes(v)));
@@ -353,7 +353,7 @@ function fromUrl() {
 function toUrl(push) {
   const p = new URLSearchParams();
   if (st.id) p.set("id", st.id);
-  if (st.tab !== "now") p.set("tab", st.tab);
+  if (st.tab !== "all") p.set("tab", st.tab);
   if (st.q) p.set("q", st.q);
   if (st.field.size) p.set("field", [...st.field].join(","));
   if (st.grade.size) p.set("grade", [...st.grade].join(","));
