@@ -92,6 +92,7 @@ function glossName(name, done) {
 }
 
 const 메모말 = /페이지에 없|추정|미확인|2차 출처|확인\s*못|확인하지 않|오늘|현재|접수\s*중|이미 종료|마감 임박|[A-Za-z][A-Za-z ,.'"-]{14,}/;
+const 한줄메모 = /확인\s*필요|미확인|추정|재확인|확인\s*못|접수\s*중|현재|오늘/;
 const 유형들 = ['대회·공모전', '캠프·프로그램', '상시 활동'];
 const 장소들 = ['국내', '온라인', '국내·온라인', '해외', '국내·온라인 → 해외 본선', '온라인 또는 해외'];
 function toPublic(item) {
@@ -100,7 +101,8 @@ function toPublic(item) {
   o.분야 = 분야Of(item);
   o.회차 = 회차Of(item);
   const done = new Set();
-  if (item._한줄) o.한줄 = gloss(item._한줄, done);
+  // 한 줄은 「 · 」 조각마다 본다 — 「해외 응모 확인 필요」「비용 미확인」 같은 조사 메모 조각만 빼고 낸다(2026-12-09, 11건).
+  if (item._한줄) o.한줄 = gloss(item._한줄.split(' · ').filter((seg) => !한줄메모.test(seg)).join(' · '), done);
   if (o.핵심내용) o.핵심내용 = gloss(o.핵심내용, done);
   if (o.핵심내용) o.핵심내용 += glossName(o.활동명, done);
   if (item._예년주기) o.예년주기 = item._예년주기;

@@ -75,3 +75,9 @@ test('참가 장소·참가비 — 허용값·숫자만 내고, 무료 0 은 그
   assert.equal(bad.비용원화, undefined, 'null 은 내지 않는다 — 화면이 「금액 안내 없음」으로 센다');
   assert.equal(bad.비용요약, undefined, '조사 메모는 내지 않는다');
 });
+
+test('한 줄 — 조사 메모 조각만 빼고 나머지는 낸다', () => {
+  const o = toPublic({ id: 'h', 활동명: 'H', 분야: 과학, _한줄: 'Kenyon Review 고교생 시 공모 · 10·11학년 · 무료 · 해외 응모 확인 필요' });
+  assert.equal(o.한줄, 'Kenyon Review 고교생 시 공모 · 10·11학년 · 무료');
+  assert.equal(toPublic({ id: 'a', 활동명: 'A', 분야: 과학, _한줄: '수학 경시 · AMC 8 접수 중(~1/8) · 6만6천 원' }).한줄, '수학 경시 · 6만6천 원');
+});
