@@ -96,7 +96,9 @@
 > 9월 회차 뒤로 돌지 않았고, `monthly.yml` 은 cron 이 꺼진 수동 단추뿐이다.
 
 **주간 자동 갱신** (사용자 결정 2026-12-08: 매주 넓게 · 검사 통과 시 자동 게시 · 회차마다 HTML 보관 · 막히면 세 갈래 알림)
-- Windows 예약 작업 `\SDC\EcaWeekly` — 매주 월 01:13 `scripts/weekly/run-weekly.mjs`.
+- Windows 예약 작업 `\SDC\EcaWeekly` — 매주 화 01:13 `scripts/weekly/run-weekly.mjs`(수 01:13 은 못 끝낸 것만 이어서 — 끝났으면 바로 끝난다). 창이 안 뜨게 `pythonw run_hidden.py` 로 부른다.
+  **2026-12-31 바꿈(사용자님):** 월요일 새벽은 주간 사용 한도가 풀리기 전(월 19시)이라 12/14 · 12/21 이 모두 막혔다. 2구획씩 돌리고, 한도에 걸리면 나머지를 띄우지 않고, 끝난 구획은 다시 안 돌린다. 회차 이름은 그 주 화요일 날짜다.
+  두 회차 잇달아 안 끝나면 `~/.claude/tools/session-recall/jobs.py` 가 교수부장 세션에 붙여 사용자님께 팝업으로 여쭙게 한다.
   구획 8개 조사(`prompts/weekly-sweep.md`) → 판정(`prompts/weekly-curate.md`) → `sweep-to-curated.js` → merge … build(`--archive-key 날짜`)
   → `check-guardrails.js`(관문) → 게시 건수 급감 검사(10건 미만 또는 지난 게시의 70% 미만이면 중단) → **main 에 커밋·push = 공개 페이지·교사앱 EC 갱신**.
 - 사이트 틀: `templates/site.html` (2026-12-08 개편 — 상태 탭 넷·사실 칩, 「미국입시 관련도」 표시 없앰 · 같은 날 오후 한 줄에 한 활동 목록 + 10·30·50개씩·쪽 이동으로). `build.js` 는 자리표시자만 채운다.
@@ -106,9 +108,9 @@
   **중복:** `merge.js` 가 새 항목을 기존 게시 항목과 `build.js` `같은활동` 으로 대 보고 같으면 「제외(중복: id)」로 둔다(이름이 같거나, 한쪽이 품고 남는 말이 예선·부문뿐이며 사이트가 같거나, 주소가 같고 이름 낱말이 겹치면). 주니어 TESAT·YMUN Korea·화이트햇/BoB 처럼 다른 활동은 묶지 않는다 — `test/public.test.js`.
   교사앱 `/ec`(`src/app/ec/EcBoard.tsx`)가 **같은 구성**이다 — 한쪽을 바꾸면 다른 쪽도 본다. 공개 칸 `회차`·`한줄`·`예년주기`·`접수월` 은 `build.js` `toPublic` 이 내부 칸에서 뽑는다.
 - 회차 보관: `docs/archive/<날짜>/` + OneDrive `0. SDC 교수부장 업무/7. 조사·기획/외부활동 대조사/회차별 보관/<날짜>/`.
-- `\SDC\EcaWeeklyCheck` — 월 09:07 `check-ran.mjs`. 안 돌았거나 안 끝났으면 알림.
+- `\SDC\EcaWeeklyCheck` — 화 · 수 09:07 `check-ran.mjs`. 안 돌았거나 안 끝났으면 알림.
 - 알림(`scripts/weekly/notify.mjs`): 작업 기록 «막힘»(제목 「외부활동 주간 자동 갱신」 하나 — 다음 성공이 닫는다) · FORWARD 리마인드(휴대폰) · Windows 화면 알림.
-- 기록: `data/reports/weekly/<날짜>.status.json` 과 `<날짜>/` 아래 로그. 손으로 돌리기: `node scripts/weekly/run-weekly.mjs [--key 날짜] [--no-publish]`.
+- 기록: `data/reports/weekly/<날짜>.status.json` 과 `<날짜>/` 아래 로그. 손으로 돌리기: `node scripts/weekly/run-weekly.mjs [--key 날짜] [--no-publish]`. 구획 하나만 시험: `--only 01`(폴더 `시험-날짜` · 게시와 알림 없음).
 - 발화 확인(2026-12-08): 가드레일에 「합격 보장」을 심어 종료코드 1 확인 · 알림 세 갈래 시험 발송 · 예약 작업이 node 를 띄워 결과코드 0.
 
 ---
@@ -143,4 +145,4 @@
 
 - OS: Windows. 셸은 PowerShell(기본) 및 Bash(POSIX) 병용.
 - Node.js 기반 스크립트. 외부 표준 패키지 사용 허용(`sharp`, `exceljs` 등).
-- 자동 실행은 §4 의 Windows 예약 작업(매주 월요일)이다. GitHub Actions `monthly.yml` 은 수동 단추(`workflow_dispatch`)만 남아 있다.
+- 자동 실행은 §4 의 Windows 예약 작업(매주 화요일)이다. GitHub Actions `monthly.yml` 은 수동 단추(`workflow_dispatch`)만 남아 있다.

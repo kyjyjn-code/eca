@@ -16,7 +16,7 @@
 <meta name="description" content="공신력 있는 초·중·고 대상 대회·공모전·프로그램을 매주 확인해 모아 보여드립니다. 지금 신청할 수 있는 활동부터 찾아보세요.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SDC 대외활동 모음">
-<meta property="og:description" content="초·중·고 대회·공모전·프로그램 · 매주 월요일 갱신 · 신청 전 공식 페이지에서 최종 확인하세요.">
+<meta property="og:description" content="초·중·고 대회·공모전·프로그램 · 매주 화요일갱신 · 신청 전 공식 페이지에서 최종 확인하세요.">
 <meta property="og:image" content="https://eca-finder.vercel.app/og-image.png">
 <meta property="og:url" content="https://eca-finder.vercel.app">
 <meta name="twitter:card" content="summary_large_image">
@@ -554,7 +554,7 @@ window.addEventListener("popstate", () => { fromUrl(); renderControls(); render(
   const dates = DATA.map((d) => d.갱신일).filter(Boolean).sort();
   const last = dates.length ? dates[dates.length - 1] : BUILT_ON;
   const [, m, dd] = last.split("-");
-  document.getElementById("lead").innerHTML = "초·중·고 대회·공모전·프로그램 <b>" + DATA.length + "건</b> · 매주 월요일 갱신 · 마지막 확인 " + (+m) + "월 " + (+dd) + "일";
+  document.getElementById("lead").innerHTML = "초·중·고 대회·공모전·프로그램 <b>" + DATA.length + "건</b> · 매주 화요일갱신 · 마지막 확인 " + (+m) + "월 " + (+dd) + "일";
 })();
 fromUrl(); document.getElementById("q").value = st.q; renderControls(); render();
 </script>
